@@ -70,13 +70,13 @@
       "latest_price": 138.81,
       "sma_20": 156.8635395050049,
       "sma_50": 194.41497146606446,
-      "sma_200": 201.2164330673218,
+      "sma_200": 201.21643390655518,
       "rsi_14": 39.87307875352812,
       "rsi_status": "BEARISH",
       "macd_data": {
-        "macd": -13.489205191561638,
-        "signal": -14.634393670883753,
-        "histogram": 1.1451884793221154,
+        "macd": -13.489205207263808,
+        "signal": -14.634393693774198,
+        "histogram": 1.1451884865103903,
         "crossover": "BULLISH"
       },
       "cross_status": "DEATH_CROSS",
@@ -85,8 +85,8 @@
       "low_52": 124.30133382822393,
       "returns": {
         "1m": -23.44061185891979,
-        "3m": -38.338974140475166,
-        "6m": -33.28823212482106,
+        "3m": -38.338978319940985,
+        "6m": -33.288237017020826,
         "1y": NaN
       },
       "technical_score": 25.0,
@@ -97,12 +97,12 @@
       ]
     },
     "sent": {
-      "combined_polarity": 0.003,
-      "sentiment_score": 50.1,
+      "combined_polarity": -0.008,
+      "sentiment_score": 49.7,
       "label": "NEUTRAL",
       "news_stats": {
-        "polarity": 0.004629629629629628,
-        "subjectivity": 0.11703703703703705,
+        "polarity": -0.012037037037037039,
+        "subjectivity": 0.10703703703703704,
         "positive_count": 2,
         "negative_count": 2,
         "neutral_count": 11,
@@ -117,19 +117,19 @@
       },
       "headline_count": 15,
       "positive_highlights": [
-        "Full Production of Vera Rubin Platform Strengthens NVIDIA Corporation (NVDA) - Yahoo Finance",
-        "Nvidia Stock Price Prediction 2026, 2027-2040: Can NVDA Become the First $6 Trillion AI Giant - Coinpedia"
+        "Nvidia Stock Price Prediction 2026, 2027-2040: Can NVDA Become the First $6 Trillion AI Giant - Coinpedia",
+        "SA Asks: What should Nvidia investors be watching for near term? (NVDA:NASDAQ) - Seeking Alpha"
       ],
       "negative_highlights": [
         "Why Nvidia Stock Is Down Today - Nasdaq",
         "Nvidia: Biggest Mispricing In The Past 10 Years Should Excite Us (NASDAQ:NVDA) - Seeking Alpha"
       ],
       "recent_headlines": [
-        "META_TITLE_QUOTE - Yahoo Finance",
+        "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance UK",
         "Why Nvidia Stock Just Dropped Again - Nasdaq",
-        "Nvidia: Biggest Mispricing In The Past 10 Years Should Excite Us (NASDAQ:NVDA) - Seeking Alpha",
-        "NVIDIA Falls 19% YTD: Why Investors Should Hold NVDA Stock for Now - TradingView",
-        "Nvidia Stock Tumbles Amid 10-Q Filing Delay Reports - Benzinga"
+        "SA Asks: What should Nvidia investors be watching for near term? (NVDA:NASDAQ) - Seeking Alpha",
+        "NVIDIA Falls 19% YTD: Why Investors Should Hold NVDA Stock for Now - The Globe and Mail"
       ]
     },
     "qual": {
@@ -162,14 +162,14 @@
       "qualitative_score": 80.0
     },
     "sig": {
-      "composite_score": 78.3,
+      "composite_score": 78.2,
       "signal": "BUY",
-      "confidence_pct": 62.1,
+      "confidence_pct": 62.0,
       "pillar_scores": {
         "fundamentals": 100.0,
         "valuation": 95.0,
         "technicals": 25.0,
-        "sentiment": 50.1,
+        "sentiment": 49.7,
         "analyst": 100.0,
         "macro_moat": 80.0
       },
@@ -284,38 +284,37 @@
       ]
     },
     "sent": {
-      "combined_polarity": 0.142,
-      "sentiment_score": 55.7,
-      "label": "BULLISH",
+      "combined_polarity": 0.061,
+      "sentiment_score": 52.4,
+      "label": "NEUTRAL",
       "news_stats": {
-        "polarity": 0.13999999999999999,
-        "subjectivity": 0.17333333333333334,
-        "positive_count": 7,
-        "negative_count": 1,
+        "polarity": 0.08666666666666666,
+        "subjectivity": 0.16666666666666666,
+        "positive_count": 6,
+        "negative_count": 2,
         "neutral_count": 7,
         "total": 15
       },
       "reddit_stats": {
-        "polarity": 0.14750000000000002,
-        "subjectivity": 0.3575,
-        "positive_count": 5,
-        "negative_count": 1,
-        "neutral_count": 4,
-        "total": 10
+        "polarity": 0.0,
+        "subjectivity": 0.0,
+        "positive_count": 0,
+        "negative_count": 0,
+        "neutral_count": 0
       },
-      "headline_count": 25,
+      "headline_count": 15,
       "positive_highlights": [
+        "The Bull Case for Strategy Stock Is About More Than Bitcoin - 24/7 Wall St.",
         "MSTR vs. XYZ: Which Bitcoin-Linked Stock Is the Better Investment Now? - Nasdaq",
-        "Best way to establish a short position on MSTR? - Reddit",
-        "Why is $MSTR (Microstrategy) market cap more than 2x its asset value if it's an asset driven (Bitcoin) stock? - Reddit"
+        "Is It Worth Investing in Strategy (MSTR) Based on Wall Street's Bullish Views? - Yahoo Finance"
       ],
       "negative_highlights": [
         "Strategy Slides as Bitcoin Sinks Toward $50,000, Holdings Now 33% Below Cost Basis - Benzinga",
-        "Is the idea that MicroStrategy (MSTR) provides value to shareholders by issuing debt and equity to buy Bitcoin valid, or is it absurd ? - Reddit"
+        "Strategy Had a Negative November, but Michael Saylor\u2019s Holding His Bitcoin: Where\u2019s the Floor for MSTR Stock? - Yahoo Finance"
       ],
       "recent_headlines": [
+        "META_TITLE_QUOTE - Yahoo Finance",
         "Strategy's MSTR stock continues fall as unrealized bitcoin losses near $23 billion - The Block",
-        "Strategy Inc. (MSTR) is Losing Wall Street Confidence - Yahoo Finance",
         "Strategy Stock (MSTR) Plunges 18% to Lowest Since Early 2024 as Bitcoin Crashes - Bitcoin Magazine",
         "MSTR Stock Price Prediction 2026, 2027, 2030 \u2013 2040: Can Strategy Inc Stock Reach $500? - Coinpedia",
         "Why Is Strategy Stock Sinking Thursday? - Strategy (NASDAQ:MSTR) - Benzinga"
@@ -348,14 +347,14 @@
       "qualitative_score": 32.0
     },
     "sig": {
-      "composite_score": 47.6,
+      "composite_score": 47.1,
       "signal": "HOLD",
-      "confidence_pct": 60.0,
+      "confidence_pct": 60.1,
       "pillar_scores": {
         "fundamentals": 19.0,
         "valuation": 65.0,
         "technicals": 22.0,
-        "sentiment": 55.7,
+        "sentiment": 52.4,
         "analyst": 100.0,
         "macro_moat": 32.0
       },
@@ -428,9 +427,9 @@
       "number_of_analysts": 49,
       "implied_upside_pct": 43.37555082679436,
       "rec_breakdown": {
-        "strongBuy": 6,
+        "strongBuy": 5,
         "buy": 42,
-        "hold": 6,
+        "hold": 7,
         "sell": 0,
         "strongSell": 0
       },
@@ -471,15 +470,15 @@
       ]
     },
     "sent": {
-      "combined_polarity": 0.091,
-      "sentiment_score": 53.6,
+      "combined_polarity": 0.095,
+      "sentiment_score": 53.8,
       "label": "BULLISH",
       "news_stats": {
-        "polarity": 0.13015873015873014,
-        "subjectivity": 0.27793650793650787,
-        "positive_count": 5,
+        "polarity": 0.13566490299823633,
+        "subjectivity": 0.2898377425044092,
+        "positive_count": 6,
         "negative_count": 2,
-        "neutral_count": 8,
+        "neutral_count": 7,
         "total": 15
       },
       "reddit_stats": {
@@ -500,10 +499,10 @@
         "AMD Stock Sinks as OpenAI Misses Q4 Targets - Benzinga"
       ],
       "recent_headlines": [
-        "Prediction: AMD Stock Will Trade at This Price by the End of 2027 - Yahoo Finance",
-        "AMD Stock Sinks as OpenAI Misses Q4 Targets - Benzinga",
+        "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here\u2019s the One I\u2019d Invest in Today - Yahoo Finance",
         "AMD Has Been Dead Money For Long Enough (NASDAQ:AMD) - Seeking Alpha",
-        "Why AMD and Intel stocks are rising today? - TradingView",
+        "AMD Stock Sinks as OpenAI Misses Q4 Targets - Benzinga",
+        "AMD Stock Is Down Around 30% From Its All-Time High. Is It Time to Buy This Beaten-Down AI Giant? - The Motley Fool",
         "Advanced Micro Devices (NASDAQ:AMD) Stock Rating Lowered by Wall Street Zen - MarketBeat"
       ]
     },
@@ -536,14 +535,14 @@
       "qualitative_score": 68.0
     },
     "sig": {
-      "composite_score": 65.9,
+      "composite_score": 66.0,
       "signal": "BUY",
       "confidence_pct": 65.0,
       "pillar_scores": {
         "fundamentals": 93.0,
         "valuation": 23.0,
         "technicals": 55.0,
-        "sentiment": 53.6,
+        "sentiment": 53.8,
         "analyst": 100.0,
         "macro_moat": 68.0
       },
@@ -560,10 +559,10 @@
       ]
     }
   },
-  "SNDK": {
+  "DTE": {
     "data": {
-      "symbol": "SNDK",
-      "company_name": "Sandisk Corporation",
+      "symbol": "DTE",
+      "company_name": "DTE Energy Company",
       "exchange_info": {
         "country": "United States",
         "exchange": "NYSE/NASDAQ",
@@ -571,102 +570,102 @@
         "currency_symbol": "$"
       },
       "currency": "USD",
-      "sector": "Technology",
-      "industry": "Computer Hardware",
-      "summary": "Sandisk Corporation develops, manufactures, and sells data storage devices and solutions using NAND flash technology in the Americas, Europe, the Middle East, Africa, Asia, and internationally. The company provides solid state drives for desktop and notebook PCs, gaming consoles, and set top boxes; and flash-based embedded storage products for mobile phones, tablets, notebook PCs and other portable and wearable devices, automotive applications, Internet of Things, industrial, and connected home applications, as well as removable cards, universal serial bus drives, and wafers and components. It sells its products to computer manufacturers and original equipment manufacturers, datacenters, private cloud customers, cloud service providers, resellers, distributors, and retailers through its sales personnel, dealers, distributors, retailers, and subsidiaries. Sandisk Corporation was incorporated in 2024 and is based in Milpitas, California.",
-      "current_price": 102.46,
-      "previous_close": 101.12,
-      "fifty_two_week_high": 294.29874,
-      "fifty_two_week_low": 24.9375,
-      "volume": 152822615,
-      "avg_volume": 90088282,
-      "pe_ratio": 6.5344386,
-      "forward_pe": 2.8878639,
-      "peg_ratio": null,
-      "price_to_sales": 4.02581,
-      "price_to_book": 6.509116,
-      "ev_to_ebitda": 5.262,
-      "market_cap": 116631740416,
-      "enterprise_value": 111626747904,
-      "eps_trailing": 15.68,
-      "eps_forward": 35.47951,
-      "earnings_growth": 69.096,
-      "revenue_growth": 3.779,
-      "total_revenue": 28970999808,
-      "net_income": 19421999104,
-      "profit_margins": 0.67039,
-      "operating_margins": 0.7268,
-      "return_on_equity": 1.41174,
-      "return_on_assets": 0.68289,
-      "total_debt": 201000000,
-      "total_cash": 5206000128,
-      "debt_to_equity": 1.108,
-      "current_ratio": 2.58,
-      "quick_ratio": 1.994,
-      "free_cash_flow": 11241124864,
-      "dividend_yield_pct": 0.0,
-      "payout_ratio": 0.0,
-      "target_low": 85.0,
-      "target_mean": 236.0,
-      "target_high": 375.0,
-      "target_median": 243.75,
-      "recommendation_key": "strong_buy",
-      "recommendation_mean": 1.48,
-      "number_of_analysts": 24,
-      "implied_upside_pct": 130.33378879562758,
+      "sector": "Utilities",
+      "industry": "Utilities - Regulated Electric",
+      "summary": "DTE Energy Company engages in energy-related businesses and services. The company operates through four segments: Electric, Gas, DTE Vantage, and Energy Trading. The company's Electric segment generates, purchases, distributes, and sells electricity to approximately 2.3 million residential, commercial, and industrial customers in southeastern Michigan. It generates electricity through coal-fired plants, natural gas plant, hydroelectric pumped storage, and nuclear plants, as well as wind and solar assets. This segment owns and operates 702 distribution substations with a capacity of approximately 37,870,000 kilovolt-amperes (kVA) and approximately 4,56,900 line transformers with a capacity of approximately 33,770,000 kVA. The company's Gas segment purchases, stores, transports, distributes, and sells natural gas to approximately 1.4 million residential, commercial, and industrial customers throughout Michigan; and sells storage and transportation capacity. This segment has approximately 21,000 miles of distribution mains; 1,242,000 service pipelines; and 1,361,000 active meters, as well as owns approximately 2,000 miles of transmission pipelines. Its DTE Vantage segment offers metallurgical and petroleum coke to steel and other industries; and power generation, steam production, chilled water production, and wastewater treatment services, as well as compressed air supply to industrial customers. This segment also owns and operates 2 renewable generating plants with a capacity of 70 MWs; and 22 gas recovery sites. Its Energy Trading segment engages in power, natural gas, and environmental marketing and trading; structured transactions; and the optimization of contracted natural gas pipeline transportation and storage positions. The company was founded in 1849 and is based in Detroit, Michigan.",
+      "current_price": 138.06,
+      "previous_close": 138.73,
+      "fifty_two_week_high": 155.75,
+      "fifty_two_week_low": 119.68,
+      "volume": 980604,
+      "avg_volume": 1523709,
+      "pe_ratio": 21.04573,
+      "forward_pe": 16.927229,
+      "peg_ratio": 1.68,
+      "price_to_sales": 1.7245122,
+      "price_to_book": 2.2689698,
+      "ev_to_ebitda": 16.006,
+      "market_cap": 28738996224,
+      "enterprise_value": 57492996096,
+      "eps_trailing": 6.56,
+      "eps_forward": 8.15609,
+      "earnings_growth": 0.119,
+      "revenue_growth": 0.057,
+      "total_revenue": 16664999936,
+      "net_income": 1364999936,
+      "profit_margins": 0.08209,
+      "operating_margins": 0.13765,
+      "return_on_equity": 0.11017,
+      "return_on_assets": 0.02616,
+      "total_debt": 28782000128,
+      "total_cash": 33000000,
+      "debt_to_equity": 227.149,
+      "current_ratio": 0.622,
+      "quick_ratio": 0.281,
+      "free_cash_flow": -2702000128,
+      "dividend_yield_pct": 3.38,
+      "payout_ratio": 0.7104,
+      "target_low": 135.0,
+      "target_mean": 152.10715,
+      "target_high": 168.0,
+      "target_median": 154.5,
+      "recommendation_key": "buy",
+      "recommendation_mean": 2.05882,
+      "number_of_analysts": 14,
+      "implied_upside_pct": 10.174670433145,
       "rec_breakdown": {
-        "strongBuy": 4,
-        "buy": 17,
-        "hold": 4,
+        "strongBuy": 2,
+        "buy": 7,
+        "hold": 8,
         "sell": 0,
         "strongSell": 0
       },
-      "next_earnings_date": "2027-02-10",
-      "earnings_high_est": 7.51,
-      "earnings_low_est": 7.0,
-      "earnings_avg_est": 7.14367,
-      "_ticker_obj": "yfinance.Ticker object <SNDK>"
+      "next_earnings_date": "2027-02-16",
+      "earnings_high_est": 2.42,
+      "earnings_low_est": 2.01,
+      "earnings_avg_est": 2.19705,
+      "_ticker_obj": "yfinance.Ticker object <DTE>"
     },
     "tech": {
-      "latest_price": 102.46,
-      "sma_20": 97.30756225585938,
-      "sma_50": 146.1447996520996,
-      "sma_200": 161.36578395843506,
-      "rsi_14": 45.483580257405045,
-      "rsi_status": "NEUTRAL",
+      "latest_price": 138.06,
+      "sma_20": 137.9029998779297,
+      "sma_50": 132.58460021972655,
+      "sma_200": 139.46416973114015,
+      "rsi_14": 42.19921927658317,
+      "rsi_status": "BEARISH",
       "macd_data": {
-        "macd": -14.209262096754031,
-        "signal": -18.482959277179418,
-        "histogram": 4.273697180425387,
-        "crossover": "BULLISH"
+        "macd": 1.27252688606373,
+        "signal": 1.474664350020681,
+        "histogram": -0.2021374639569511,
+        "crossover": "BEARISH"
       },
       "cross_status": "DEATH_CROSS",
-      "fifty_two_week_pos_pct": 28.780124782060785,
-      "high_52": 294.2987365722656,
-      "low_52": 24.9375,
+      "fifty_two_week_pos_pct": 53.032227790003226,
+      "high_52": 154.3381703666057,
+      "low_52": 119.68000030517578,
       "returns": {
-        "1m": 1.6430449567301553,
-        "3m": -52.837472908030804,
-        "6m": -50.08038976857492,
-        "1y": 258.76920191731654
+        "1m": 2.3652443080766306,
+        "3m": 1.502941744319486,
+        "6m": -1.8715309771829225,
+        "1y": 8.828688367091587
       },
-      "technical_score": 35.0,
+      "technical_score": 31.2,
       "signals": [
-        "Price is 29.9% below 50-day SMA (Bearish)",
+        "Price is 4.1% above 50-day SMA (Bullish)",
         "50-day SMA is below 200-day SMA (Death Cross)",
-        "MACD histogram indicates positive bullish momentum"
+        "MACD histogram indicates negative bearish momentum"
       ]
     },
     "sent": {
-      "combined_polarity": 0.062,
-      "sentiment_score": 52.5,
+      "combined_polarity": 0.0,
+      "sentiment_score": 50.0,
       "label": "NEUTRAL",
       "news_stats": {
-        "polarity": 0.0892063492063492,
-        "subjectivity": 0.13015873015873017,
-        "positive_count": 4,
-        "negative_count": 2,
-        "neutral_count": 9,
+        "polarity": 0.0,
+        "subjectivity": 0.0,
+        "positive_count": 0,
+        "negative_count": 0,
+        "neutral_count": 15,
         "total": 15
       },
       "reddit_stats": {
@@ -677,212 +676,22 @@
         "neutral_count": 0
       },
       "headline_count": 15,
-      "positive_highlights": [
-        "SanDisk Rallies 9% With $100 in Sight: Is SNDK the Best Value in Tech Today? - 24/7 Wall St.",
-        "Analyst Says Sandisk Corp. (SNDK) Offers More Than 100% Upside. Should You Buy? - Yahoo Finance",
-        "SanDisk Stock Moves Higher Despite OpenAI's Revenue Woes - Benzinga"
-      ],
-      "negative_highlights": [
-        "SanDisk Stock Surges Over 12% as AI Storage Demand, Tight Chip Supply Spark Rebound - Benzinga",
-        "SanDisk\u2019s 2027 Setup: Why a $15.5B Buyback Could Send This $90 Stock Past $200 - 24/7 Wall St."
-      ],
-      "recent_headlines": [
-        "SanDisk (SNDK) Pulled Back Despite Strong Results - Yahoo Finance",
-        "What's Going On With Sandisk Stock Wednesday? - Benzinga",
-        "SanDisk\u2019s 2027 Setup: Why a $15.5B Buyback Could Send This $90 Stock Past $200 - 24/7 Wall St.",
-        "Sandisk: Even A NAND Apocalypse Doesn't Justify This Price (NASDAQ:SNDK) - Seeking Alpha",
-        "Is Sandisk Stock Outperforming the Dow? - Yahoo Finance"
-      ]
-    },
-    "qual": {
-      "priced_in": {
-        "valuation_tier": "Value / Low Expectation",
-        "priced_in_points": [
-          "Low P/E ratio suggests market is pricing in modest growth or cyclical headwinds.",
-          "Forward P/E is 55.8% lower than trailing P/E, pricing in robust earnings recovery/growth."
-        ]
-      },
-      "macro_policy": {
-        "macro_factors": [
-          "Operating in United States under Federal Reserve (FED) interest rate policy environment.",
-          "Consumer sentiment and discretionary spending impact demand during inflation/rate shifts."
-        ],
-        "policy_risks": [
-          "Antitrust oversight, data privacy laws, and international tariff trade policies affect cross-border supply chains."
-        ]
-      },
-      "moat": {
-        "moat_tier": "Wide Moat",
-        "moat_score": 100.0,
-        "reasons": [
-          "Strong Return on Equity (ROE: 141.2%), indicating high capital efficiency and competitive advantage.",
-          "High net profit margin (67.0%), demonstrating pricing power.",
-          "Mega-cap scale ($116.63B) provides massive distribution and cost advantages."
-        ]
-      },
-      "qualitative_score": 80.0
-    },
-    "sig": {
-      "composite_score": 77.1,
-      "signal": "BUY",
-      "confidence_pct": 67.4,
-      "pillar_scores": {
-        "fundamentals": 100.0,
-        "valuation": 80.0,
-        "technicals": 35.0,
-        "sentiment": 52.5,
-        "analyst": 100.0,
-        "macro_moat": 80.0
-      },
-      "key_positives": [
-        "Exceptional Return on Equity (141.2%)",
-        "High profit margin (67.0%)",
-        "Strong YoY revenue growth (377.9%)",
-        "Low debt-to-equity ratio (1.1)"
-      ],
-      "key_risks": [
-        "Price is 29.9% below 50-day SMA (Bearish)",
-        "50-day SMA is below 200-day SMA (Death Cross)"
-      ]
-    }
-  },
-  "VOO": {
-    "data": {
-      "symbol": "VOO",
-      "company_name": "Vanguard S&P 500 ETF",
-      "exchange_info": {
-        "country": "United States",
-        "exchange": "NYSE/NASDAQ",
-        "central_bank": "Federal Reserve (FED)",
-        "currency_symbol": "$"
-      },
-      "currency": "USD",
-      "sector": "N/A",
-      "industry": "N/A",
-      "summary": "The fund manager employs an indexing investment approach designed to track the performance of the Standard & Poor's 500 Index, a widely recognized benchmark of U.S. stock market performance that is dominated by the stocks of large U.S. companies. The advisor attempts to replicate the target index by investing all, or substantially all, of its assets in the stocks that make up the index, holding each stock in approximately the same proportion as its weighting in the index. The fund is non-diversified.",
-      "current_price": 669.37,
-      "previous_close": 679.48,
-      "fifty_two_week_high": 718.47,
-      "fifty_two_week_low": 578.46,
-      "volume": 6947009,
-      "avg_volume": 8826269,
-      "pe_ratio": 22.613188,
-      "forward_pe": null,
-      "peg_ratio": null,
-      "price_to_sales": null,
-      "price_to_book": null,
-      "ev_to_ebitda": null,
-      "market_cap": null,
-      "enterprise_value": null,
-      "eps_trailing": null,
-      "eps_forward": null,
-      "earnings_growth": null,
-      "revenue_growth": null,
-      "total_revenue": null,
-      "net_income": null,
-      "profit_margins": null,
-      "operating_margins": null,
-      "return_on_equity": null,
-      "return_on_assets": null,
-      "total_debt": null,
-      "total_cash": null,
-      "debt_to_equity": null,
-      "current_ratio": null,
-      "quick_ratio": null,
-      "free_cash_flow": null,
-      "dividend_yield_pct": 1.1,
-      "payout_ratio": null,
-      "target_low": null,
-      "target_mean": null,
-      "target_high": null,
-      "target_median": null,
-      "recommendation_key": "N/A",
-      "recommendation_mean": null,
-      "number_of_analysts": 0,
-      "implied_upside_pct": null,
-      "rec_breakdown": {
-        "strongBuy": 0,
-        "buy": 0,
-        "hold": 0,
-        "sell": 0,
-        "strongSell": 0
-      },
-      "next_earnings_date": "Unknown",
-      "earnings_high_est": null,
-      "earnings_low_est": null,
-      "earnings_avg_est": null,
-      "_ticker_obj": "yfinance.Ticker object <VOO>"
-    },
-    "tech": {
-      "latest_price": 669.37,
-      "sma_20": 674.8434967041015,
-      "sma_50": 693.0151379394531,
-      "sma_200": 673.1424893188477,
-      "rsi_14": 40.183170293471754,
-      "rsi_status": "BEARISH",
-      "macd_data": {
-        "macd": -5.942518506137844,
-        "signal": -7.8440530363370025,
-        "histogram": 1.9015345301991582,
-        "crossover": "BULLISH"
-      },
-      "cross_status": "GOLDEN_CROSS",
-      "fifty_two_week_pos_pct": 65.70485911667467,
-      "high_52": 718.469970703125,
-      "low_52": 575.3010860201117,
-      "returns": {
-        "1m": -0.6825186437202868,
-        "3m": -4.684031789609122,
-        "6m": -0.9761200477035659,
-        "1y": 7.391306451033275
-      },
-      "technical_score": 59.9,
-      "signals": [
-        "Price is 3.4% below 50-day SMA (Bearish)",
-        "50-day SMA is above 200-day SMA (Golden Cross)",
-        "MACD histogram indicates positive bullish momentum"
-      ]
-    },
-    "sent": {
-      "combined_polarity": 0.263,
-      "sentiment_score": 60.5,
-      "label": "VERY BULLISH",
-      "news_stats": {
-        "polarity": 0.3451851851851852,
-        "subjectivity": 0.5414814814814816,
-        "positive_count": 10,
-        "negative_count": 0,
-        "neutral_count": 5,
-        "total": 15
-      },
-      "reddit_stats": {
-        "polarity": 0.07178571428571429,
-        "subjectivity": 0.1117857142857143,
-        "positive_count": 2,
-        "negative_count": 0,
-        "neutral_count": 8,
-        "total": 10
-      },
-      "headline_count": 25,
-      "positive_highlights": [
-        "Warren Buffett Favored Vanguard\u2019s S&P 500 Strategy: How Investors Can Replicate It With VOO - Yahoo Finance",
-        "Warren Buffett Favored Vanguard\u2019s S&P 500 Strategy: How Investors Can Replicate It With VOO - Benzinga",
-        "Can Vanguard's Value ETF Crush VOO and VUG Again in 2027? - The Motley Fool"
-      ],
+      "positive_highlights": [],
       "negative_highlights": [],
       "recent_headlines": [
-        "If I Were in My 30s, I'd Buy This 1 ETF Warren Buffett Recommended and Hold It for 30 Years - Yahoo Finance",
-        "Can Vanguard's Value ETF Crush VOO and VUG Again in 2027? - The Motley Fool",
-        "3 ETFs That Can Generate 12%+ Returns, According to the AI Analyst - TipRanks",
-        "Warren Buffett Favored Vanguard\u2019s S&P 500 Strategy: How Investors Can Replicate It With VOO - Benzinga",
-        "If You'd Invested $1,000 in VOO 10 Years Ago, You'd Be Holding a Different Fund Today. Here's What Changed. - Yahoo Finance"
+        "DTE Energy Company (DTE) Stock Forecasts - Yahoo! Finance Canada",
+        "Prediction: DTE Energy Stock Could Deliver a Surprise Over the Next Year - 24/7 Wall St.",
+        "DTE Energy Co. stock underperforms Wednesday when compared to competitors despite daily gains - MarketWatch",
+        "DTE ENERGY CO Insider Trading Activity - Stock Titan",
+        "DTE Energy executive Matthew Paul sells $277k in stock - Investing.com"
       ]
     },
     "qual": {
       "priced_in": {
         "valuation_tier": "Fair Value Range",
         "priced_in_points": [
-          "P/E ratio reflects balanced market expectations for mid-range growth."
+          "P/E ratio reflects balanced market expectations for mid-range growth.",
+          "Forward P/E is 19.6% lower than trailing P/E, pricing in robust earnings recovery/growth."
         ]
       },
       "macro_policy": {
@@ -904,29 +713,35 @@
       "qualitative_score": 50.0
     },
     "sig": {
-      "composite_score": 54.1,
+      "composite_score": 50.0,
       "signal": "HOLD",
-      "confidence_pct": 84.5,
+      "confidence_pct": 71.7,
       "pillar_scores": {
-        "fundamentals": 50.0,
-        "valuation": 55.0,
-        "technicals": 59.9,
-        "sentiment": 60.5,
-        "analyst": 50.0,
+        "fundamentals": 27.0,
+        "valuation": 65.0,
+        "technicals": 31.2,
+        "sentiment": 50.0,
+        "analyst": 87.0,
         "macro_moat": 50.0
       },
       "key_positives": [
-        "50-day SMA is above 200-day SMA (Golden Cross)"
+        "Low P/S ratio (1.72x)",
+        "Moderate price target upside (+10.2%)",
+        "Bullish analyst consensus (Buy)",
+        "100% of analyst ratings are Buy/Strong Buy"
       ],
       "key_risks": [
-        "Price is 3.4% below 50-day SMA (Bearish)"
+        "Elevated debt-to-equity ratio (227.1)",
+        "Current ratio below 1.0 (0.62)",
+        "Negative free cash flow generation",
+        "50-day SMA is below 200-day SMA (Death Cross)"
       ]
     }
   },
-  "MU": {
+  "ECC": {
     "data": {
-      "symbol": "MU",
-      "company_name": "Micron Technology, Inc.",
+      "symbol": "ECC",
+      "company_name": "Eagle Point Credit Company",
       "exchange_info": {
         "country": "United States",
         "exchange": "NYSE/NASDAQ",
@@ -934,101 +749,102 @@
         "currency_symbol": "$"
       },
       "currency": "USD",
-      "sector": "Technology",
-      "industry": "Semiconductors",
-      "summary": "Micron Technology, Inc. engages in the provision of semiconductor memory and storage products in the United States, Taiwan, Mainland China, other Asia Pacific countries, Japan, Europe, and internationally. It operates through Cloud Memory Business Unit, Core Data Center Business Unit, Mobile and Client Business Unit, and Automotive and Embedded Business Unit segments. The company provides dynamic random access memory (DRAM) products, including High-Bandwidth Memory, doublie data rate, low-power DRAM, and graphics DRAM products; NAND products comprising solid state drives, managed NAND, and multi-chip packages; and NOR products. The company sells its products under the Micron brand name and private labels through its own direct sales force, sales or representative offices, as well as through distributors, retailers, and independent sales representatives. Micron Technology, Inc. was founded in 1978 and is headquartered in Boise, Idaho.",
-      "current_price": 727.08,
-      "previous_close": 761.1,
-      "fifty_two_week_high": 1255.0,
-      "fifty_two_week_low": 221.69,
-      "volume": 35517236,
-      "avg_volume": 30342888,
-      "pe_ratio": 9.781784,
-      "forward_pe": 3.5660942,
-      "peg_ratio": 0.14,
-      "price_to_sales": 6.1956635,
-      "price_to_book": 5.9426236,
-      "ev_to_ebitda": 7.207,
-      "market_cap": 825188024320,
-      "enterprise_value": 784380198912,
-      "eps_trailing": 74.33,
-      "eps_forward": 203.88693,
-      "earnings_growth": 10.595,
-      "revenue_growth": 3.793,
-      "total_revenue": 133188001792,
-      "net_income": 84968996864,
-      "profit_margins": 0.63796,
-      "operating_margins": 0.74586,
-      "return_on_equity": 0.8826,
-      "return_on_assets": 0.44557,
-      "total_debt": 5178999808,
-      "total_cash": 43434000384,
-      "debt_to_equity": 3.743,
-      "current_ratio": 3.314,
-      "quick_ratio": 2.898,
-      "free_cash_flow": 29140250624,
-      "dividend_yield_pct": 8.0,
-      "payout_ratio": 0.0070999996,
-      "target_low": 361.0,
-      "target_mean": 1499.6888,
-      "target_high": 3000.0,
-      "target_median": 1520.0,
-      "recommendation_key": "strong_buy",
-      "recommendation_mean": 1.32653,
-      "number_of_analysts": 45,
-      "implied_upside_pct": 106.26186939538975,
+      "sector": "Financial Services",
+      "industry": "Asset Management",
+      "summary": "Eagle Point Credit Company is a closed ended fund launched and managed by Eagle Point Credit Management LLC. It invests in fixed income markets of the United States. The fund invests equity and junior debt tranches of collateralized loan obligations consisting primarily of below investment grade U.S. senior secured loans. Eagle Point Credit Company was formed on March 24, 2014 and is domiciled in the United States.",
+      "current_price": 2.72,
+      "previous_close": 2.74,
+      "fifty_two_week_high": 6.32,
+      "fifty_two_week_low": 2.065,
+      "volume": 672169,
+      "avg_volume": 1437895,
+      "pe_ratio": null,
+      "forward_pe": 3.7260273,
+      "peg_ratio": null,
+      "price_to_sales": 1.8586347,
+      "price_to_book": 0.65259117,
+      "ev_to_ebitda": null,
+      "market_cap": 362807200,
+      "enterprise_value": 809361984,
+      "eps_trailing": -1.3,
+      "eps_forward": 0.73,
+      "earnings_growth": null,
+      "revenue_growth": 0.225,
+      "total_revenue": 195200912,
+      "net_income": -204722192,
+      "profit_margins": -0.92484003,
+      "operating_margins": 0.75161004,
+      "return_on_equity": -0.18916,
+      "return_on_assets": 0.06949,
+      "total_debt": 248663120,
+      "total_cash": 36972504,
+      "debt_to_equity": 31.443,
+      "current_ratio": 2.698,
+      "quick_ratio": 2.459,
+      "free_cash_flow": 68199568,
+      "dividend_yield_pct": 26.47,
+      "payout_ratio": 20.0,
+      "target_low": 3.0,
+      "target_mean": 7.75,
+      "target_high": 20.0,
+      "target_median": 4.0,
+      "recommendation_key": "none",
+      "recommendation_mean": null,
+      "number_of_analysts": 4,
+      "implied_upside_pct": 184.92647058823525,
       "rec_breakdown": {
-        "strongBuy": 8,
-        "buy": 37,
-        "hold": 4,
+        "strongBuy": 0,
+        "buy": 4,
+        "hold": 2,
         "sell": 0,
         "strongSell": 0
       },
-      "next_earnings_date": "2026-12-17",
-      "earnings_high_est": 40.2,
-      "earnings_low_est": 35.85,
-      "earnings_avg_est": 38.19019,
-      "_ticker_obj": "yfinance.Ticker object <MU>"
+      "next_earnings_date": "Unknown",
+      "earnings_high_est": 0.18,
+      "earnings_low_est": 0.16,
+      "earnings_avg_est": 0.174,
+      "_ticker_obj": "yfinance.Ticker object <ECC>"
     },
     "tech": {
-      "latest_price": 727.08,
-      "sma_20": 708.6695037841797,
-      "sma_50": 855.2492626953125,
-      "sma_200": 785.3233160400391,
-      "rsi_14": 45.878189356025764,
-      "rsi_status": "NEUTRAL",
+      "latest_price": 2.72,
+      "sma_20": 2.4359869837760924,
+      "sma_50": 2.6864598417282104,
+      "sma_200": 3.2955561447143555,
+      "rsi_14": 70.10309759799433,
+      "rsi_status": "OVERBOUGHT",
       "macd_data": {
-        "macd": -36.80392341720096,
-        "signal": -52.96014695682754,
-        "histogram": 16.15622353962658,
+        "macd": 0.01609322654412093,
+        "signal": -0.0440475806136534,
+        "histogram": 0.06014080715777433,
         "crossover": "BULLISH"
       },
-      "cross_status": "GOLDEN_CROSS",
-      "fifty_two_week_pos_pct": 48.94073384325407,
-      "high_52": 1254.6095437059498,
-      "low_52": 221.4385183204769,
+      "cross_status": "DEATH_CROSS",
+      "fifty_two_week_pos_pct": 22.07909563770793,
+      "high_52": 5.031606812892531,
+      "low_52": 2.065000057220459,
       "returns": {
-        "1m": 10.7695095559039,
-        "3m": -27.29945908259779,
-        "6m": -23.383378553031818,
-        "1y": 206.84840418903883
+        "1m": 23.033345537624193,
+        "3m": -26.005494600288515,
+        "6m": -25.175595525426566,
+        "1y": -44.828000518810406
       },
-      "technical_score": 60.0,
+      "technical_score": 48.9,
       "signals": [
-        "Price is 15.0% below 50-day SMA (Bearish)",
-        "50-day SMA is above 200-day SMA (Golden Cross)",
+        "Price is 1.2% above 50-day SMA (Bullish)",
+        "50-day SMA is below 200-day SMA (Death Cross)",
+        "RSI is overbought at 70.1 (Pullback Risk)",
         "MACD histogram indicates positive bullish momentum"
       ]
     },
     "sent": {
-      "combined_polarity": 0.024,
-      "sentiment_score": 50.9,
+      "combined_polarity": 0.054,
+      "sentiment_score": 52.2,
       "label": "NEUTRAL",
       "news_stats": {
-        "polarity": 0.033829966329966335,
-        "subjectivity": 0.13245791245791247,
-        "positive_count": 4,
-        "negative_count": 1,
+        "polarity": 0.07700757575757573,
+        "subjectivity": 0.19224747474747475,
+        "positive_count": 3,
+        "negative_count": 2,
         "neutral_count": 10,
         "total": 15
       },
@@ -1041,28 +857,212 @@
       },
       "headline_count": 15,
       "positive_highlights": [
-        "Micron Just Gained 16% in a Week. Will MU Stock Hit $500 or $1,000 First? - 24/7 Wall St.",
-        "Micron Stock Falls as New Memory Rival Is Listing on the U.S. Market - Barron's",
-        "Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street - TradingView"
+        "Eagle Point Credit (ECC) Stock Sees Split Analyst Revisions As Fair Value Falls - Yahoo Finance",
+        "Eagle Point: The Preferreds Offer Good Risk-Reward With A 10% Yield (NYSE:ECC) - Seeking Alpha",
+        "Eagle Point Credit: A New Strategy Has Not Changed The Market's Opinion - Seeking Alpha"
       ],
       "negative_highlights": [
-        "A 64-Year-Old Who Bought 1,000 Micron Shares at $234 Just Watched a Report on OpenAI\u2019s Revenue Send It Down 5%. Here\u2019s What\u2019s Left of His $493,000 Gain - Yahoo Finance"
+        "Eagle Point Credit Company Announces Second Quarter 2026 Financial Results and Fourth Quarter 2026 Common and Preferred Distributions - Yahoo Finance",
+        "Eagle Point Credit: I Avoid Common Stock For Now, Focus On Senior Securities (NYSE:ECC) - Seeking Alpha"
       ],
       "recent_headlines": [
-        "Micron Stock Falls as New Memory Rival Is Listing on the U.S. Market - Barron's",
-        "A 64-Year-Old Who Bought 1,000 Micron Shares at $234 Just Watched a Report on OpenAI\u2019s Revenue Send It Down 5%. Here\u2019s What\u2019s Left of His $493,000 Gain - Yahoo Finance",
-        "Why Is Micron Technology Stock Gaining Thursday? - Benzinga",
-        "Micron Stock: Is the 2028 Memory Outlook Too Bearish? - I/O Fund",
-        "Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street - TradingView"
+        "Eagle Point Credit Company Inc. Q3 2026 Earnings Call Summary - Yahoo Finance",
+        "What Eagle Point Credit (ECC) Said on Its Q3 Earnings Call - TradingView",
+        "Eagle Point Credit: I Avoid Common Stock For Now, Focus On Senior Securities (NYSE:ECC) - Seeking Alpha",
+        "ECC - Eagle Point Credit Company Stock Price and Quote - Finviz",
+        "Eagle Point Credit Company Schedules Release of Third Quarter 2026 Financial Results on Friday, November 13, 2026 - Yahoo Finance"
       ]
     },
     "qual": {
       "priced_in": {
-        "valuation_tier": "Value / Low Expectation",
+        "valuation_tier": "Moderate",
         "priced_in_points": [
-          "Low P/E ratio suggests market is pricing in modest growth or cyclical headwinds.",
-          "Forward P/E is 63.5% lower than trailing P/E, pricing in robust earnings recovery/growth.",
-          "PEG ratio of 0.14 suggests stock may be undervalued relative to expected growth."
+          "Market pricing reflects baseline sector performance."
+        ]
+      },
+      "macro_policy": {
+        "macro_factors": [
+          "Operating in United States under Federal Reserve (FED) interest rate policy environment.",
+          "Interest rate yield curve directly impacts net interest margin (NIM) and loan volume demand."
+        ],
+        "policy_risks": [
+          "Subject to banking regulatory capital requirements (e.g. APRA for Australia, Fed/OCC for US, Basel III)."
+        ]
+      },
+      "moat": {
+        "moat_tier": "Weak / No Moat",
+        "moat_score": 20.0,
+        "reasons": [
+          "Low Return on Equity (ROE: -18.9%), indicating margin pressure or weak capital efficiency.",
+          "Thin net profit margin (-92.5%), making company vulnerable to cost inflation."
+        ]
+      },
+      "qualitative_score": 32.0
+    },
+    "sig": {
+      "composite_score": 60.9,
+      "signal": "HOLD",
+      "confidence_pct": 73.9,
+      "pillar_scores": {
+        "fundamentals": 63.0,
+        "valuation": 70.0,
+        "technicals": 48.9,
+        "sentiment": 52.2,
+        "analyst": 85.0,
+        "macro_moat": 32.0
+      },
+      "key_positives": [
+        "Strong YoY revenue growth (22.5%)",
+        "Low debt-to-equity ratio (31.4)",
+        "Positive free cash flow generation",
+        "Attractive Forward P/E (3.7x)"
+      ],
+      "key_risks": [
+        "Subpar Return on Equity (-18.9%)",
+        "Thin profit margin (-92.5%)",
+        "50-day SMA is below 200-day SMA (Death Cross)",
+        "RSI is overbought at 70.1 (Pullback Risk)"
+      ]
+    }
+  },
+  "TSLA": {
+    "data": {
+      "symbol": "TSLA",
+      "company_name": "Tesla, Inc.",
+      "exchange_info": {
+        "country": "United States",
+        "exchange": "NYSE/NASDAQ",
+        "central_bank": "Federal Reserve (FED)",
+        "currency_symbol": "$"
+      },
+      "currency": "USD",
+      "sector": "Consumer Cyclical",
+      "industry": "Auto Manufacturers",
+      "summary": "Tesla, Inc. designs, develops, manufactures, leases, and sells electric vehicles, and energy generation and storage systems in the United States, China, and internationally. The company operates in two segments, Automotive; and Energy Generation and Storage. The company offers electric vehicles, as well as sells automotive regulatory credits; and non-warranty maintenance services and collision, automotive insurance services, as well as part sales and retail merchandise sale. It also provides sedans and sport utility vehicles through direct and used vehicle sales, a network of Tesla Superchargers, and in-app upgrades; purchase financing and leasing services; services for electric vehicles through its company-owned service locations and Tesla mobile service technicians; and vehicle limited warranties and extended service plans. In addition, the company engages in the design, manufacture, installation, sale, and leasing of solar energy generation and energy storage products, and related services to residential, commercial, and industrial customers and utilities through its website, stores, and galleries, as well as through a network of channel partners. Further, it provides services and repairs to its energy product customers, including under warranty and extended service plans; and various financing options to its residential customers; lithium-ion battery energy storage products, such as Powerwall and Megapack; energy generation products, including solar panels and solar roof; self-driving development and artificial intelligence software, vehicle control and infotainment software, and battery and powertrain. The company was formerly known as Tesla Motors, Inc. and changed its name to Tesla, Inc. in February 2017. Tesla, Inc. was incorporated in 2003 and is headquartered in Austin, Texas.",
+      "current_price": 410.65,
+      "previous_close": 424.76,
+      "fifty_two_week_high": 498.83,
+      "fifty_two_week_low": 297.38,
+      "volume": 30369847,
+      "avg_volume": 35887117,
+      "pe_ratio": 451.2637,
+      "forward_pe": 190.18442,
+      "peg_ratio": 41.87,
+      "price_to_sales": 15.672493,
+      "price_to_book": 18.180008,
+      "ev_to_ebitda": 155.925,
+      "market_cap": 1623200104448,
+      "enterprise_value": 1594798112768,
+      "eps_trailing": 0.91,
+      "eps_forward": 2.15922,
+      "earnings_growth": -0.436,
+      "revenue_growth": -0.002,
+      "total_revenue": 103569997824,
+      "net_income": 3220000000,
+      "profit_margins": 0.031070001,
+      "operating_margins": 0.03403,
+      "return_on_equity": 0.03844,
+      "return_on_assets": 0.01512,
+      "total_debt": 16444999680,
+      "total_cash": 45447000064,
+      "debt_to_equity": 18.295,
+      "current_ratio": 1.739,
+      "quick_ratio": 1.239,
+      "free_cash_flow": 5210999808,
+      "dividend_yield_pct": 0.0,
+      "payout_ratio": 0.0,
+      "target_low": 128.11,
+      "target_mean": 422.70853,
+      "target_high": 600.0,
+      "target_median": 443.5,
+      "recommendation_key": "buy",
+      "recommendation_mean": 2.2,
+      "number_of_analysts": 41,
+      "implied_upside_pct": 2.93644953123098,
+      "rec_breakdown": {
+        "strongBuy": 6,
+        "buy": 16,
+        "hold": 22,
+        "sell": 1,
+        "strongSell": 0
+      },
+      "next_earnings_date": "2027-01-27",
+      "earnings_high_est": 0.88,
+      "earnings_low_est": 0.36,
+      "earnings_avg_est": 0.5033,
+      "_ticker_obj": "yfinance.Ticker object <TSLA>"
+    },
+    "tech": {
+      "latest_price": 410.65,
+      "sma_20": 390.3414993286133,
+      "sma_50": 382.2777990722656,
+      "sma_200": 381.1548490905762,
+      "rsi_14": 56.5459770182378,
+      "rsi_status": "BULLISH",
+      "macd_data": {
+        "macd": 10.046452295079405,
+        "signal": 5.968062145512506,
+        "histogram": 4.078390149566899,
+        "crossover": "BULLISH"
+      },
+      "cross_status": "GOLDEN_CROSS",
+      "fifty_two_week_pos_pct": 56.22735438705563,
+      "high_52": 498.8299865722656,
+      "low_52": 297.3800048828125,
+      "returns": {
+        "1m": 19.48267249059983,
+        "3m": 11.541176639298145,
+        "6m": 0.4156957432998265,
+        "1y": -9.747252747252755
+      },
+      "technical_score": 91.1,
+      "signals": [
+        "Price is 7.4% above 50-day SMA (Bullish)",
+        "50-day SMA is above 200-day SMA (Golden Cross)",
+        "MACD histogram indicates positive bullish momentum"
+      ]
+    },
+    "sent": {
+      "combined_polarity": 0.07,
+      "sentiment_score": 52.8,
+      "label": "NEUTRAL",
+      "news_stats": {
+        "polarity": 0.1,
+        "subjectivity": 0.14259259259259258,
+        "positive_count": 4,
+        "negative_count": 0,
+        "neutral_count": 11,
+        "total": 15
+      },
+      "reddit_stats": {
+        "polarity": 0.0,
+        "subjectivity": 0.0,
+        "positive_count": 0,
+        "negative_count": 0,
+        "neutral_count": 0
+      },
+      "headline_count": 15,
+      "positive_highlights": [
+        "Tesla And SpaceX Merger: Makes Perfect Sense (NASDAQ:TSLA) - Seeking Alpha",
+        "Tesla (TSLA) Registers a Bigger Fall Than the Market: Important Facts to Note - Yahoo Finance",
+        "Is Tesla\u2019s (TSLA) Stock Really Priced Like a Car Company? - Yahoo Finance"
+      ],
+      "negative_highlights": [],
+      "recent_headlines": [
+        "Tesla (TSLA) Registers a Bigger Fall Than the Market: Important Facts to Note - Yahoo Finance",
+        "TSLA Stock Soaring Over $420 Could Make Tesla, SpaceX Merger Trickier, Warns Ross Gerber: \u2018Just Merge and - Benzinga",
+        "Tesla-SpaceX: Dear Tesla Shareholder, Please Do Not Cross A Shark With A Lion (TSLA) - Seeking Alpha",
+        "TSLA Stock Soaring Over $420 Could Make Tesla, SpaceX Merger Trickier, Warns Ross Gerber: \u2018Just Merge and Move On\u2019 - TradingView",
+        "Tesla, Inc. (TSLA) Stock Forecasts - Yahoo! Finance Canada"
+      ]
+    },
+    "qual": {
+      "priced_in": {
+        "valuation_tier": "High Growth Premium",
+        "priced_in_points": [
+          "High P/E ratio indicates market has priced in strong future earnings acceleration.",
+          "Forward P/E is 57.9% lower than trailing P/E, pricing in robust earnings recovery/growth.",
+          "PEG ratio of 41.87 signals premium valuation relative to growth rate."
         ]
       },
       "macro_policy": {
@@ -1075,36 +1075,38 @@
         ]
       },
       "moat": {
-        "moat_tier": "Wide Moat",
-        "moat_score": 100.0,
+        "moat_tier": "Narrow Moat",
+        "moat_score": 50.0,
         "reasons": [
-          "Strong Return on Equity (ROE: 88.3%), indicating high capital efficiency and competitive advantage.",
-          "High net profit margin (63.8%), demonstrating pricing power.",
-          "Mega-cap scale ($825.19B) provides massive distribution and cost advantages."
+          "Low Return on Equity (ROE: 3.8%), indicating margin pressure or weak capital efficiency.",
+          "Mega-cap scale ($1.62T) provides massive distribution and cost advantages."
         ]
       },
-      "qualitative_score": 80.0
+      "qualitative_score": 50.0
     },
     "sig": {
-      "composite_score": 83.6,
-      "signal": "STRONG BUY",
-      "confidence_pct": 72.7,
+      "composite_score": 53.1,
+      "signal": "HOLD",
+      "confidence_pct": 65.9,
       "pillar_scores": {
-        "fundamentals": 100.0,
-        "valuation": 95.0,
-        "technicals": 60.0,
-        "sentiment": 50.9,
-        "analyst": 100.0,
-        "macro_moat": 80.0
+        "fundamentals": 51.0,
+        "valuation": 11.0,
+        "technicals": 91.1,
+        "sentiment": 52.8,
+        "analyst": 77.0,
+        "macro_moat": 50.0
       },
       "key_positives": [
-        "Exceptional Return on Equity (88.3%)",
-        "High profit margin (63.8%)",
-        "Strong YoY revenue growth (379.3%)",
-        "Low debt-to-equity ratio (3.7)"
+        "Low debt-to-equity ratio (18.3)",
+        "Positive free cash flow generation",
+        "Bullish analyst consensus (Buy)",
+        "96% of analyst ratings are Buy/Strong Buy"
       ],
       "key_risks": [
-        "Price is 15.0% below 50-day SMA (Bearish)"
+        "Subpar Return on Equity (3.8%)",
+        "Declining YoY revenue (-0.2%)",
+        "High P/E ratio (451.3x)",
+        "Elevated Forward P/E (190.2x)"
       ]
     }
   }
