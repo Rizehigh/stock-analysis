@@ -70,13 +70,13 @@
       "latest_price": 138.81,
       "sma_20": 156.8635395050049,
       "sma_50": 194.41497146606446,
-      "sma_200": 201.21643390655518,
+      "sma_200": 201.2164337539673,
       "rsi_14": 39.87307875352812,
       "rsi_status": "BEARISH",
       "macd_data": {
-        "macd": -13.489205207263808,
-        "signal": -14.634393693774198,
-        "histogram": 1.1451884865103903,
+        "macd": -13.489205207319685,
+        "signal": -14.634393693856365,
+        "histogram": 1.1451884865366804,
         "crossover": "BULLISH"
       },
       "cross_status": "DEATH_CROSS",
@@ -97,15 +97,15 @@
       ]
     },
     "sent": {
-      "combined_polarity": -0.008,
-      "sentiment_score": 49.7,
+      "combined_polarity": 0.008,
+      "sentiment_score": 50.3,
       "label": "NEUTRAL",
       "news_stats": {
-        "polarity": -0.012037037037037039,
-        "subjectivity": 0.10703703703703704,
-        "positive_count": 2,
+        "polarity": 0.011296296296296294,
+        "subjectivity": 0.14370370370370372,
+        "positive_count": 3,
         "negative_count": 2,
-        "neutral_count": 11,
+        "neutral_count": 10,
         "total": 15
       },
       "reddit_stats": {
@@ -117,6 +117,7 @@
       },
       "headline_count": 15,
       "positive_highlights": [
+        "Full Production of Vera Rubin Platform Strengthens NVIDIA Corporation (NVDA) - Yahoo Finance",
         "Nvidia Stock Price Prediction 2026, 2027-2040: Can NVDA Become the First $6 Trillion AI Giant - Coinpedia",
         "SA Asks: What should Nvidia investors be watching for near term? (NVDA:NASDAQ) - Seeking Alpha"
       ],
@@ -125,11 +126,11 @@
         "Nvidia: Biggest Mispricing In The Past 10 Years Should Excite Us (NASDAQ:NVDA) - Seeking Alpha"
       ],
       "recent_headlines": [
-        "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance UK",
+        "META_TITLE_QUOTE - Yahoo Finance",
         "Why Nvidia Stock Just Dropped Again - Nasdaq",
         "SA Asks: What should Nvidia investors be watching for near term? (NVDA:NASDAQ) - Seeking Alpha",
-        "NVIDIA Falls 19% YTD: Why Investors Should Hold NVDA Stock for Now - The Globe and Mail"
+        "NVIDIA Falls 19% YTD: Why Investors Should Hold NVDA Stock for Now - The Globe and Mail",
+        "Nvidia Stock Tumbles Amid 10-Q Filing Delay Reports - Benzinga"
       ]
     },
     "qual": {
@@ -162,14 +163,14 @@
       "qualitative_score": 80.0
     },
     "sig": {
-      "composite_score": 78.2,
+      "composite_score": 78.3,
       "signal": "BUY",
-      "confidence_pct": 62.0,
+      "confidence_pct": 62.1,
       "pillar_scores": {
         "fundamentals": 100.0,
         "valuation": 95.0,
         "technicals": 25.0,
-        "sentiment": 49.7,
+        "sentiment": 50.3,
         "analyst": 100.0,
         "macro_moat": 80.0
       },
@@ -284,15 +285,15 @@
       ]
     },
     "sent": {
-      "combined_polarity": 0.061,
-      "sentiment_score": 52.4,
+      "combined_polarity": 0.075,
+      "sentiment_score": 53.0,
       "label": "NEUTRAL",
       "news_stats": {
-        "polarity": 0.08666666666666666,
-        "subjectivity": 0.16666666666666666,
+        "polarity": 0.10666666666666666,
+        "subjectivity": 0.14,
         "positive_count": 6,
-        "negative_count": 2,
-        "neutral_count": 7,
+        "negative_count": 1,
+        "neutral_count": 8,
         "total": 15
       },
       "reddit_stats": {
@@ -304,13 +305,12 @@
       },
       "headline_count": 15,
       "positive_highlights": [
-        "The Bull Case for Strategy Stock Is About More Than Bitcoin - 24/7 Wall St.",
         "MSTR vs. XYZ: Which Bitcoin-Linked Stock Is the Better Investment Now? - Nasdaq",
+        "The Bull Case for Strategy Stock Is About More Than Bitcoin - 24/7 Wall St.",
         "Is It Worth Investing in Strategy (MSTR) Based on Wall Street's Bullish Views? - Yahoo Finance"
       ],
       "negative_highlights": [
-        "Strategy Slides as Bitcoin Sinks Toward $50,000, Holdings Now 33% Below Cost Basis - Benzinga",
-        "Strategy Had a Negative November, but Michael Saylor\u2019s Holding His Bitcoin: Where\u2019s the Floor for MSTR Stock? - Yahoo Finance"
+        "Strategy Slides as Bitcoin Sinks Toward $50,000, Holdings Now 33% Below Cost Basis - Benzinga"
       ],
       "recent_headlines": [
         "META_TITLE_QUOTE - Yahoo Finance",
@@ -347,14 +347,14 @@
       "qualitative_score": 32.0
     },
     "sig": {
-      "composite_score": 47.1,
+      "composite_score": 47.2,
       "signal": "HOLD",
       "confidence_pct": 60.1,
       "pillar_scores": {
         "fundamentals": 19.0,
         "valuation": 65.0,
         "technicals": 22.0,
-        "sentiment": 52.4,
+        "sentiment": 53.0,
         "analyst": 100.0,
         "macro_moat": 32.0
       },
@@ -369,6 +369,193 @@
         "Thin profit margin (0.0%)",
         "Declining YoY revenue (-2.5%)",
         "Negative free cash flow generation"
+      ]
+    }
+  },
+  "ECC": {
+    "data": {
+      "symbol": "ECC",
+      "company_name": "Eagle Point Credit Company",
+      "exchange_info": {
+        "country": "United States",
+        "exchange": "NYSE/NASDAQ",
+        "central_bank": "Federal Reserve (FED)",
+        "currency_symbol": "$"
+      },
+      "currency": "USD",
+      "sector": "Financial Services",
+      "industry": "Asset Management",
+      "summary": "Eagle Point Credit Company is a closed ended fund launched and managed by Eagle Point Credit Management LLC. It invests in fixed income markets of the United States. The fund invests equity and junior debt tranches of collateralized loan obligations consisting primarily of below investment grade U.S. senior secured loans. Eagle Point Credit Company was formed on March 24, 2014 and is domiciled in the United States.",
+      "current_price": 2.72,
+      "previous_close": 2.74,
+      "fifty_two_week_high": 6.32,
+      "fifty_two_week_low": 2.065,
+      "volume": 672169,
+      "avg_volume": 1437895,
+      "pe_ratio": null,
+      "forward_pe": 3.7260273,
+      "peg_ratio": null,
+      "price_to_sales": 1.8586347,
+      "price_to_book": 0.65259117,
+      "ev_to_ebitda": null,
+      "market_cap": 362807200,
+      "enterprise_value": 809361984,
+      "eps_trailing": -1.3,
+      "eps_forward": 0.73,
+      "earnings_growth": null,
+      "revenue_growth": 0.225,
+      "total_revenue": 195200912,
+      "net_income": -204722192,
+      "profit_margins": -0.92484003,
+      "operating_margins": 0.75161004,
+      "return_on_equity": -0.18916,
+      "return_on_assets": 0.06949,
+      "total_debt": 248663120,
+      "total_cash": 36972504,
+      "debt_to_equity": 31.443,
+      "current_ratio": 2.698,
+      "quick_ratio": 2.459,
+      "free_cash_flow": 68199568,
+      "dividend_yield_pct": 26.47,
+      "payout_ratio": 20.0,
+      "target_low": 3.0,
+      "target_mean": 7.75,
+      "target_high": 20.0,
+      "target_median": 4.0,
+      "recommendation_key": "none",
+      "recommendation_mean": null,
+      "number_of_analysts": 4,
+      "implied_upside_pct": 184.92647058823525,
+      "rec_breakdown": {
+        "strongBuy": 0,
+        "buy": 4,
+        "hold": 2,
+        "sell": 0,
+        "strongSell": 0
+      },
+      "next_earnings_date": "Unknown",
+      "earnings_high_est": 0.18,
+      "earnings_low_est": 0.16,
+      "earnings_avg_est": 0.174,
+      "_ticker_obj": "yfinance.Ticker object <ECC>"
+    },
+    "tech": {
+      "latest_price": 2.72,
+      "sma_20": 2.4359869837760924,
+      "sma_50": 2.686459865570068,
+      "sma_200": 3.2955561661720276,
+      "rsi_14": 70.10309759799433,
+      "rsi_status": "OVERBOUGHT",
+      "macd_data": {
+        "macd": 0.016093223362403375,
+        "signal": -0.04404758506264439,
+        "histogram": 0.060140808425047765,
+        "crossover": "BULLISH"
+      },
+      "cross_status": "DEATH_CROSS",
+      "fifty_two_week_pos_pct": 22.07909563770793,
+      "high_52": 5.031606812892531,
+      "low_52": 2.065000057220459,
+      "returns": {
+        "1m": 23.033345537624193,
+        "3m": -26.005494600288515,
+        "6m": -25.175600432897106,
+        "1y": -44.828000518810406
+      },
+      "technical_score": 48.9,
+      "signals": [
+        "Price is 1.2% above 50-day SMA (Bullish)",
+        "50-day SMA is below 200-day SMA (Death Cross)",
+        "RSI is overbought at 70.1 (Pullback Risk)",
+        "MACD histogram indicates positive bullish momentum"
+      ]
+    },
+    "sent": {
+      "combined_polarity": 0.054,
+      "sentiment_score": 52.2,
+      "label": "NEUTRAL",
+      "news_stats": {
+        "polarity": 0.07700757575757573,
+        "subjectivity": 0.19224747474747475,
+        "positive_count": 3,
+        "negative_count": 2,
+        "neutral_count": 10,
+        "total": 15
+      },
+      "reddit_stats": {
+        "polarity": 0.0,
+        "subjectivity": 0.0,
+        "positive_count": 0,
+        "negative_count": 0,
+        "neutral_count": 0
+      },
+      "headline_count": 15,
+      "positive_highlights": [
+        "Eagle Point Credit (ECC) Stock Sees Split Analyst Revisions As Fair Value Falls - Yahoo Finance",
+        "Eagle Point: The Preferreds Offer Good Risk-Reward With A 10% Yield (NYSE:ECC) - Seeking Alpha",
+        "Eagle Point Credit: A New Strategy Has Not Changed The Market's Opinion - Seeking Alpha"
+      ],
+      "negative_highlights": [
+        "Eagle Point Credit Company Announces Second Quarter 2026 Financial Results and Fourth Quarter 2026 Common and Preferred Distributions - Yahoo Finance",
+        "Eagle Point Credit: I Avoid Common Stock For Now, Focus On Senior Securities (NYSE:ECC) - Seeking Alpha"
+      ],
+      "recent_headlines": [
+        "Eagle Point Credit Company Schedules Release of Third Quarter 2026 Financial Results on Friday, November 13, 2026 - Yahoo Finance",
+        "What Eagle Point Credit (ECC) Said on Its Q3 Earnings Call - TradingView",
+        "Eagle Point Credit: I Avoid Common Stock For Now, Focus On Senior Securities (NYSE:ECC) - Seeking Alpha",
+        "ECC - Eagle Point Credit Company Stock Price and Quote - Finviz",
+        "Eagle Point Credit Company Inc. Q3 2026 Earnings Call Summary - Yahoo Finance"
+      ]
+    },
+    "qual": {
+      "priced_in": {
+        "valuation_tier": "Moderate",
+        "priced_in_points": [
+          "Market pricing reflects baseline sector performance."
+        ]
+      },
+      "macro_policy": {
+        "macro_factors": [
+          "Operating in United States under Federal Reserve (FED) interest rate policy environment.",
+          "Interest rate yield curve directly impacts net interest margin (NIM) and loan volume demand."
+        ],
+        "policy_risks": [
+          "Subject to banking regulatory capital requirements (e.g. APRA for Australia, Fed/OCC for US, Basel III)."
+        ]
+      },
+      "moat": {
+        "moat_tier": "Weak / No Moat",
+        "moat_score": 20.0,
+        "reasons": [
+          "Low Return on Equity (ROE: -18.9%), indicating margin pressure or weak capital efficiency.",
+          "Thin net profit margin (-92.5%), making company vulnerable to cost inflation."
+        ]
+      },
+      "qualitative_score": 32.0
+    },
+    "sig": {
+      "composite_score": 60.9,
+      "signal": "HOLD",
+      "confidence_pct": 73.9,
+      "pillar_scores": {
+        "fundamentals": 63.0,
+        "valuation": 70.0,
+        "technicals": 48.9,
+        "sentiment": 52.2,
+        "analyst": 85.0,
+        "macro_moat": 32.0
+      },
+      "key_positives": [
+        "Strong YoY revenue growth (22.5%)",
+        "Low debt-to-equity ratio (31.4)",
+        "Positive free cash flow generation",
+        "Attractive Forward P/E (3.7x)"
+      ],
+      "key_risks": [
+        "Subpar Return on Equity (-18.9%)",
+        "Thin profit margin (-92.5%)",
+        "50-day SMA is below 200-day SMA (Death Cross)",
+        "RSI is overbought at 70.1 (Pullback Risk)"
       ]
     }
   },
@@ -470,12 +657,12 @@
       ]
     },
     "sent": {
-      "combined_polarity": 0.095,
-      "sentiment_score": 53.8,
+      "combined_polarity": 0.116,
+      "sentiment_score": 54.6,
       "label": "BULLISH",
       "news_stats": {
-        "polarity": 0.13566490299823633,
-        "subjectivity": 0.2898377425044092,
+        "polarity": 0.16559082892416224,
+        "subjectivity": 0.3243562610229277,
         "positive_count": 6,
         "negative_count": 2,
         "neutral_count": 7,
@@ -491,7 +678,7 @@
       "headline_count": 15,
       "positive_highlights": [
         "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues - Yahoo Finance",
-        "Advanced Micro Devices, Inc. (AMD) Stock Forecasts - Yahoo Finance",
+        "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here\u2019s the One I\u2019d Invest in Today - The Motley Fool",
         "Advanced Micro Devices (NASDAQ:AMD) Stock Rating Lowered by Wall Street Zen - MarketBeat"
       ],
       "negative_highlights": [
@@ -499,10 +686,10 @@
         "AMD Stock Sinks as OpenAI Misses Q4 Targets - Benzinga"
       ],
       "recent_headlines": [
-        "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here\u2019s the One I\u2019d Invest in Today - Yahoo Finance",
-        "AMD Has Been Dead Money For Long Enough (NASDAQ:AMD) - Seeking Alpha",
+        "Prediction: AMD Stock Will Trade at This Price by the End of 2027 - Yahoo Finance",
+        "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here\u2019s the One I\u2019d Invest in Today - The Motley Fool",
         "AMD Stock Sinks as OpenAI Misses Q4 Targets - Benzinga",
-        "AMD Stock Is Down Around 30% From Its All-Time High. Is It Time to Buy This Beaten-Down AI Giant? - The Motley Fool",
+        "AMD Has Been Dead Money For Long Enough (NASDAQ:AMD) - Seeking Alpha",
         "Advanced Micro Devices (NASDAQ:AMD) Stock Rating Lowered by Wall Street Zen - MarketBeat"
       ]
     },
@@ -535,14 +722,14 @@
       "qualitative_score": 68.0
     },
     "sig": {
-      "composite_score": 66.0,
+      "composite_score": 66.1,
       "signal": "BUY",
-      "confidence_pct": 65.0,
+      "confidence_pct": 65.1,
       "pillar_scores": {
         "fundamentals": 93.0,
         "valuation": 23.0,
         "technicals": 55.0,
-        "sentiment": 53.8,
+        "sentiment": 54.6,
         "analyst": 100.0,
         "macro_moat": 68.0
       },
@@ -630,13 +817,13 @@
       "latest_price": 138.06,
       "sma_20": 137.9029998779297,
       "sma_50": 132.58460021972655,
-      "sma_200": 139.46416973114015,
+      "sma_200": 139.46416988372803,
       "rsi_14": 42.19921927658317,
       "rsi_status": "BEARISH",
       "macd_data": {
-        "macd": 1.27252688606373,
-        "signal": 1.474664350020681,
-        "histogram": -0.2021374639569511,
+        "macd": 1.2725268860632752,
+        "signal": 1.474664350020012,
+        "histogram": -0.20213746395673682,
         "crossover": "BEARISH"
       },
       "cross_status": "DEATH_CROSS",
@@ -657,33 +844,41 @@
       ]
     },
     "sent": {
-      "combined_polarity": 0.0,
-      "sentiment_score": 50.0,
+      "combined_polarity": -0.006,
+      "sentiment_score": 49.8,
       "label": "NEUTRAL",
       "news_stats": {
-        "polarity": 0.0,
-        "subjectivity": 0.0,
-        "positive_count": 0,
+        "polarity": 0.06333333333333332,
+        "subjectivity": 0.09666666666666668,
+        "positive_count": 2,
         "negative_count": 0,
-        "neutral_count": 15,
+        "neutral_count": 13,
         "total": 15
       },
       "reddit_stats": {
-        "polarity": 0.0,
-        "subjectivity": 0.0,
+        "polarity": -0.1683333333333333,
+        "subjectivity": 0.365,
         "positive_count": 0,
-        "negative_count": 0,
-        "neutral_count": 0
+        "negative_count": 5,
+        "neutral_count": 5,
+        "total": 10
       },
-      "headline_count": 15,
-      "positive_highlights": [],
-      "negative_highlights": [],
+      "headline_count": 25,
+      "positive_highlights": [
+        "DTE: DTE Energy Co. Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits",
+        "DTE Energy introduces more secure, convenient online account experience on Dec. 7 - www.marketscreener.com"
+      ],
+      "negative_highlights": [
+        "Just want to keep DTE front and center - Reddit",
+        "Is DTE really that bad? - Reddit",
+        "[Serious] What alternatives do we have for DTE Energy? - Reddit"
+      ],
       "recent_headlines": [
         "DTE Energy Company (DTE) Stock Forecasts - Yahoo! Finance Canada",
         "Prediction: DTE Energy Stock Could Deliver a Surprise Over the Next Year - 24/7 Wall St.",
         "DTE Energy Co. stock underperforms Wednesday when compared to competitors despite daily gains - MarketWatch",
-        "DTE ENERGY CO Insider Trading Activity - Stock Titan",
-        "DTE Energy executive Matthew Paul sells $277k in stock - Investing.com"
+        "DTE Energy executive Matthew Paul sells $277k in stock - Investing.com",
+        "DTE Energy Company (DTE) stock price, news, quote and history - Yahoo Finance Australia"
       ]
     },
     "qual": {
@@ -713,14 +908,14 @@
       "qualitative_score": 50.0
     },
     "sig": {
-      "composite_score": 50.0,
+      "composite_score": 49.9,
       "signal": "HOLD",
       "confidence_pct": 71.7,
       "pillar_scores": {
         "fundamentals": 27.0,
         "valuation": 65.0,
         "technicals": 31.2,
-        "sentiment": 50.0,
+        "sentiment": 49.8,
         "analyst": 87.0,
         "macro_moat": 50.0
       },
@@ -738,10 +933,10 @@
       ]
     }
   },
-  "ECC": {
+  "IT": {
     "data": {
-      "symbol": "ECC",
-      "company_name": "Eagle Point Credit Company",
+      "symbol": "IT",
+      "company_name": "Gartner, Inc.",
       "exchange_info": {
         "country": "United States",
         "exchange": "NYSE/NASDAQ",
@@ -749,102 +944,101 @@
         "currency_symbol": "$"
       },
       "currency": "USD",
-      "sector": "Financial Services",
-      "industry": "Asset Management",
-      "summary": "Eagle Point Credit Company is a closed ended fund launched and managed by Eagle Point Credit Management LLC. It invests in fixed income markets of the United States. The fund invests equity and junior debt tranches of collateralized loan obligations consisting primarily of below investment grade U.S. senior secured loans. Eagle Point Credit Company was formed on March 24, 2014 and is domiciled in the United States.",
-      "current_price": 2.72,
-      "previous_close": 2.74,
-      "fifty_two_week_high": 6.32,
-      "fifty_two_week_low": 2.065,
-      "volume": 672169,
-      "avg_volume": 1437895,
-      "pe_ratio": null,
-      "forward_pe": 3.7260273,
-      "peg_ratio": null,
-      "price_to_sales": 1.8586347,
-      "price_to_book": 0.65259117,
-      "ev_to_ebitda": null,
-      "market_cap": 362807200,
-      "enterprise_value": 809361984,
-      "eps_trailing": -1.3,
-      "eps_forward": 0.73,
-      "earnings_growth": null,
-      "revenue_growth": 0.225,
-      "total_revenue": 195200912,
-      "net_income": -204722192,
-      "profit_margins": -0.92484003,
-      "operating_margins": 0.75161004,
-      "return_on_equity": -0.18916,
-      "return_on_assets": 0.06949,
-      "total_debt": 248663120,
-      "total_cash": 36972504,
-      "debt_to_equity": 31.443,
-      "current_ratio": 2.698,
-      "quick_ratio": 2.459,
-      "free_cash_flow": 68199568,
-      "dividend_yield_pct": 26.47,
-      "payout_ratio": 20.0,
-      "target_low": 3.0,
-      "target_mean": 7.75,
-      "target_high": 20.0,
-      "target_median": 4.0,
+      "sector": "Technology",
+      "industry": "Information Technology Services",
+      "summary": "Gartner, Inc. provides business and technology insights to support decision-making and performance on an organization's mission-critical priorities in the United States, Canada, Europe, the Middle East, Africa, and internationally. It operates through three segments: Insights, Conferences, and Consulting. The Insights segment delivers insights through subscription services, such as access to published content, data and benchmarks, and direct access to a network of business and technology experts. The Conferences segment enables executives and teams to learn, share, and network through its Symposium/Xpo series and peer-driven sessions, as well as through its conferences focused on specific business roles and topics. The Consulting segment provides technology-driven strategic initiatives, including custom analysis and on-the-ground support to senior executives. This segment also offers actionable solutions for IT-related priorities, including IT cost optimization, digital transformation, and IT sourcing optimization. The company was formerly known as Gartner Group, Inc. and changed its name to Gartner, Inc. in November 2001. Gartner, Inc. was founded in 1979 and is headquartered in Stamford, Connecticut.",
+      "current_price": 189.74,
+      "previous_close": 185.0,
+      "fifty_two_week_high": 256.9,
+      "fifty_two_week_low": 124.25,
+      "volume": 862394,
+      "avg_volume": 1045115,
+      "pe_ratio": 13.591691,
+      "forward_pe": 11.414258,
+      "peg_ratio": 1.14,
+      "price_to_sales": 1.857296,
+      "price_to_book": -348.1468,
+      "ev_to_ebitda": 9.606,
+      "market_cap": 11969055744,
+      "enterprise_value": 13649379328,
+      "eps_trailing": 13.96,
+      "eps_forward": 16.62307,
+      "earnings_growth": 6.128,
+      "revenue_growth": -0.013,
+      "total_revenue": 6444344832,
+      "net_income": 954412992,
+      "profit_margins": 0.1481,
+      "operating_margins": 0.20263,
+      "return_on_equity": 3.65755,
+      "return_on_assets": 0.11334,
+      "total_debt": 3313460992,
+      "total_cash": 1633137024,
+      "debt_to_equity": null,
+      "current_ratio": 0.912,
+      "quick_ratio": 0.774,
+      "free_cash_flow": 1067743104,
+      "dividend_yield_pct": 0.0,
+      "payout_ratio": 0.0,
+      "target_low": 170.0,
+      "target_mean": 201.46153,
+      "target_high": 231.0,
+      "target_median": 198.0,
       "recommendation_key": "none",
       "recommendation_mean": null,
-      "number_of_analysts": 4,
-      "implied_upside_pct": 184.92647058823525,
+      "number_of_analysts": 13,
+      "implied_upside_pct": 6.177679983134817,
       "rec_breakdown": {
         "strongBuy": 0,
-        "buy": 4,
-        "hold": 2,
-        "sell": 0,
-        "strongSell": 0
+        "buy": 2,
+        "hold": 10,
+        "sell": 1,
+        "strongSell": 2
       },
-      "next_earnings_date": "Unknown",
-      "earnings_high_est": 0.18,
-      "earnings_low_est": 0.16,
-      "earnings_avg_est": 0.174,
-      "_ticker_obj": "yfinance.Ticker object <ECC>"
+      "next_earnings_date": "2027-02-02",
+      "earnings_high_est": 4.20349,
+      "earnings_low_est": 3.52,
+      "earnings_avg_est": 3.8284,
+      "_ticker_obj": "yfinance.Ticker object <IT>"
     },
     "tech": {
-      "latest_price": 2.72,
-      "sma_20": 2.4359869837760924,
-      "sma_50": 2.6864598417282104,
-      "sma_200": 3.2955561447143555,
-      "rsi_14": 70.10309759799433,
-      "rsi_status": "OVERBOUGHT",
+      "latest_price": 189.74,
+      "sma_20": 184.5610008239746,
+      "sma_50": 196.8140005493164,
+      "sma_200": 168.96985012054444,
+      "rsi_14": 47.68225662307779,
+      "rsi_status": "NEUTRAL",
       "macd_data": {
-        "macd": 0.01609322654412093,
-        "signal": -0.0440475806136534,
-        "histogram": 0.06014080715777433,
+        "macd": -4.3163328986182705,
+        "signal": -5.377778805370153,
+        "histogram": 1.0614459067518824,
         "crossover": "BULLISH"
       },
-      "cross_status": "DEATH_CROSS",
-      "fifty_two_week_pos_pct": 22.07909563770793,
-      "high_52": 5.031606812892531,
-      "low_52": 2.065000057220459,
+      "cross_status": "GOLDEN_CROSS",
+      "fifty_two_week_pos_pct": 49.37052620681326,
+      "high_52": 256.8999938964844,
+      "low_52": 124.25,
       "returns": {
-        "1m": 23.033345537624193,
-        "3m": -26.005494600288515,
-        "6m": -25.175595525426566,
-        "1y": -44.828000518810406
+        "1m": -4.205587426764435,
+        "3m": 9.936846877575523,
+        "6m": 18.328651560830856,
+        "1y": -17.42177113118447
       },
-      "technical_score": 48.9,
+      "technical_score": 64.6,
       "signals": [
-        "Price is 1.2% above 50-day SMA (Bullish)",
-        "50-day SMA is below 200-day SMA (Death Cross)",
-        "RSI is overbought at 70.1 (Pullback Risk)",
+        "Price is 3.6% below 50-day SMA (Bearish)",
+        "50-day SMA is above 200-day SMA (Golden Cross)",
         "MACD histogram indicates positive bullish momentum"
       ]
     },
     "sent": {
-      "combined_polarity": 0.054,
-      "sentiment_score": 52.2,
-      "label": "NEUTRAL",
+      "combined_polarity": 0.101,
+      "sentiment_score": 54.0,
+      "label": "BULLISH",
       "news_stats": {
-        "polarity": 0.07700757575757573,
-        "subjectivity": 0.19224747474747475,
-        "positive_count": 3,
-        "negative_count": 2,
+        "polarity": 0.14444444444444443,
+        "subjectivity": 0.2611111111111111,
+        "positive_count": 5,
+        "negative_count": 0,
         "neutral_count": 10,
         "total": 15
       },
@@ -857,212 +1051,25 @@
       },
       "headline_count": 15,
       "positive_highlights": [
-        "Eagle Point Credit (ECC) Stock Sees Split Analyst Revisions As Fair Value Falls - Yahoo Finance",
-        "Eagle Point: The Preferreds Offer Good Risk-Reward With A 10% Yield (NYSE:ECC) - Seeking Alpha",
-        "Eagle Point Credit: A New Strategy Has Not Changed The Market's Opinion - Seeking Alpha"
-      ],
-      "negative_highlights": [
-        "Eagle Point Credit Company Announces Second Quarter 2026 Financial Results and Fourth Quarter 2026 Common and Preferred Distributions - Yahoo Finance",
-        "Eagle Point Credit: I Avoid Common Stock For Now, Focus On Senior Securities (NYSE:ECC) - Seeking Alpha"
-      ],
-      "recent_headlines": [
-        "Eagle Point Credit Company Inc. Q3 2026 Earnings Call Summary - Yahoo Finance",
-        "What Eagle Point Credit (ECC) Said on Its Q3 Earnings Call - TradingView",
-        "Eagle Point Credit: I Avoid Common Stock For Now, Focus On Senior Securities (NYSE:ECC) - Seeking Alpha",
-        "ECC - Eagle Point Credit Company Stock Price and Quote - Finviz",
-        "Eagle Point Credit Company Schedules Release of Third Quarter 2026 Financial Results on Friday, November 13, 2026 - Yahoo Finance"
-      ]
-    },
-    "qual": {
-      "priced_in": {
-        "valuation_tier": "Moderate",
-        "priced_in_points": [
-          "Market pricing reflects baseline sector performance."
-        ]
-      },
-      "macro_policy": {
-        "macro_factors": [
-          "Operating in United States under Federal Reserve (FED) interest rate policy environment.",
-          "Interest rate yield curve directly impacts net interest margin (NIM) and loan volume demand."
-        ],
-        "policy_risks": [
-          "Subject to banking regulatory capital requirements (e.g. APRA for Australia, Fed/OCC for US, Basel III)."
-        ]
-      },
-      "moat": {
-        "moat_tier": "Weak / No Moat",
-        "moat_score": 20.0,
-        "reasons": [
-          "Low Return on Equity (ROE: -18.9%), indicating margin pressure or weak capital efficiency.",
-          "Thin net profit margin (-92.5%), making company vulnerable to cost inflation."
-        ]
-      },
-      "qualitative_score": 32.0
-    },
-    "sig": {
-      "composite_score": 60.9,
-      "signal": "HOLD",
-      "confidence_pct": 73.9,
-      "pillar_scores": {
-        "fundamentals": 63.0,
-        "valuation": 70.0,
-        "technicals": 48.9,
-        "sentiment": 52.2,
-        "analyst": 85.0,
-        "macro_moat": 32.0
-      },
-      "key_positives": [
-        "Strong YoY revenue growth (22.5%)",
-        "Low debt-to-equity ratio (31.4)",
-        "Positive free cash flow generation",
-        "Attractive Forward P/E (3.7x)"
-      ],
-      "key_risks": [
-        "Subpar Return on Equity (-18.9%)",
-        "Thin profit margin (-92.5%)",
-        "50-day SMA is below 200-day SMA (Death Cross)",
-        "RSI is overbought at 70.1 (Pullback Risk)"
-      ]
-    }
-  },
-  "TSLA": {
-    "data": {
-      "symbol": "TSLA",
-      "company_name": "Tesla, Inc.",
-      "exchange_info": {
-        "country": "United States",
-        "exchange": "NYSE/NASDAQ",
-        "central_bank": "Federal Reserve (FED)",
-        "currency_symbol": "$"
-      },
-      "currency": "USD",
-      "sector": "Consumer Cyclical",
-      "industry": "Auto Manufacturers",
-      "summary": "Tesla, Inc. designs, develops, manufactures, leases, and sells electric vehicles, and energy generation and storage systems in the United States, China, and internationally. The company operates in two segments, Automotive; and Energy Generation and Storage. The company offers electric vehicles, as well as sells automotive regulatory credits; and non-warranty maintenance services and collision, automotive insurance services, as well as part sales and retail merchandise sale. It also provides sedans and sport utility vehicles through direct and used vehicle sales, a network of Tesla Superchargers, and in-app upgrades; purchase financing and leasing services; services for electric vehicles through its company-owned service locations and Tesla mobile service technicians; and vehicle limited warranties and extended service plans. In addition, the company engages in the design, manufacture, installation, sale, and leasing of solar energy generation and energy storage products, and related services to residential, commercial, and industrial customers and utilities through its website, stores, and galleries, as well as through a network of channel partners. Further, it provides services and repairs to its energy product customers, including under warranty and extended service plans; and various financing options to its residential customers; lithium-ion battery energy storage products, such as Powerwall and Megapack; energy generation products, including solar panels and solar roof; self-driving development and artificial intelligence software, vehicle control and infotainment software, and battery and powertrain. The company was formerly known as Tesla Motors, Inc. and changed its name to Tesla, Inc. in February 2017. Tesla, Inc. was incorporated in 2003 and is headquartered in Austin, Texas.",
-      "current_price": 410.65,
-      "previous_close": 424.76,
-      "fifty_two_week_high": 498.83,
-      "fifty_two_week_low": 297.38,
-      "volume": 30369847,
-      "avg_volume": 35887117,
-      "pe_ratio": 451.2637,
-      "forward_pe": 190.18442,
-      "peg_ratio": 41.87,
-      "price_to_sales": 15.672493,
-      "price_to_book": 18.180008,
-      "ev_to_ebitda": 155.925,
-      "market_cap": 1623200104448,
-      "enterprise_value": 1594798112768,
-      "eps_trailing": 0.91,
-      "eps_forward": 2.15922,
-      "earnings_growth": -0.436,
-      "revenue_growth": -0.002,
-      "total_revenue": 103569997824,
-      "net_income": 3220000000,
-      "profit_margins": 0.031070001,
-      "operating_margins": 0.03403,
-      "return_on_equity": 0.03844,
-      "return_on_assets": 0.01512,
-      "total_debt": 16444999680,
-      "total_cash": 45447000064,
-      "debt_to_equity": 18.295,
-      "current_ratio": 1.739,
-      "quick_ratio": 1.239,
-      "free_cash_flow": 5210999808,
-      "dividend_yield_pct": 0.0,
-      "payout_ratio": 0.0,
-      "target_low": 128.11,
-      "target_mean": 422.70853,
-      "target_high": 600.0,
-      "target_median": 443.5,
-      "recommendation_key": "buy",
-      "recommendation_mean": 2.2,
-      "number_of_analysts": 41,
-      "implied_upside_pct": 2.93644953123098,
-      "rec_breakdown": {
-        "strongBuy": 6,
-        "buy": 16,
-        "hold": 22,
-        "sell": 1,
-        "strongSell": 0
-      },
-      "next_earnings_date": "2027-01-27",
-      "earnings_high_est": 0.88,
-      "earnings_low_est": 0.36,
-      "earnings_avg_est": 0.5033,
-      "_ticker_obj": "yfinance.Ticker object <TSLA>"
-    },
-    "tech": {
-      "latest_price": 410.65,
-      "sma_20": 390.3414993286133,
-      "sma_50": 382.2777990722656,
-      "sma_200": 381.1548490905762,
-      "rsi_14": 56.5459770182378,
-      "rsi_status": "BULLISH",
-      "macd_data": {
-        "macd": 10.046452295079405,
-        "signal": 5.968062145512506,
-        "histogram": 4.078390149566899,
-        "crossover": "BULLISH"
-      },
-      "cross_status": "GOLDEN_CROSS",
-      "fifty_two_week_pos_pct": 56.22735438705563,
-      "high_52": 498.8299865722656,
-      "low_52": 297.3800048828125,
-      "returns": {
-        "1m": 19.48267249059983,
-        "3m": 11.541176639298145,
-        "6m": 0.4156957432998265,
-        "1y": -9.747252747252755
-      },
-      "technical_score": 91.1,
-      "signals": [
-        "Price is 7.4% above 50-day SMA (Bullish)",
-        "50-day SMA is above 200-day SMA (Golden Cross)",
-        "MACD histogram indicates positive bullish momentum"
-      ]
-    },
-    "sent": {
-      "combined_polarity": 0.07,
-      "sentiment_score": 52.8,
-      "label": "NEUTRAL",
-      "news_stats": {
-        "polarity": 0.1,
-        "subjectivity": 0.14259259259259258,
-        "positive_count": 4,
-        "negative_count": 0,
-        "neutral_count": 11,
-        "total": 15
-      },
-      "reddit_stats": {
-        "polarity": 0.0,
-        "subjectivity": 0.0,
-        "positive_count": 0,
-        "negative_count": 0,
-        "neutral_count": 0
-      },
-      "headline_count": 15,
-      "positive_highlights": [
-        "Tesla And SpaceX Merger: Makes Perfect Sense (NASDAQ:TSLA) - Seeking Alpha",
-        "Tesla (TSLA) Registers a Bigger Fall Than the Market: Important Facts to Note - Yahoo Finance",
-        "Is Tesla\u2019s (TSLA) Stock Really Priced Like a Car Company? - Yahoo Finance"
+        "Why Gartner Inc. Stock Is Soaring Today - The Motley Fool",
+        "Gartner Inc. stock outperforms competitors on strong trading day - MarketWatch",
+        "Gartner (NYSE:IT): A Quality Stock With Strong Cash Conversion but Modest Growth - ChartMill"
       ],
       "negative_highlights": [],
       "recent_headlines": [
-        "Tesla (TSLA) Registers a Bigger Fall Than the Market: Important Facts to Note - Yahoo Finance",
-        "TSLA Stock Soaring Over $420 Could Make Tesla, SpaceX Merger Trickier, Warns Ross Gerber: \u2018Just Merge and - Benzinga",
-        "Tesla-SpaceX: Dear Tesla Shareholder, Please Do Not Cross A Shark With A Lion (TSLA) - Seeking Alpha",
-        "TSLA Stock Soaring Over $420 Could Make Tesla, SpaceX Merger Trickier, Warns Ross Gerber: \u2018Just Merge and Move On\u2019 - TradingView",
-        "Tesla, Inc. (TSLA) Stock Forecasts - Yahoo! Finance Canada"
+        "Gartner Inc. stock outperforms competitors on strong trading day - MarketWatch",
+        "Gartner, Inc. (IT) Stock Forecasts - Yahoo Finance",
+        "Why Gartner Inc. Stock Is Soaring Today - The Motley Fool",
+        "Gartner Inc. stock outperforms competitors on strong trading day - MarketWatch",
+        "Gartner evp Yvonne Genovese sells $142,949 in company stock - Investing.com"
       ]
     },
     "qual": {
       "priced_in": {
-        "valuation_tier": "High Growth Premium",
+        "valuation_tier": "Value / Low Expectation",
         "priced_in_points": [
-          "High P/E ratio indicates market has priced in strong future earnings acceleration.",
-          "Forward P/E is 57.9% lower than trailing P/E, pricing in robust earnings recovery/growth.",
-          "PEG ratio of 41.87 signals premium valuation relative to growth rate."
+          "Low P/E ratio suggests market is pricing in modest growth or cyclical headwinds.",
+          "Forward P/E is 16.0% lower than trailing P/E, pricing in robust earnings recovery/growth."
         ]
       },
       "macro_policy": {
@@ -1076,37 +1083,35 @@
       },
       "moat": {
         "moat_tier": "Narrow Moat",
-        "moat_score": 50.0,
+        "moat_score": 70.0,
         "reasons": [
-          "Low Return on Equity (ROE: 3.8%), indicating margin pressure or weak capital efficiency.",
-          "Mega-cap scale ($1.62T) provides massive distribution and cost advantages."
+          "Strong Return on Equity (ROE: 365.8%), indicating high capital efficiency and competitive advantage."
         ]
       },
-      "qualitative_score": 50.0
+      "qualitative_score": 62.0
     },
     "sig": {
-      "composite_score": 53.1,
-      "signal": "HOLD",
-      "confidence_pct": 65.9,
+      "composite_score": 65.0,
+      "signal": "BUY",
+      "confidence_pct": 83.7,
       "pillar_scores": {
-        "fundamentals": 51.0,
-        "valuation": 11.0,
-        "technicals": 91.1,
-        "sentiment": 52.8,
-        "analyst": 77.0,
-        "macro_moat": 50.0
+        "fundamentals": 63.0,
+        "valuation": 85.0,
+        "technicals": 64.6,
+        "sentiment": 54.0,
+        "analyst": 55.0,
+        "macro_moat": 62.0
       },
       "key_positives": [
-        "Low debt-to-equity ratio (18.3)",
+        "Exceptional Return on Equity (365.8%)",
         "Positive free cash flow generation",
-        "Bullish analyst consensus (Buy)",
-        "96% of analyst ratings are Buy/Strong Buy"
+        "Low P/E ratio (13.6x)",
+        "Attractive Forward P/E (11.4x)"
       ],
       "key_risks": [
-        "Subpar Return on Equity (3.8%)",
-        "Declining YoY revenue (-0.2%)",
-        "High P/E ratio (451.3x)",
-        "Elevated Forward P/E (190.2x)"
+        "Declining YoY revenue (-1.3%)",
+        "Current ratio below 1.0 (0.91)",
+        "Price is 3.6% below 50-day SMA (Bearish)"
       ]
     }
   }
