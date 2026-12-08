@@ -13,20 +13,20 @@
       "sector": "Technology",
       "industry": "Semiconductors",
       "summary": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and networking platforms and artificial intelligence solutions and software, and automotive platforms and autonomous and electric vehicle solutions, including software. The Graphics segment offers GeForce GPUs for gaming and PCs; Quadro/NVIDIA RTX GPUs for enterprise workstation graphics. The company's products are used in gaming, professional visualization, data center, and automotive markets. It sells its products to original equipment manufacturers, original device manufacturers, system integrators and distributors, independent software vendors, cloud service providers, add-in board manufacturers, distributors, automotive manufacturers and tier-1 automotive suppliers, and other ecosystem participants. It has a collaboration with Cisco to develop Ultra-Dense Small Form Factor Pluggable (USFP), a high-density optical module pluggable transceiver. It has a collaboration with ChipAgents to develop Build-A-Chip-Bench, a benchmark for AI agents carrying chip design tasks and The Company has a strategic alliance with MediaTek to build the next generations of AI computing platforms. NVIDIA Corporation was incorporated in 1993 and is headquartered in Santa Clara, California.",
-      "current_price": 129.5195,
+      "current_price": 130.87,
       "previous_close": 138.81,
       "fifty_two_week_high": 243.37,
       "fifty_two_week_low": 124.5,
-      "volume": 221448642,
+      "volume": 327375715,
       "avg_volume": 196419653,
-      "pe_ratio": 13.911868,
-      "forward_pe": 7.7998986,
+      "pe_ratio": 14.056927,
+      "forward_pe": 7.881228,
       "peg_ratio": 0.17,
-      "price_to_sales": 8.644108,
-      "price_to_book": 11.708507,
-      "ev_to_ebitda": 13.509,
-      "market_cap": 3127507419136,
-      "enterprise_value": 3286570893312,
+      "price_to_sales": 8.73424,
+      "price_to_book": 11.83059,
+      "ev_to_ebitda": 12.723,
+      "market_cap": 3160117608448,
+      "enterprise_value": 3095169335296,
       "eps_trailing": 9.31,
       "eps_forward": 16.60528,
       "earnings_growth": 1.077,
@@ -43,18 +43,18 @@
       "current_ratio": 4.084,
       "quick_ratio": 3.288,
       "free_cash_flow": 99241377792,
-      "dividend_yield_pct": 72.0,
+      "dividend_yield_pct": 76.0,
       "payout_ratio": 0.0354,
       "target_low": 130.0,
-      "target_mean": 238.24551,
+      "target_mean": 236.59035,
       "target_high": 369.0,
       "target_median": 230.0,
       "recommendation_key": "buy",
-      "recommendation_mean": 1.66667,
+      "recommendation_mean": 1.67188,
       "number_of_analysts": 58,
-      "implied_upside_pct": 83.94566841286448,
+      "implied_upside_pct": 80.78272331321158,
       "rec_breakdown": {
-        "strongBuy": 10,
+        "strongBuy": 11,
         "buy": 39,
         "hold": 12,
         "sell": 2,
@@ -62,50 +62,51 @@
       },
       "next_earnings_date": "2027-02-24",
       "earnings_high_est": 3.11,
-      "earnings_low_est": 2.8,
-      "earnings_avg_est": 2.87956,
+      "earnings_low_est": 2.54,
+      "earnings_avg_est": 2.86984,
       "_ticker_obj": "yfinance.Ticker object <NVDA>"
     },
     "tech": {
-      "latest_price": 129.5195,
-      "sma_20": 154.02240562438965,
-      "sma_50": 192.5111442565918,
-      "sma_200": 200.9186574935913,
-      "rsi_14": 39.01209763300104,
+      "latest_price": 130.87,
+      "sma_20": 154.08993034362794,
+      "sma_50": 192.53815414428712,
+      "sma_200": 200.92541080474854,
+      "rsi_14": 39.45613544369319,
       "rsi_status": "BEARISH",
       "macd_data": {
-        "macd": -14.332591100737062,
-        "signal": -14.57403317309642,
-        "histogram": 0.24144207235935866,
+        "macd": -14.224859369513382,
+        "signal": -14.552486845193219,
+        "histogram": 0.3276274756798365,
         "crossover": "BULLISH"
       },
       "cross_status": "DEATH_CROSS",
-      "fifty_two_week_pos_pct": 4.396825482351001,
+      "fifty_two_week_pos_pct": 5.534756437105177,
       "high_52": 242.98164517380607,
       "low_52": 124.30133382822393,
       "returns": {
-        "1m": -30.49372871428313,
-        "3m": -41.93603453333159,
-        "6m": -37.61868058230865,
-        "1y": -29.92181559860233
+        "1m": -29.768986730478673,
+        "3m": -41.330601487630084,
+        "6m": -36.96823048117645,
+        "1y": -29.191116121929994
       },
       "technical_score": 25.0,
       "signals": [
-        "Price is 32.7% below 50-day SMA (Bearish)",
+        "Price is 32.0% below 50-day SMA (Bearish)",
         "50-day SMA is below 200-day SMA (Death Cross)",
         "MACD histogram indicates positive bullish momentum"
       ]
     },
     "sent": {
-      "combined_polarity": 0.0,
-      "sentiment_score": 50.0,
+      "combined_polarity": 0.013,
+      "sentiment_score": 50.5,
       "label": "NEUTRAL",
       "news_stats": {
-        "polarity": 0.0,
-        "subjectivity": 0.0,
-        "positive_count": 0,
-        "negative_count": 0,
-        "neutral_count": 0
+        "polarity": 0.017962962962962955,
+        "subjectivity": 0.27629629629629626,
+        "positive_count": 3,
+        "negative_count": 2,
+        "neutral_count": 10,
+        "total": 15
       },
       "reddit_stats": {
         "polarity": 0.0,
@@ -114,10 +115,23 @@
         "negative_count": 0,
         "neutral_count": 0
       },
-      "headline_count": 0,
-      "positive_highlights": [],
-      "negative_highlights": [],
-      "recent_headlines": []
+      "headline_count": 15,
+      "positive_highlights": [
+        "Why Nvidia's Drop is a Rare Gift for Patient Investors - TradingView",
+        "Nvidia Stock Looks Cheap, Earnings Outlook \u2018Exceptionally Strong\u2019 \u2014 So Why Did This Investor Back Off? - Benzinga",
+        "Nvidia Stock Price Prediction 2026, 2027-2040: Can NVDA Become the First $6 Trillion AI Giant - Coinpedia"
+      ],
+      "negative_highlights": [
+        "Nvidia shares fall amid delayed SEC filing (NVDA:NASDAQ) - Seeking Alpha",
+        "Prediction: in 3 years Nvidia\u2019s sub-$150 share price is going to look like a ridiculous bargain - Yahoo Finance UK"
+      ],
+      "recent_headlines": [
+        "NVIDIA Corp. (NVDA): 70% FY2028 Revenue Growth Guidance Signals $700 Billion Target for Tech Leader - Yahoo Finance",
+        "Nvidia stock nears 100-200-day death cross, oversold territory (NVDA:NASDAQ) - Seeking Alpha",
+        "Nvidia Corp (NVDA) Stock Price and Data - Business Insider",
+        "Why Nvidia Stock Just Dropped Again - Nasdaq",
+        "Why Is NVIDIA Stock Sinking Monday? - Benzinga"
+      ]
     },
     "qual": {
       "priced_in": {
@@ -143,20 +157,20 @@
         "reasons": [
           "Strong Return on Equity (ROE: 117.4%), indicating high capital efficiency and competitive advantage.",
           "High net profit margin (62.5%), demonstrating pricing power.",
-          "Mega-cap scale ($3.13T) provides massive distribution and cost advantages."
+          "Mega-cap scale ($3.16T) provides massive distribution and cost advantages."
         ]
       },
       "qualitative_score": 80.0
     },
     "sig": {
-      "composite_score": 78.2,
+      "composite_score": 78.3,
       "signal": "BUY",
       "confidence_pct": 62.1,
       "pillar_scores": {
         "fundamentals": 100.0,
         "valuation": 95.0,
         "technicals": 25.0,
-        "sentiment": 50.0,
+        "sentiment": 50.5,
         "analyst": 100.0,
         "macro_moat": 80.0
       },
@@ -167,7 +181,7 @@
         "Low debt-to-equity ratio (14.3)"
       ],
       "key_risks": [
-        "Price is 32.7% below 50-day SMA (Bearish)",
+        "Price is 32.0% below 50-day SMA (Bearish)",
         "50-day SMA is below 200-day SMA (Death Cross)"
       ]
     }
@@ -186,20 +200,20 @@
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
       "summary": "Tesla, Inc. designs, develops, manufactures, leases, and sells electric vehicles, and energy generation and storage systems in the United States, China, and internationally. The company operates in two segments, Automotive; and Energy Generation and Storage. The company offers electric vehicles, as well as sells automotive regulatory credits; and non-warranty maintenance services and collision, automotive insurance services, as well as part sales and retail merchandise sale. It also provides sedans and sport utility vehicles through direct and used vehicle sales, a network of Tesla Superchargers, and in-app upgrades; purchase financing and leasing services; services for electric vehicles through its company-owned service locations and Tesla mobile service technicians; and vehicle limited warranties and extended service plans. In addition, the company engages in the design, manufacture, installation, sale, and leasing of solar energy generation and energy storage products, and related services to residential, commercial, and industrial customers and utilities through its website, stores, and galleries, as well as through a network of channel partners. Further, it provides services and repairs to its energy product customers, including under warranty and extended service plans; and various financing options to its residential customers; lithium-ion battery energy storage products, such as Powerwall and Megapack; energy generation products, including solar panels and solar roof; self-driving development and artificial intelligence software, vehicle control and infotainment software, and battery and powertrain. The company was formerly known as Tesla Motors, Inc. and changed its name to Tesla, Inc. in February 2017. Tesla, Inc. was incorporated in 2003 and is headquartered in Austin, Texas.",
-      "current_price": 365.69,
+      "current_price": 368.12,
       "previous_close": 410.65,
       "fifty_two_week_high": 498.83,
       "fifty_two_week_low": 297.38,
-      "volume": 48150151,
+      "volume": 73140997,
       "avg_volume": 35887117,
-      "pe_ratio": 401.85715,
-      "forward_pe": 169.00517,
+      "pe_ratio": 404.52747,
+      "forward_pe": 170.1282,
       "peg_ratio": 41.87,
-      "price_to_sales": 13.956591,
-      "price_to_book": 16.18957,
-      "ev_to_ebitda": 155.925,
-      "market_cap": 1445484036096,
-      "enterprise_value": 1594798112768,
+      "price_to_sales": 14.049332,
+      "price_to_book": 16.29715,
+      "ev_to_ebitda": 139.488,
+      "market_cap": 1455089254400,
+      "enterprise_value": 1426687262720,
       "eps_trailing": 0.91,
       "eps_forward": 2.16378,
       "earnings_growth": -0.436,
@@ -219,17 +233,17 @@
       "dividend_yield_pct": 0.0,
       "payout_ratio": 0.0,
       "target_low": 128.11,
-      "target_mean": 422.70853,
+      "target_mean": 420.5134,
       "target_high": 600.0,
-      "target_median": 443.5,
+      "target_median": 442.0,
       "recommendation_key": "buy",
-      "recommendation_mean": 2.2,
+      "recommendation_mean": 2.24444,
       "number_of_analysts": 41,
-      "implied_upside_pct": 15.59203970576171,
+      "implied_upside_pct": 14.232695860045633,
       "rec_breakdown": {
         "strongBuy": 6,
-        "buy": 16,
-        "hold": 22,
+        "buy": 15,
+        "hold": 23,
         "sell": 1,
         "strongSell": 0
       },
@@ -240,71 +254,71 @@
       "_ticker_obj": "yfinance.Ticker object <TSLA>"
     },
     "tech": {
-      "latest_price": 365.69,
-      "sma_20": 390.71050415039065,
-      "sma_50": 382.14760131835936,
-      "sma_200": 380.92374954223635,
-      "rsi_14": 46.2910759638771,
+      "latest_price": 368.12,
+      "sma_20": 390.8364990234375,
+      "sma_50": 382.1979992675781,
+      "sma_200": 380.936349029541,
+      "rsi_14": 46.911218334560964,
       "rsi_status": "NEUTRAL",
       "macd_data": {
-        "macd": 6.297311413519992,
-        "signal": 6.0339120790471465,
-        "histogram": 0.2633993344728456,
+        "macd": 6.498328874791355,
+        "signal": 6.074115571301419,
+        "histogram": 0.42421330348993536,
         "crossover": "BULLISH"
       },
       "cross_status": "GOLDEN_CROSS",
-      "fifty_two_week_pos_pct": 33.909159258446266,
+      "fifty_two_week_pos_pct": 35.11541402184753,
       "high_52": 498.8299865722656,
       "low_52": 297.3800048828125,
       "returns": {
-        "1m": 2.0853103550447782,
-        "3m": -0.5763838864265902,
-        "6m": -7.812340740136681,
-        "1y": -16.809224448192282
+        "1m": 2.7636644368155716,
+        "3m": 0.0842833102590923,
+        "6m": -7.199756277883218,
+        "1y": -16.256424030923856
       },
-      "technical_score": 63.5,
+      "technical_score": 64.5,
       "signals": [
-        "Price is 4.3% below 50-day SMA (Bearish)",
+        "Price is 3.7% below 50-day SMA (Bearish)",
         "50-day SMA is above 200-day SMA (Golden Cross)",
         "MACD histogram indicates positive bullish momentum"
       ]
     },
     "sent": {
-      "combined_polarity": 0.022,
-      "sentiment_score": 50.9,
+      "combined_polarity": 0.018,
+      "sentiment_score": 50.7,
       "label": "NEUTRAL",
       "news_stats": {
-        "polarity": 0.030796296296296297,
-        "subjectivity": 0.20975925925925928,
-        "positive_count": 3,
-        "negative_count": 3,
-        "neutral_count": 9,
+        "polarity": 0.06533333333333333,
+        "subjectivity": 0.13799999999999998,
+        "positive_count": 4,
+        "negative_count": 0,
+        "neutral_count": 11,
         "total": 15
       },
       "reddit_stats": {
-        "polarity": 0.0,
-        "subjectivity": 0.0,
-        "positive_count": 0,
-        "negative_count": 0,
-        "neutral_count": 0
+        "polarity": -0.09233333333333331,
+        "subjectivity": 0.2756666666666666,
+        "positive_count": 2,
+        "negative_count": 2,
+        "neutral_count": 6,
+        "total": 10
       },
-      "headline_count": 15,
+      "headline_count": 25,
       "positive_highlights": [
-        "SA analyst upgrades/downgrades: TSLA, COST, CRWV, ASAN (SP500:) - Seeking Alpha",
+        "Making SciFi Real \u2014 Buy Tesla And SpaceX If You\u2019re OK With A Venture Perspective (TSLA) - Seeking Alpha",
         "Here\u2019s Why Tesla (TSLA) Is One of the Top High P/E Stocks Under the 200-Day SMA - Yahoo Finance",
         "Tesla (TSLA) Registers a Bigger Fall Than the Market: Important Facts to Note - Yahoo Finance"
       ],
       "negative_highlights": [
-        "TSLA: Tesla Inc. filed SEC Form 8-K: Other Events - Quantisnow",
-        "Tesla Inc Stock (TSLA) Opened Down by 11.46% on Dec 7: What Investors Need To Know - TradingKey",
-        "Tesla loses 12% as SpaceX merger talks end over terms (TSLA:NASDAQ) - Seeking Alpha"
+        "Tesla Ends Talks to Combine With SpaceX, Unable to Agree Terms (TSLA) - Reddit",
+        "No evidence that Tesla is a retail memestock?: bad math inside - Reddit"
       ],
       "recent_headlines": [
-        "What analysts are saying about Tesla with the SpaceX merger off (TSLA:NASDAQ) - Seeking Alpha",
         "Tesla (TSLA) Registers a Bigger Fall Than the Market: Important Facts to Note - Yahoo Finance",
-        "Tesla and SpaceX End Merger Talks - ForkLog",
-        "TSLA: Tesla Inc. filed SEC Form 8-K: Other Events - Quantisnow",
-        "Tesla (TSLA) Stock Chart - Stock Titan"
+        "TSLA Stock \u2018Definitely Moving Lower\u2019 Without SpaceX Deal, Analyst Warns \u2014 CFO Plans Share Sale, Retail Sees More Long-Term Trouble - TradingView",
+        "No Deal: Tesla's Safety Net Is Gone, SpaceX Is Next (NASDAQ:TSLA) - Seeking Alpha",
+        "Tesla, Inc. (TSLA) Stock Forecasts - Yahoo Finance",
+        "Tesla and SpaceX End Merger Talks - ForkLog"
       ]
     },
     "qual": {
@@ -330,220 +344,34 @@
         "moat_score": 50.0,
         "reasons": [
           "Low Return on Equity (ROE: 3.8%), indicating margin pressure or weak capital efficiency.",
-          "Mega-cap scale ($1.45T) provides massive distribution and cost advantages."
+          "Mega-cap scale ($1.46T) provides massive distribution and cost advantages."
         ]
       },
       "qualitative_score": 50.0
     },
     "sig": {
-      "composite_score": 50.2,
+      "composite_score": 50.3,
       "signal": "HOLD",
-      "confidence_pct": 69.0,
+      "confidence_pct": 68.9,
       "pillar_scores": {
         "fundamentals": 51.0,
         "valuation": 11.0,
-        "technicals": 63.5,
-        "sentiment": 50.9,
+        "technicals": 64.5,
+        "sentiment": 50.7,
         "analyst": 87.0,
         "macro_moat": 50.0
       },
       "key_positives": [
         "Low debt-to-equity ratio (18.3)",
         "Positive free cash flow generation",
-        "Moderate price target upside (+15.6%)",
+        "Moderate price target upside (+14.2%)",
         "Bullish analyst consensus (Buy)"
       ],
       "key_risks": [
         "Subpar Return on Equity (3.8%)",
         "Declining YoY revenue (-0.2%)",
-        "High P/E ratio (401.9x)",
-        "Elevated Forward P/E (169.0x)"
-      ]
-    }
-  },
-  "MSTR": {
-    "data": {
-      "symbol": "MSTR",
-      "company_name": "Strategy Inc",
-      "exchange_info": {
-        "country": "United States",
-        "exchange": "NYSE/NASDAQ",
-        "central_bank": "Federal Reserve (FED)",
-        "currency_symbol": "$"
-      },
-      "currency": "USD",
-      "sector": "Technology",
-      "industry": "Software - Application",
-      "summary": "Strategy Inc, together with its subsidiaries, operates as a bitcoin treasury company in the United States, Europe, the Middle East, Africa, and internationally. It offers investors varying degrees of economic exposure to Bitcoin by offering a range of securities, including equity and fixed income instruments. The company also provides AI-powered enterprise analytics software, including Strategy One, which provides non-technical users with the ability to directly access novel and actionable insights for decision-making. In addition, the company provides Strategy Mosaic, a universal intelligence layer that offers enterprises with consistent definitions and governance across data sources, regardless of where that data resides or which tools access it. The company was formerly known as MicroStrategy Incorporated and changed its name to Strategy Inc in August 2025. The company was incorporated in 1989 and is headquartered in Tysons Corner, Virginia.",
-      "current_price": 63.75,
-      "previous_close": 64.4,
-      "fifty_two_week_high": 198.4,
-      "fifty_two_week_low": 62.32,
-      "volume": 30976652,
-      "avg_volume": 23008988,
-      "pe_ratio": null,
-      "forward_pe": 3.6977959,
-      "peg_ratio": null,
-      "price_to_sales": 54.817482,
-      "price_to_book": 0.48521888,
-      "ev_to_ebitda": -7.553,
-      "market_cap": 27139203072,
-      "enterprise_value": 41126199296,
-      "eps_trailing": -52.33,
-      "eps_forward": 17.24,
-      "earnings_growth": 4.315,
-      "revenue_growth": -0.025,
-      "total_revenue": 495083008,
-      "net_income": -14893532160,
-      "profit_margins": 0.0,
-      "operating_margins": -11.00134,
-      "return_on_equity": -0.21587,
-      "return_on_assets": -0.04516,
-      "total_debt": 6776226816,
-      "total_cash": 5905912832,
-      "debt_to_equity": 9.893,
-      "current_ratio": 4.041,
-      "quick_ratio": 4.005,
-      "free_cash_flow": -3240532992,
-      "dividend_yield_pct": 0.0,
-      "payout_ratio": 0.0,
-      "target_low": 59.0,
-      "target_mean": 222.375,
-      "target_high": 435.0,
-      "target_median": 211.5,
-      "recommendation_key": "strong_buy",
-      "recommendation_mean": 1.375,
-      "number_of_analysts": 16,
-      "implied_upside_pct": 248.8235294117647,
-      "rec_breakdown": {
-        "strongBuy": 2,
-        "buy": 13,
-        "hold": 0,
-        "sell": 1,
-        "strongSell": 0
-      },
-      "next_earnings_date": "2027-02-04",
-      "earnings_high_est": -0.94,
-      "earnings_low_est": -0.94,
-      "earnings_avg_est": -0.94,
-      "_ticker_obj": "yfinance.Ticker object <MSTR>"
-    },
-    "tech": {
-      "latest_price": 63.75,
-      "sma_20": 91.01850051879883,
-      "sma_50": 124.39719909667969,
-      "sma_200": 129.0982996749878,
-      "rsi_14": 22.835404279890568,
-      "rsi_status": "OVERSOLD",
-      "macd_data": {
-        "macd": -16.10942036319156,
-        "signal": -15.039471966985895,
-        "histogram": -1.0699483962056657,
-        "crossover": "BEARISH"
-      },
-      "cross_status": "DEATH_CROSS",
-      "fifty_two_week_pos_pct": 1.0508527087799768,
-      "high_52": 198.39999389648438,
-      "low_52": 62.31999969482422,
-      "returns": {
-        "1m": -50.55456168347781,
-        "3m": -51.95930560204548,
-        "6m": -45.52213140592559,
-        "1y": -65.29479059681809
-      },
-      "technical_score": 22.0,
-      "signals": [
-        "Price is 48.8% below 50-day SMA (Bearish)",
-        "50-day SMA is below 200-day SMA (Death Cross)",
-        "RSI is oversold at 22.8 (Potential Rebound)",
-        "MACD histogram indicates negative bearish momentum"
-      ]
-    },
-    "sent": {
-      "combined_polarity": -0.028,
-      "sentiment_score": 48.9,
-      "label": "NEUTRAL",
-      "news_stats": {
-        "polarity": -0.04,
-        "subjectivity": 0.20666666666666667,
-        "positive_count": 2,
-        "negative_count": 2,
-        "neutral_count": 11,
-        "total": 15
-      },
-      "reddit_stats": {
-        "polarity": 0.0,
-        "subjectivity": 0.0,
-        "positive_count": 0,
-        "negative_count": 0,
-        "neutral_count": 0
-      },
-      "headline_count": 15,
-      "positive_highlights": [
-        "Strategy Stock (MSTR) Plunges 18% to Lowest Since Early 2024 as Bitcoin Crashes - Bitcoin Magazine",
-        "Strategy's MSTR stock continues fall as unrealized bitcoin losses near $23 billion - The Block"
-      ],
-      "negative_highlights": [
-        "Strategy sells $320M of common stock, buys $293M of preferred, and buys $24M of bitcoin (MSTR:NASDAQ) - Seeking Alpha",
-        "I Was Wrong On Timing, But Strategy Is Now An Asymmetric Bet Ending At Zero Or 5x (NASDAQ:MSTR) - Seeking Alpha"
-      ],
-      "recent_headlines": [
-        "Strategy Inc (MSTR) is Attracting Investor Attention: Here is What You Should Know - Yahoo Finance",
-        "Strategy Inc reports $319.7 million in MSTR stock sales, updates bitcoin and cash reserves - Investing.com",
-        "Strategy's MSTR stock continues fall as unrealized bitcoin losses near $23 billion - The Block",
-        "Strategy Under Pressure After Bitcoin AI Scare; Anthropic, OpenAI Ease Fears - Benzinga",
-        "MSTR's $227M Preferred Buyback: Is Its Capital Strategy Shifting? - TradingView"
-      ]
-    },
-    "qual": {
-      "priced_in": {
-        "valuation_tier": "Moderate",
-        "priced_in_points": [
-          "Market pricing reflects baseline sector performance."
-        ]
-      },
-      "macro_policy": {
-        "macro_factors": [
-          "Operating in United States under Federal Reserve (FED) interest rate policy environment.",
-          "Consumer sentiment and discretionary spending impact demand during inflation/rate shifts."
-        ],
-        "policy_risks": [
-          "Antitrust oversight, data privacy laws, and international tariff trade policies affect cross-border supply chains."
-        ]
-      },
-      "moat": {
-        "moat_tier": "Weak / No Moat",
-        "moat_score": 20.0,
-        "reasons": [
-          "Low Return on Equity (ROE: -21.6%), indicating margin pressure or weak capital efficiency.",
-          "Thin net profit margin (0.0%), making company vulnerable to cost inflation."
-        ]
-      },
-      "qualitative_score": 32.0
-    },
-    "sig": {
-      "composite_score": 46.6,
-      "signal": "HOLD",
-      "confidence_pct": 60.2,
-      "pillar_scores": {
-        "fundamentals": 19.0,
-        "valuation": 65.0,
-        "technicals": 22.0,
-        "sentiment": 48.9,
-        "analyst": 100.0,
-        "macro_moat": 32.0
-      },
-      "key_positives": [
-        "Low debt-to-equity ratio (9.9)",
-        "Attractive Forward P/E (3.7x)",
-        "Significant price target upside (+248.8%)",
-        "Strong Wall Street analyst consensus (Strong Buy)"
-      ],
-      "key_risks": [
-        "Subpar Return on Equity (-21.6%)",
-        "Thin profit margin (0.0%)",
-        "Declining YoY revenue (-2.5%)",
-        "Negative free cash flow generation"
+        "High P/E ratio (404.5x)",
+        "Elevated Forward P/E (170.1x)"
       ]
     }
   },
@@ -561,22 +389,22 @@
       "sector": "Technology",
       "industry": "Semiconductors",
       "summary": "Micron Technology, Inc. engages in the provision of semiconductor memory and storage products in the United States, Taiwan, Mainland China, other Asia Pacific countries, Japan, Europe, and internationally. It operates through Cloud Memory Business Unit, Core Data Center Business Unit, Mobile and Client Business Unit, and Automotive and Embedded Business Unit segments. The company provides dynamic random access memory (DRAM) products, including High-Bandwidth Memory, doublie data rate, low-power DRAM, and graphics DRAM products; NAND products comprising solid state drives, managed NAND, and multi-chip packages; and NOR products. The company sells its products under the Micron brand name and private labels through its own direct sales force, sales or representative offices, as well as through distributors, retailers, and independent sales representatives. Micron Technology, Inc. was founded in 1978 and is headquartered in Boise, Idaho.",
-      "current_price": 670.4024,
+      "current_price": 678.12,
       "previous_close": 727.08,
       "fifty_two_week_high": 1255.0,
       "fifty_two_week_low": 221.69,
-      "volume": 20376728,
+      "volume": 30327433,
       "avg_volume": 30342888,
-      "pe_ratio": 9.019271,
-      "forward_pe": 3.2716258,
+      "pe_ratio": 9.123099,
+      "forward_pe": 3.3123763,
       "peg_ratio": 0.14,
-      "price_to_sales": 5.712697,
-      "price_to_book": 5.479382,
-      "ev_to_ebitda": 7.207,
-      "market_cap": 760862670848,
-      "enterprise_value": 784380198912,
+      "price_to_sales": 5.7784605,
+      "price_to_book": 5.54246,
+      "ev_to_ebitda": 6.698,
+      "market_cap": 769621622784,
+      "enterprise_value": 728985698304,
       "eps_trailing": 74.33,
-      "eps_forward": 204.91415,
+      "eps_forward": 204.72311,
       "earnings_growth": 10.595,
       "revenue_growth": 3.793,
       "total_revenue": 133188001792,
@@ -591,16 +419,16 @@
       "current_ratio": 3.314,
       "quick_ratio": 2.898,
       "free_cash_flow": 29140250624,
-      "dividend_yield_pct": 8.0,
+      "dividend_yield_pct": 9.0,
       "payout_ratio": 0.0070999996,
       "target_low": 361.0,
-      "target_mean": 1481.0222,
+      "target_mean": 1472.8,
       "target_high": 3000.0,
-      "target_median": 1520.0,
+      "target_median": 1500.0,
       "recommendation_key": "strong_buy",
-      "recommendation_mean": 1.32653,
+      "recommendation_mean": 1.36735,
       "number_of_analysts": 45,
-      "implied_upside_pct": 120.91540841739234,
+      "implied_upside_pct": 117.18869816551643,
       "rec_breakdown": {
         "strongBuy": 8,
         "buy": 36,
@@ -615,45 +443,46 @@
       "_ticker_obj": "yfinance.Ticker object <MU>"
     },
     "tech": {
-      "latest_price": 670.4024,
-      "sma_20": 707.6896240234375,
-      "sma_50": 847.0151159667969,
-      "sma_200": 786.5360429382324,
-      "rsi_14": 46.071859895936846,
+      "latest_price": 678.12,
+      "sma_20": 708.0755035400391,
+      "sma_50": 847.1694677734375,
+      "sma_200": 786.5746308898925,
+      "rsi_14": 46.653683013086514,
       "rsi_status": "NEUTRAL",
       "macd_data": {
-        "macd": -37.27457743735147,
-        "signal": -49.823033103162174,
-        "histogram": 12.548455665810707,
+        "macd": -36.65892920573651,
+        "signal": -49.69990345683919,
+        "histogram": 13.040974251102675,
         "crossover": "BULLISH"
       },
       "cross_status": "GOLDEN_CROSS",
-      "fifty_two_week_pos_pct": 43.454943145740664,
+      "fifty_two_week_pos_pct": 44.201924991957334,
       "high_52": 1254.6095437059498,
       "low_52": 221.4385183204769,
       "returns": {
-        "1m": -2.8402318840579754,
-        "3m": -34.760899126852685,
-        "6m": -28.34510424133524,
-        "1y": 171.81426045571482
+        "1m": -1.721739130434785,
+        "3m": -34.0098736458899,
+        "6m": -27.520220822798734,
+        "1y": 174.94335685586648
       },
       "technical_score": 55.0,
       "signals": [
-        "Price is 20.9% below 50-day SMA (Bearish)",
+        "Price is 20.0% below 50-day SMA (Bearish)",
         "50-day SMA is above 200-day SMA (Golden Cross)",
         "MACD histogram indicates positive bullish momentum"
       ]
     },
     "sent": {
-      "combined_polarity": 0.0,
-      "sentiment_score": 50.0,
+      "combined_polarity": 0.063,
+      "sentiment_score": 52.5,
       "label": "NEUTRAL",
       "news_stats": {
-        "polarity": 0.0,
-        "subjectivity": 0.0,
-        "positive_count": 0,
-        "negative_count": 0,
-        "neutral_count": 0
+        "polarity": 0.08942424242424245,
+        "subjectivity": 0.3216363636363636,
+        "positive_count": 6,
+        "negative_count": 1,
+        "neutral_count": 8,
+        "total": 15
       },
       "reddit_stats": {
         "polarity": 0.0,
@@ -662,10 +491,22 @@
         "negative_count": 0,
         "neutral_count": 0
       },
-      "headline_count": 0,
-      "positive_highlights": [],
-      "negative_highlights": [],
-      "recent_headlines": []
+      "headline_count": 15,
+      "positive_highlights": [
+        "The Best 3 AI Chip Stocks to Buy With $1,000 Heading Into 2027 - The Motley Fool",
+        "Micron Technology (MU) is Amongst the Names That Will Make You Rich in 2027 - Yahoo Finance",
+        "Micron Is Up 138% in 2026 but 46% Off Its June High: Take Profits, or Buy More? - TIKR.com"
+      ],
+      "negative_highlights": [
+        "MU, SNDK Valuations Sink As Analysts Bet On Memory Bust \u2014 Beth Kindig Explains Why Wall Street Could Be Wrong - TradingView"
+      ],
+      "recent_headlines": [
+        "Micron has become a battleground stock. Here's what's dividing bulls and bears - CNBC",
+        "Micron Technology sheds 8% as chip stocks decline (MU:NASDAQ) - Seeking Alpha",
+        "Micron Technology (MU) is Amongst the Names That Will Make You Rich in 2027 - Yahoo Finance",
+        "The Best 3 AI Chip Stocks to Buy With $1,000 Heading Into 2027 - The Motley Fool",
+        "Micron is \u2018the canary in the AI coal mine,\u2019 raising the stakes for next week\u2019s earnings - MarketWatch"
+      ]
     },
     "qual": {
       "priced_in": {
@@ -691,20 +532,20 @@
         "reasons": [
           "Strong Return on Equity (ROE: 88.3%), indicating high capital efficiency and competitive advantage.",
           "High net profit margin (63.8%), demonstrating pricing power.",
-          "Mega-cap scale ($760.86B) provides massive distribution and cost advantages."
+          "Mega-cap scale ($769.62B) provides massive distribution and cost advantages."
         ]
       },
       "qualitative_score": 80.0
     },
     "sig": {
-      "composite_score": 82.8,
+      "composite_score": 83.1,
       "signal": "STRONG BUY",
-      "confidence_pct": 71.3,
+      "confidence_pct": 72.0,
       "pillar_scores": {
         "fundamentals": 100.0,
         "valuation": 95.0,
         "technicals": 55.0,
-        "sentiment": 50.0,
+        "sentiment": 52.5,
         "analyst": 100.0,
         "macro_moat": 80.0
       },
@@ -715,7 +556,7 @@
         "Low debt-to-equity ratio (3.7)"
       ],
       "key_risks": [
-        "Price is 20.9% below 50-day SMA (Bearish)"
+        "Price is 20.0% below 50-day SMA (Bearish)"
       ]
     }
   },
@@ -733,20 +574,20 @@
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
       "summary": "Space Exploration Technologies Corp. provides satellite-based broadband services in the United States, Ireland, Canada, and internationally. It operates through three operating segments: Space, Connectivity, and AI. The Space segment designs, manufactures, and launches reusable rockets to provide access to space. It also provides launch services for the deployment of payloads to intended orbits for commercial and government customers utilizing Falcon 9 and Falcon Heavy; and engages in the launch and development for the development of spacecraft and the provision of launch and mission services for government agency space programs utilizing Falcon 9, Falcon Heavy, Starship, and Dragon. Its company's Connectivity segment operates broadband data and communications network by various Starlink satellites in low-earth orbit, delivering connectivity to various consumers, enterprise, and government customers. The company's AI segment operates a vertically integrated AI platform spanning a frontier LLM Grok; AI solutions for consumer and enterprise customers; X, a real-time information, entertainment, and free speech platform; and AI computational infrastructure. Space Exploration Technologies Corp. was incorporated in 2002 and is based in Starbase, Texas.",
-      "current_price": 127.915,
+      "current_price": 128.2,
       "previous_close": 132.01,
       "fifty_two_week_high": 225.64,
       "fifty_two_week_low": 104.83,
-      "volume": 57285534,
+      "volume": 84110367,
       "avg_volume": 99741215,
-      "pe_ratio": 556.15216,
-      "forward_pe": 46.64464,
+      "pe_ratio": 557.3913,
+      "forward_pe": 46.748566,
       "peg_ratio": null,
-      "price_to_sales": 54.215332,
-      "price_to_book": 9.826011,
-      "ev_to_ebitda": 148.449,
-      "market_cap": 1737221865472,
-      "enterprise_value": 1742199193600,
+      "price_to_sales": 54.336124,
+      "price_to_book": 9.847903,
+      "ev_to_ebitda": 144.04,
+      "market_cap": 1741092421632,
+      "enterprise_value": 1690455375872,
       "eps_trailing": 0.23,
       "eps_forward": 2.74233,
       "earnings_growth": null,
@@ -772,7 +613,7 @@
       "recommendation_key": "buy",
       "recommendation_mean": 1.68293,
       "number_of_analysts": 38,
-      "implied_upside_pct": 99.50172380096157,
+      "implied_upside_pct": 99.05821372854918,
       "rec_breakdown": {
         "strongBuy": 8,
         "buy": 25,
@@ -787,31 +628,31 @@
       "_ticker_obj": "yfinance.Ticker object <SPCX>"
     },
     "tech": {
-      "latest_price": 127.915,
-      "sma_20": 136.3442497253418,
-      "sma_50": 144.36230026245119,
+      "latest_price": 128.2,
+      "sma_20": 136.35849952697754,
+      "sma_50": 144.36800018310547,
       "sma_200": null,
-      "rsi_14": 42.359032725355995,
+      "rsi_14": 42.55526412064166,
       "rsi_status": "BEARISH",
       "macd_data": {
-        "macd": -2.680145370388601,
-        "signal": -2.8084349732688816,
-        "histogram": 0.12828960288028046,
+        "macd": -2.6574106441321135,
+        "signal": -2.803888028017584,
+        "histogram": 0.1464773838854705,
         "crossover": "BULLISH"
       },
       "cross_status": "NEUTRAL",
-      "fifty_two_week_pos_pct": 19.108516377337832,
+      "fifty_two_week_pos_pct": 19.344424005646285,
       "high_52": 225.63999938964844,
       "low_52": 104.83000183105469,
       "returns": {
-        "1m": -4.7330037016795945,
-        "3m": -13.307355232564932,
+        "1m": -4.520744827075218,
+        "3m": -13.114200373801555,
         "6m": 0.0,
         "1y": 0.0
       },
       "technical_score": 40.0,
       "signals": [
-        "Price is 11.4% below 50-day SMA (Bearish)",
+        "Price is 11.2% below 50-day SMA (Bearish)",
         "MACD histogram indicates positive bullish momentum"
       ]
     },
@@ -820,10 +661,10 @@
       "sentiment_score": 52.2,
       "label": "NEUTRAL",
       "news_stats": {
-        "polarity": 0.08021164021164019,
-        "subjectivity": 0.2978835978835979,
-        "positive_count": 4,
-        "negative_count": 4,
+        "polarity": 0.0802546296296296,
+        "subjectivity": 0.37465608465608463,
+        "positive_count": 5,
+        "negative_count": 3,
         "neutral_count": 7,
         "total": 15
       },
@@ -836,21 +677,21 @@
       },
       "headline_count": 15,
       "positive_highlights": [
-        "Tesla and SpaceX Could Merge by Christmas. Should You Buy Either Stock Before Then? - The Motley Fool",
         "SpaceX's 180-Day IPO Lockup Ends Dec. 8. Here's the Price at Which I Think the Stock Is a Buy. - The Motley Fool",
-        "Here's What Tesla Shares Could Be Worth After a SpaceX Merger - The Motley Fool"
+        "Top Stock Reports for SpaceX, Salesforce & Eaton - Yahoo Finance",
+        "Elon Musk sends strong signal to Tesla and SpaceX stock investors - Yahoo Finance Singapore"
       ],
       "negative_highlights": [
-        "SpaceX Spent $19.6 Billion in a Single Quarter. Here's What It's Buying. - Yahoo Finance",
-        "Dow, Nasdaq Down Triple Digits as Tech Turbulence Continues - Finviz",
-        "Why SpaceX Stock Is Down Today - Nasdaq"
+        "Why SpaceX Stock Is Down Today - Nasdaq",
+        "Anthony Pompliano Says Elon Musk's Absence From Negotiating Table May Have Doomed Tesla-SpaceX Merger\u2014ARK Invest Executive Shares \u2018Fairly Simple\u2019 Reason Behind Deal Failure - Benzinga",
+        "Space Exploration Technologies Corp. Class a Common Stock (SPCX) Stock Price and Data - Business Insider"
       ],
       "recent_headlines": [
         "SpaceX Stock Drops As Tesla Merger Talks Collapse - Benzinga",
         "Musk says SpaceX shares could reach Trump Accounts within a week - CNBC",
-        "SpaceX's 180-Day IPO Lockup Ends Dec. 8. Here's the Price at Which I Think the Stock Is a Buy. - The Motley Fool",
-        "Tesla and SpaceX Could Merge by Christmas. Should You Buy Either Stock Before Then? - Nasdaq",
-        "VIEW Tesla, SpaceX slam brakes on merger talks; Elon Musk's AI plans dented - Reuters"
+        "Space Exploration Technologies Corp. (SPCX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "Tesla, SpaceX end merger talks: mapping Musk's vast business empire - Reuters",
+        "Space Exploration Technologies Corp. Class a Common Stock (SPCX) Stock Price and Data - Business Insider"
       ]
     },
     "qual": {
@@ -896,13 +737,202 @@
         "Strong YoY revenue growth (161.4%)",
         "Low debt-to-equity ratio (22.2)",
         "Positive free cash flow generation",
-        "Significant price target upside (+99.5%)"
+        "Significant price target upside (+99.1%)"
       ],
       "key_risks": [
         "Thin profit margin (-8.6%)",
-        "High P/E ratio (556.2x)",
-        "Elevated Forward P/E (46.6x)",
-        "Price is 11.4% below 50-day SMA (Bearish)"
+        "High P/E ratio (557.4x)",
+        "Elevated Forward P/E (46.7x)",
+        "Price is 11.2% below 50-day SMA (Bearish)"
+      ]
+    }
+  },
+  "MSTR": {
+    "data": {
+      "symbol": "MSTR",
+      "company_name": "Strategy Inc",
+      "exchange_info": {
+        "country": "United States",
+        "exchange": "NYSE/NASDAQ",
+        "central_bank": "Federal Reserve (FED)",
+        "currency_symbol": "$"
+      },
+      "currency": "USD",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "summary": "Strategy Inc, together with its subsidiaries, operates as a bitcoin treasury company in the United States, Europe, the Middle East, Africa, and internationally. It offers investors varying degrees of economic exposure to Bitcoin by offering a range of securities, including equity and fixed income instruments. The company also provides AI-powered enterprise analytics software, including Strategy One, which provides non-technical users with the ability to directly access novel and actionable insights for decision-making. In addition, the company provides Strategy Mosaic, a universal intelligence layer that offers enterprises with consistent definitions and governance across data sources, regardless of where that data resides or which tools access it. The company was formerly known as MicroStrategy Incorporated and changed its name to Strategy Inc in August 2025. The company was incorporated in 1989 and is headquartered in Tysons Corner, Virginia.",
+      "current_price": 65.07,
+      "previous_close": 64.4,
+      "fifty_two_week_high": 198.4,
+      "fifty_two_week_low": 62.32,
+      "volume": 44285205,
+      "avg_volume": 23008988,
+      "pe_ratio": null,
+      "forward_pe": 3.774362,
+      "peg_ratio": null,
+      "price_to_sales": 55.952522,
+      "price_to_book": 0.49526578,
+      "ev_to_ebitda": -7.605,
+      "market_cap": 27701143552,
+      "enterprise_value": 41409179648,
+      "eps_trailing": -52.33,
+      "eps_forward": 17.24,
+      "earnings_growth": 4.315,
+      "revenue_growth": -0.025,
+      "total_revenue": 495083008,
+      "net_income": -14893532160,
+      "profit_margins": 0.0,
+      "operating_margins": -11.00134,
+      "return_on_equity": -0.21587,
+      "return_on_assets": -0.04516,
+      "total_debt": 6776226816,
+      "total_cash": 5905912832,
+      "debt_to_equity": 9.893,
+      "current_ratio": 4.041,
+      "quick_ratio": 4.005,
+      "free_cash_flow": -3240532992,
+      "dividend_yield_pct": 0.0,
+      "payout_ratio": 0.0,
+      "target_low": 165.0,
+      "target_mean": 233.26666,
+      "target_high": 435.0,
+      "target_median": 215.0,
+      "recommendation_key": "strong_buy",
+      "recommendation_mean": 1.25,
+      "number_of_analysts": 15,
+      "implied_upside_pct": 258.48572306746587,
+      "rec_breakdown": {
+        "strongBuy": 2,
+        "buy": 13,
+        "hold": 1,
+        "sell": 0,
+        "strongSell": 0
+      },
+      "next_earnings_date": "2027-02-04",
+      "earnings_high_est": -0.94,
+      "earnings_low_est": -0.94,
+      "earnings_avg_est": -0.94,
+      "_ticker_obj": "yfinance.Ticker object <MSTR>"
+    },
+    "tech": {
+      "latest_price": 65.07,
+      "sma_20": 91.08450050354004,
+      "sma_50": 124.42359909057618,
+      "sma_200": 129.10489967346192,
+      "rsi_14": 23.75552595835586,
+      "rsi_status": "OVERSOLD",
+      "macd_data": {
+        "macd": -16.00412124223692,
+        "signal": -15.018412142794967,
+        "histogram": -0.9857090994419533,
+        "crossover": "BEARISH"
+      },
+      "cross_status": "DEATH_CROSS",
+      "fifty_two_week_pos_pct": 2.0208703867965223,
+      "high_52": 198.39999389648438,
+      "low_52": 62.31999969482422,
+      "returns": {
+        "1m": -49.530750254806286,
+        "3m": -50.96458063568784,
+        "6m": -44.3941190679777,
+        "1y": -64.57618861388163
+      },
+      "technical_score": 22.0,
+      "signals": [
+        "Price is 47.7% below 50-day SMA (Bearish)",
+        "50-day SMA is below 200-day SMA (Death Cross)",
+        "RSI is oversold at 23.8 (Potential Rebound)",
+        "MACD histogram indicates negative bearish momentum"
+      ]
+    },
+    "sent": {
+      "combined_polarity": 0.001,
+      "sentiment_score": 50.0,
+      "label": "NEUTRAL",
+      "news_stats": {
+        "polarity": -0.04,
+        "subjectivity": 0.2533333333333333,
+        "positive_count": 2,
+        "negative_count": 2,
+        "neutral_count": 11,
+        "total": 15
+      },
+      "reddit_stats": {
+        "polarity": 0.0975,
+        "subjectivity": 0.3275,
+        "positive_count": 4,
+        "negative_count": 1,
+        "neutral_count": 5,
+        "total": 10
+      },
+      "headline_count": 25,
+      "positive_highlights": [
+        "OK, *NOW* what is MicroStrategy up to? - Reddit",
+        "Why is $MSTR (Microstrategy) market cap more than 2x its asset value if it's an asset driven (Bitcoin) stock? - Reddit",
+        "TIL: In March 2000, MicroStrategy announced that it had significantly overstated its revenue, causing a 62% stock drop in one day, in what is regarded as the bursting of the dot-com bubble - Reddit"
+      ],
+      "negative_highlights": [
+        "Strategy sells $320M of common stock, buys $293M of preferred, and buys $24M of bitcoin (MSTR:NASDAQ) - Seeking Alpha",
+        "Is the idea that MicroStrategy (MSTR) provides value to shareholders by issuing debt and equity to buy Bitcoin valid, or is it absurd ? - Reddit",
+        "I Was Wrong On Timing, But Strategy Is Now An Asymmetric Bet Ending At Zero Or 5x (NASDAQ:MSTR) - Seeking Alpha"
+      ],
+      "recent_headlines": [
+        "Strategy's MSTR stock continues fall as unrealized bitcoin losses near $23 billion - The Block",
+        "Strategy Inc (MSTR) is Attracting Investor Attention: Here is What You Should Know - Yahoo Finance",
+        "Strategy Under Pressure After Bitcoin AI Scare; Anthropic, OpenAI Ease Fears - Benzinga",
+        "Strategy sells $320M of common stock, buys $293M of preferred, and buys $24M of bitcoin (MSTR:NASDAQ) - Seeking Alpha",
+        "Strategy Stock (MSTR) Plunges 18% to Lowest Since Early 2024 as Bitcoin Crashes - Bitcoin Magazine"
+      ]
+    },
+    "qual": {
+      "priced_in": {
+        "valuation_tier": "Moderate",
+        "priced_in_points": [
+          "Market pricing reflects baseline sector performance."
+        ]
+      },
+      "macro_policy": {
+        "macro_factors": [
+          "Operating in United States under Federal Reserve (FED) interest rate policy environment.",
+          "Consumer sentiment and discretionary spending impact demand during inflation/rate shifts."
+        ],
+        "policy_risks": [
+          "Antitrust oversight, data privacy laws, and international tariff trade policies affect cross-border supply chains."
+        ]
+      },
+      "moat": {
+        "moat_tier": "Weak / No Moat",
+        "moat_score": 20.0,
+        "reasons": [
+          "Low Return on Equity (ROE: -21.6%), indicating margin pressure or weak capital efficiency.",
+          "Thin net profit margin (0.0%), making company vulnerable to cost inflation."
+        ]
+      },
+      "qualitative_score": 32.0
+    },
+    "sig": {
+      "composite_score": 46.8,
+      "signal": "HOLD",
+      "confidence_pct": 60.2,
+      "pillar_scores": {
+        "fundamentals": 19.0,
+        "valuation": 65.0,
+        "technicals": 22.0,
+        "sentiment": 50.0,
+        "analyst": 100.0,
+        "macro_moat": 32.0
+      },
+      "key_positives": [
+        "Low debt-to-equity ratio (9.9)",
+        "Attractive Forward P/E (3.8x)",
+        "Significant price target upside (+258.5%)",
+        "Strong Wall Street analyst consensus (Strong Buy)"
+      ],
+      "key_risks": [
+        "Subpar Return on Equity (-21.6%)",
+        "Thin profit margin (0.0%)",
+        "Declining YoY revenue (-2.5%)",
+        "Negative free cash flow generation"
       ]
     }
   },
@@ -920,20 +950,20 @@
       "sector": "Technology",
       "industry": "Semiconductors",
       "summary": "Advanced Micro Devices, Inc. operates as a semiconductor company internationally. It operates in three segments: Data Center, Client and Gaming, and Embedded. The company offers artificial intelligence (AI) accelerators, microprocessors, and graphics processing units (GPUs) as standalone devices or as incorporated into accelerated processing units, chipsets, and data center and professional GPUs; and embedded processors and semi-custom system-on-chip (SoC) products, microprocessor and SoC development services and technology, data processing units, field programmable gate arrays (FPGA), system on modules, AI network interface cards, and adaptive SoC products. It provides processors under the AMD Ryzen, AMD Ryzen AI, AMD Ryzen PRO, AMD Ryzen Threadripper, AMD Ryzen Threadripper PRO, AMD Athlon, and AMD PRO A-Series brands; graphics under the AMD Radeon graphics and AMD Embedded Radeon graphics; professional graphics under the AMD Radeon Pro graphics brand; and AI and general-purpose compute infrastructure for hyperscale providers. The company offers data center graphics under the AMD Instinct accelerators and Radeon PRO V-series brands; server microprocessors under the AMD EPYC brand; low power solutions under the AMD Athlon, AMD Geode, AMD Ryzen, AMD EPYC, and AMD R-Series and G-Series brands; FPGA products under the Virtex-6, Virtex-7, Virtex UltraScale+, Kintex-7, Kintex UltraScale, Kintex UltraScale+, Artix-7, Artix UltraScale+, Spartan-6, and Spartan-7 brands; adaptive SOCs under the Zynq-7000, Zynq UltraScale+ MPSoC, Zynq UltraScale+ RFSoCs, Versal HBM, Versal Premium, Versal Prime, Versal AI Core, Versal AI Edge, Vitis, and Vivado brands; and compute and network acceleration board products under the Alveo and Pensando brands. It serves original equipment and design manufacturers, public cloud service providers, system integrators, distributors, and add-in-board manufacturers. The company was incorporated in 1969 and is headquartered in Santa Clara, California.",
-      "current_price": 426.785,
+      "current_price": 428.69,
       "previous_close": 451.14,
       "fifty_two_week_high": 658.52,
       "fifty_two_week_low": 188.22,
-      "volume": 13281893,
+      "volume": 21884812,
       "avg_volume": 30111934,
-      "pe_ratio": 91.19338,
-      "forward_pe": 24.240679,
+      "pe_ratio": 91.60043,
+      "forward_pe": 24.348879,
       "peg_ratio": 13.85,
-      "price_to_sales": 15.546201,
-      "price_to_book": 10.234406,
-      "ev_to_ebitda": 65.812,
-      "market_cap": 706357166080,
-      "enterprise_value": 733343973376,
+      "price_to_sales": 15.615594,
+      "price_to_book": 10.280089,
+      "ev_to_ebitda": 62.508,
+      "market_cap": 709510103040,
+      "enterprise_value": 696524013568,
       "eps_trailing": 4.68,
       "eps_forward": 17.60615,
       "earnings_growth": 0.938,
@@ -959,7 +989,7 @@
       "recommendation_key": "strong_buy",
       "recommendation_mean": 1.35185,
       "number_of_analysts": 49,
-      "implied_upside_pct": 51.55744930117038,
+      "implied_upside_pct": 50.88396277030023,
       "rec_breakdown": {
         "strongBuy": 5,
         "buy": 42,
@@ -974,45 +1004,45 @@
       "_ticker_obj": "yfinance.Ticker object <AMD>"
     },
     "tech": {
-      "latest_price": 426.785,
-      "sma_20": 478.117253112793,
-      "sma_50": 526.8190979003906,
-      "sma_200": 441.50267517089844,
-      "rsi_14": 39.5218974433713,
+      "latest_price": 428.69,
+      "sma_20": 478.21250305175784,
+      "sma_50": 526.8571978759766,
+      "sma_200": 441.51220016479493,
+      "rsi_14": 39.72654875118819,
       "rsi_status": "BEARISH",
       "macd_data": {
-        "macd": -21.614879804956956,
-        "signal": -22.50383356129166,
-        "histogram": 0.8889537563347041,
+        "macd": -21.462914090369168,
+        "signal": -22.473440418374103,
+        "histogram": 1.0105263280049357,
         "crossover": "BULLISH"
       },
       "cross_status": "GOLDEN_CROSS",
-      "fifty_two_week_pos_pct": 50.72613002148949,
+      "fifty_two_week_pos_pct": 51.131190605336215,
       "high_52": 658.52001953125,
       "low_52": 188.22000122070312,
       "returns": {
-        "1m": -4.956130438585515,
-        "3m": -18.099209365705192,
-        "6m": -10.246894653099126,
-        "1y": 93.01931112202236
+        "1m": -4.531892071458055,
+        "3m": -17.733636521865016,
+        "6m": -9.846272171789238,
+        "1y": 93.8808732380467
       },
       "technical_score": 50.0,
       "signals": [
-        "Price is 19.0% below 50-day SMA (Bearish)",
+        "Price is 18.6% below 50-day SMA (Bearish)",
         "50-day SMA is above 200-day SMA (Golden Cross)",
         "MACD histogram indicates positive bullish momentum"
       ]
     },
     "sent": {
-      "combined_polarity": 0.127,
-      "sentiment_score": 55.1,
+      "combined_polarity": 0.123,
+      "sentiment_score": 54.9,
       "label": "BULLISH",
       "news_stats": {
-        "polarity": 0.18175925925925923,
-        "subjectivity": 0.33018518518518525,
-        "positive_count": 7,
-        "negative_count": 2,
-        "neutral_count": 6,
+        "polarity": 0.1760648148148148,
+        "subjectivity": 0.30349867724867724,
+        "positive_count": 8,
+        "negative_count": 0,
+        "neutral_count": 7,
         "total": 15
       },
       "reddit_stats": {
@@ -1024,20 +1054,17 @@
       },
       "headline_count": 15,
       "positive_highlights": [
-        "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues - Yahoo Finance",
-        "Prediction: AMD Stock Will Trade at This Price by the End of 2027 - The Motley Fool",
-        "Why Is Advanced Micro Devices Stock Falling Monday? - Benzinga"
-      ],
-      "negative_highlights": [
-        "AMD Has Been Dead Money For Long Enough (NASDAQ:AMD) - Seeking Alpha",
-        "AMD Sinks 5% as Chip Selloff Deepens and Analyst Calls It \u201cOverbought\u201d - Yahoo Finance"
-      ],
-      "recent_headlines": [
+        "Advanced Micro Devices, Inc. (AMD) Stock Price, News, Quote & History - Yahoo! Finance Canada",
         "Why Is Advanced Micro Devices Stock Falling Monday? - Benzinga",
-        "AI Chips Today - AMD Faces Legal Scrutiny Amid Alleged Misconduct and Market Decline - Yahoo Finance",
+        "Advanced Micro Devices, Inc. (AMD) Stock Forecasts - Yahoo Finance"
+      ],
+      "negative_highlights": [],
+      "recent_headlines": [
+        "Advanced Micro Devices, Inc. (AMD) Stock Forecasts - Yahoo Finance",
+        "AMD is under scrutiny over China, but analysts say it\u2019s not another Nvidia - CNBC",
         "Jim Cramer Says Sell Nvidia Stock and Calls AMD \"Such a Buy Here\" - 24/7 Wall St.",
-        "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here\u2019s the One I\u2019d Invest in Today - Yahoo Finance",
-        "$1,000 in AMD 10 Years Ago Is Worth $52,889 Today. $1,000 in the S&P 500? Just $3,329 - TIKR.com"
+        "AMD vs. Dell: One Offers Explosive AI Growth, the Other a Bargain Valuation. Which Is the Better Buy for 2027? - The Motley Fool",
+        "Weekly Recap: AMD warrant dilution and shares fall on OpenAI revenue fears - TradingView"
       ]
     },
     "qual": {
@@ -1063,7 +1090,7 @@
         "moat_score": 80.0,
         "reasons": [
           "High net profit margin (16.8%), demonstrating pricing power.",
-          "Mega-cap scale ($706.36B) provides massive distribution and cost advantages."
+          "Mega-cap scale ($709.51B) provides massive distribution and cost advantages."
         ]
       },
       "qualitative_score": 68.0
@@ -1076,7 +1103,7 @@
         "fundamentals": 93.0,
         "valuation": 28.0,
         "technicals": 50.0,
-        "sentiment": 55.1,
+        "sentiment": 54.9,
         "analyst": 100.0,
         "macro_moat": 68.0
       },
@@ -1084,12 +1111,12 @@
         "Strong YoY revenue growth (44.7%)",
         "Low debt-to-equity ratio (13.5)",
         "Positive free cash flow generation",
-        "Significant price target upside (+51.6%)"
+        "Significant price target upside (+50.9%)"
       ],
       "key_risks": [
-        "High P/E ratio (91.2x)",
+        "High P/E ratio (91.6x)",
         "High PEG ratio (13.85x)",
-        "Price is 19.0% below 50-day SMA (Bearish)"
+        "Price is 18.6% below 50-day SMA (Bearish)"
       ]
     }
   }
