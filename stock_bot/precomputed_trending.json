@@ -18,16 +18,16 @@
       "fifty_two_week_high": 243.37,
       "fifty_two_week_low": 118.25,
       "volume": 304905155,
-      "avg_volume": 213764359,
-      "pe_ratio": 13.728286,
+      "avg_volume": 215196226,
+      "pe_ratio": 13.284483,
       "forward_pe": 7.4164844,
       "peg_ratio": 0.14,
       "price_to_sales": 8.177597,
       "price_to_book": 11.124346,
-      "ev_to_ebitda": 11.605,
+      "ev_to_ebitda": 12.006,
       "market_cap": 2958719975424,
-      "enterprise_value": 2823262044160,
-      "eps_trailing": 8.98,
+      "enterprise_value": 2920702017536,
+      "eps_trailing": 9.28,
       "eps_forward": 16.62243,
       "earnings_growth": 1.077,
       "revenue_growth": 1.032,
@@ -43,7 +43,7 @@
       "current_ratio": 4.084,
       "quick_ratio": 2.902,
       "free_cash_flow": 77337624576,
-      "dividend_yield_pct": 81.0,
+      "dividend_yield_pct": 84.0,
       "payout_ratio": 0.0559,
       "target_low": 135.0,
       "target_mean": 232.0731,
@@ -74,9 +74,9 @@
       "rsi_14": 27.948576395414392,
       "rsi_status": "OVERSOLD",
       "macd_data": {
-        "macd": -15.206040252468284,
-        "signal": -15.03569841801197,
-        "histogram": -0.17034183445631434,
+        "macd": -15.20604025246837,
+        "signal": -15.035698418012062,
+        "histogram": -0.17034183445630724,
         "crossover": "BEARISH"
       },
       "cross_status": "DEATH_CROSS",
@@ -98,16 +98,15 @@
       ]
     },
     "sent": {
-      "combined_polarity": 0.064,
-      "sentiment_score": 52.6,
+      "combined_polarity": 0.0,
+      "sentiment_score": 50.0,
       "label": "NEUTRAL",
       "news_stats": {
-        "polarity": 0.0916296296296296,
-        "subjectivity": 0.20392592592592593,
-        "positive_count": 5,
-        "negative_count": 2,
-        "neutral_count": 8,
-        "total": 15
+        "polarity": 0.0,
+        "subjectivity": 0.0,
+        "positive_count": 0,
+        "negative_count": 0,
+        "neutral_count": 0
       },
       "reddit_stats": {
         "polarity": 0.0,
@@ -116,30 +115,17 @@
         "negative_count": 0,
         "neutral_count": 0
       },
-      "headline_count": 15,
-      "positive_highlights": [
-        "Nvidia: When You Can Own The Best, No Need To Look Elsewhere (NASDAQ:NVDA) - Seeking Alpha",
-        "Nvidia stock halves from October peak: More pain ahead? - Seeking Alpha",
-        "Nvidia Shares Edge Higher Overnight - Apple (NASDAQ:AAPL), Amazon.com (NASDAQ:AMZN) - Benzinga"
-      ],
-      "negative_highlights": [
-        "Cathie Wood Dumps $42.2 Million in Nvidia Stock as Smuggling Allegations Surface, Doubles Down on Crypto - Benzinga",
-        "Nvidia (NVDA) Stock in Green Overnight: Here\u2019s Why It Is Trending - TradingView"
-      ],
-      "recent_headlines": [
-        "Nvidia: When You Can Own The Best, No Need To Look Elsewhere (NASDAQ:NVDA) - Seeking Alpha",
-        "NVIDIA Corporation (NVDA.SN) stock price, news, quote and history - Yahoo Finance UK",
-        "Dan Niles Exits Nvidia, Once His Largest Stock Holding, Says 'Buy Low, Sell High' as He Awaits Earnings Reset - Benzinga",
-        "NVIDIA CORPORATION (NVDA) SHAREHOLDER ALERT Bernstein - GlobeNewswire",
-        "Nvidia (NVDA) Stock in Green Overnight: Here\u2019s Why It Is Trending - TradingView"
-      ]
+      "headline_count": 0,
+      "positive_highlights": [],
+      "negative_highlights": [],
+      "recent_headlines": []
     },
     "qual": {
       "priced_in": {
         "valuation_tier": "Value / Low Expectation",
         "priced_in_points": [
           "Low P/E ratio suggests market is pricing in modest growth or cyclical headwinds.",
-          "Forward P/E is 46.0% lower than trailing P/E, pricing in robust earnings recovery/growth.",
+          "Forward P/E is 44.2% lower than trailing P/E, pricing in robust earnings recovery/growth.",
           "PEG ratio of 0.14 suggests stock may be undervalued relative to expected growth."
         ]
       },
@@ -164,14 +150,14 @@
       "qualitative_score": 80.0
     },
     "sig": {
-      "composite_score": 78.2,
+      "composite_score": 77.8,
       "signal": "BUY",
-      "confidence_pct": 61.4,
+      "confidence_pct": 61.0,
       "pillar_scores": {
         "fundamentals": 100.0,
         "valuation": 95.0,
         "technicals": 22.0,
-        "sentiment": 52.6,
+        "sentiment": 50.0,
         "analyst": 100.0,
         "macro_moat": 80.0
       },
@@ -206,16 +192,16 @@
       "fifty_two_week_high": 1255.0,
       "fifty_two_week_low": 221.69,
       "volume": 42403404,
-      "avg_volume": 32011219,
-      "pe_ratio": 10.734903,
+      "avg_volume": 32176300,
+      "pe_ratio": 9.95147,
       "forward_pe": 3.934814,
       "peg_ratio": 0.14,
       "price_to_sales": 6.8322887,
       "price_to_book": 6.553249,
-      "ev_to_ebitda": 7.375,
+      "ev_to_ebitda": 7.983,
       "market_cap": 909978894336,
-      "enterprise_value": 802686631936,
-      "eps_trailing": 74.69,
+      "enterprise_value": 868908793856,
+      "eps_trailing": 80.57,
       "eps_forward": 203.7682,
       "earnings_growth": 10.595,
       "revenue_growth": 3.793,
@@ -263,8 +249,8 @@
       "rsi_status": "BULLISH",
       "macd_data": {
         "macd": -7.769732841670248,
-        "signal": -25.44777452899832,
-        "histogram": 17.678041687328072,
+        "signal": -25.4477745289984,
+        "histogram": 17.678041687328154,
         "crossover": "BULLISH"
       },
       "cross_status": "GOLDEN_CROSS",
@@ -285,12 +271,12 @@
       ]
     },
     "sent": {
-      "combined_polarity": -0.005,
-      "sentiment_score": 49.8,
+      "combined_polarity": 0.019,
+      "sentiment_score": 50.8,
       "label": "NEUTRAL",
       "news_stats": {
-        "polarity": -0.006666666666666664,
-        "subjectivity": 0.12333333333333334,
+        "polarity": 0.0275,
+        "subjectivity": 0.14666666666666667,
         "positive_count": 2,
         "negative_count": 1,
         "neutral_count": 12,
@@ -305,18 +291,18 @@
       },
       "headline_count": 15,
       "positive_highlights": [
-        "3 reasons Apple's $8.5 billion Micron deal is great news for Apple stock - Yahoo Finance",
-        "Options Action: Micron reports earnings Thursday - CNBC"
+        "Apple Just Picked Micron to Make Memory Chips in Virginia. Here's What the Deal Is Actually Worth to Micron Stock. - The Motley Fool",
+        "MU, SKHY, SNDK Rise Overnight Ahead Of Micron Earnings: Sam Altman Says AI Could Make \u2018Lots Of Cheap RAM\u2019 - Yahoo Finance"
       ],
       "negative_highlights": [
-        "Micron Stock Could Run to $1,000 After Q1 Earnings: Market Expert Says \u2018Worst May Be Over\u2019 - Benzinga"
+        "Micron Stock at a Crossroads: Massive Rally or Brutal Sell-Off Ahead? - Yahoo Finance Australia"
       ],
       "recent_headlines": [
-        "3 reasons Apple's $8.5 billion Micron deal is great news for Apple stock - Yahoo Finance",
-        "Micron Stock Could Run to $1,000 After Q1 Earnings: Market Expert Says \u2018Worst May Be Over\u2019 - Benzinga",
-        "Apple Commits $8.5 Billion to Micron Memory, Yet MU Stock Still Trades at Just 4 Times Forward Earnings - Barchart.com",
-        "Micron Stock Jumps On $8.5 Billion Apple Supply Deal - Investor's Business Daily",
-        "Jim Cramer Just Called Nvidia and Micron \"Bears Disguised as Bulls.\" Their Dirt-Cheap Valuations Are the Tell. - 24/7 Wall St."
+        "Apple Just Picked Micron to Make Memory Chips in Virginia. Here's What the Deal Is Actually Worth to Micron Stock. - The Motley Fool",
+        "MU, SKHY, SNDK Rise Overnight Ahead Of Micron Earnings: Sam Altman Says AI Could Make \u2018Lots Of Cheap RAM\u2019 - Yahoo Finance",
+        "Micron Technology Stock Is Surging Wednesday: What's Going On? - Benzinga",
+        "Nasdaq, Micron Lead Stock Market Rebound; Here's What To Do Now - Investor's Business Daily",
+        "Apple Commits $8.5 Billion to Micron Memory, Yet MU Stock Still Trades at Just 4 Times Forward Earnings - Barchart.com"
       ]
     },
     "qual": {
@@ -324,7 +310,7 @@
         "valuation_tier": "Value / Low Expectation",
         "priced_in_points": [
           "Low P/E ratio suggests market is pricing in modest growth or cyclical headwinds.",
-          "Forward P/E is 63.3% lower than trailing P/E, pricing in robust earnings recovery/growth.",
+          "Forward P/E is 60.5% lower than trailing P/E, pricing in robust earnings recovery/growth.",
           "PEG ratio of 0.14 suggests stock may be undervalued relative to expected growth."
         ]
       },
@@ -349,14 +335,14 @@
       "qualitative_score": 80.0
     },
     "sig": {
-      "composite_score": 86.5,
+      "composite_score": 86.7,
       "signal": "STRONG BUY",
-      "confidence_pct": 75.0,
+      "confidence_pct": 75.4,
       "pillar_scores": {
         "fundamentals": 100.0,
         "valuation": 95.0,
         "technicals": 80.2,
-        "sentiment": 49.8,
+        "sentiment": 50.8,
         "analyst": 100.0,
         "macro_moat": 80.0
       },
@@ -390,9 +376,9 @@
       "fifty_two_week_high": 658.52,
       "fifty_two_week_low": 188.22,
       "volume": 30016085,
-      "avg_volume": 30439570,
+      "avg_volume": 30335620,
       "pe_ratio": 97.104706,
-      "forward_pe": 25.812004,
+      "forward_pe": 25.761538,
       "peg_ratio": 11.54,
       "price_to_sales": 16.553936,
       "price_to_book": 10.89782,
@@ -400,7 +386,7 @@
       "market_cap": 752144613376,
       "enterprise_value": 738772647936,
       "eps_trailing": 4.68,
-      "eps_forward": 17.60615,
+      "eps_forward": 17.64064,
       "earnings_growth": 0.938,
       "revenue_growth": 0.447,
       "total_revenue": 45435998208,
@@ -469,14 +455,14 @@
       ]
     },
     "sent": {
-      "combined_polarity": 0.143,
-      "sentiment_score": 55.7,
+      "combined_polarity": 0.166,
+      "sentiment_score": 56.6,
       "label": "BULLISH",
       "news_stats": {
-        "polarity": 0.20444444444444443,
-        "subjectivity": 0.3733333333333333,
-        "positive_count": 8,
-        "negative_count": 1,
+        "polarity": 0.23666666666666666,
+        "subjectivity": 0.33,
+        "positive_count": 9,
+        "negative_count": 0,
         "neutral_count": 6,
         "total": 15
       },
@@ -489,19 +475,17 @@
       },
       "headline_count": 15,
       "positive_highlights": [
-        "Nvidia vs. AMD: Which Is the Better AI Chip Stock to Own for 2027? - The Motley Fool",
         "AMD, Broadcom, Micron among Cantor's top semiconductor stocks for 2027 (AMD) - Seeking Alpha",
-        "AMD Is Up 100% in a Year on Gigawatt GPU Deals. Take Profits, or Buy More? - Yahoo Finance"
+        "Advanced Micro Devices, Inc. (AMD) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "Why Advanced Micro Devices Stock Is Up Today - The Motley Fool"
       ],
-      "negative_highlights": [
-        "AMD: Everything Wrong With Nvidia, But Worse (NASDAQ:AMD) - Seeking Alpha"
-      ],
+      "negative_highlights": [],
       "recent_headlines": [
-        "AMD, Broadcom, Micron among Cantor's top semiconductor stocks for 2027 (AMD) - Seeking Alpha",
-        "Advanced Micro Devices (AMD): Why BofA Kept Its Buy After a Cut - Yahoo Finance",
+        "A 65-Year-Old Who Bought 1,000 AMD Shares at $139 Just Watched Trump\u2019s Dinner With Xi Send It Up 7%. Here\u2019s How Much His Gain Has Grown - Yahoo Finance",
         "What's Going On With AMD Stock Monday? - Benzinga",
-        "Nvidia vs. AMD: Which Is the Better AI Chip Stock to Own for 2027? - The Motley Fool",
-        "AMD Stock Rallies Over 6% Amid Hyperloom Expansion - TipRanks"
+        "MU, AMD, CRWV, LEN, AVGO: 5 Trending Stocks Today - Micron Technology (NASDAQ:MU) - Benzinga",
+        "Advanced Micro Devices (NASDAQ:AMD) Shares Gap Up - Should You Buy? - MarketBeat",
+        "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Rising in Premarket on December 16. Here\u2019s Why - TipRanks"
       ]
     },
     "qual": {
@@ -509,7 +493,7 @@
         "valuation_tier": "High Growth Premium",
         "priced_in_points": [
           "High P/E ratio indicates market has priced in strong future earnings acceleration.",
-          "Forward P/E is 73.4% lower than trailing P/E, pricing in robust earnings recovery/growth.",
+          "Forward P/E is 73.5% lower than trailing P/E, pricing in robust earnings recovery/growth.",
           "PEG ratio of 11.54 signals premium valuation relative to growth rate."
         ]
       },
@@ -533,14 +517,14 @@
       "qualitative_score": 68.0
     },
     "sig": {
-      "composite_score": 66.5,
+      "composite_score": 66.6,
       "signal": "BUY",
       "confidence_pct": 65.3,
       "pillar_scores": {
         "fundamentals": 93.0,
         "valuation": 23.0,
         "technicals": 56.6,
-        "sentiment": 55.7,
+        "sentiment": 56.6,
         "analyst": 100.0,
         "macro_moat": 68.0
       },
@@ -576,16 +560,16 @@
       "fifty_two_week_high": 197.0,
       "fifty_two_week_low": 51.66,
       "volume": 44275167,
-      "avg_volume": 24704138,
+      "avg_volume": 24783020,
       "pe_ratio": null,
       "forward_pe": 3.110789,
       "peg_ratio": null,
       "price_to_sales": 47.190033,
       "price_to_book": 0.40819278,
-      "ev_to_ebitda": -6.96,
+      "ev_to_ebitda": -6.717,
       "market_cap": 23362983936,
-      "enterprise_value": 37899411456,
-      "eps_trailing": -50.3,
+      "enterprise_value": 36577439744,
+      "eps_trailing": -47.53,
       "eps_forward": 17.24,
       "earnings_growth": 4.315,
       "revenue_growth": -0.025,
@@ -638,9 +622,9 @@
         "crossover": "BEARISH_CROSS"
       },
       "cross_status": "DEATH_CROSS",
-      "fifty_two_week_pos_pct": 1.3554425144623998,
+      "fifty_two_week_pos_pct": 1.362228066671515,
       "high_52": 197.0,
-      "low_52": 51.65999984741211,
+      "low_52": 51.650001525878906,
       "returns": {
         "1m": -44.424870466321245,
         "3m": -65.15722411772981,
@@ -656,15 +640,15 @@
       ]
     },
     "sent": {
-      "combined_polarity": 0.021,
-      "sentiment_score": 50.8,
+      "combined_polarity": 0.035,
+      "sentiment_score": 51.4,
       "label": "NEUTRAL",
       "news_stats": {
-        "polarity": 0.030101010101010087,
-        "subjectivity": 0.33959595959595956,
+        "polarity": 0.05010101010101009,
+        "subjectivity": 0.30626262626262624,
         "positive_count": 5,
-        "negative_count": 3,
-        "neutral_count": 7,
+        "negative_count": 2,
+        "neutral_count": 8,
         "total": 15
       },
       "reddit_stats": {
@@ -682,15 +666,14 @@
       ],
       "negative_highlights": [
         "Strategy Stock Sinks as Bitcoin Sell-Off Continues - Benzinga",
-        "Strategy\u2019s Bitcoin floor price risks and what could trigger forced selling - Yahoo Finance",
         "SharpLink CEO Takes Aim at Saylor's 'Very Complicated' Strategy Balance Sheet - Benzinga"
       ],
       "recent_headlines": [
         "Strategy Inc. retreats 9% to a new 52-week low (MSTR) - Seeking Alpha",
         "Strategy Stock Sinks as Bitcoin Sell-Off Continues - Benzinga",
         "Strategy (MSTR) Stock Drops Despite Market Gains: Important Facts to Note - Yahoo Finance",
-        "MSTR Stock Price Prediction 2026, 2027, 2030 \u2013 2040: Can Strategy Inc Stock Reach $500? - Coinpedia",
-        "Strategy Inc Reports 5,548,373 Class A Shares Sold and 500 BTC Purchased - Nasdaq"
+        "Strategy Inc Reports 5,548,373 Class A Shares Sold and 500 BTC Purchased - Nasdaq",
+        "MSTR Stock Price Prediction 2026, 2027, 2030 \u2013 2040: Can Strategy Inc Stock Reach $500? - Coinpedia"
       ]
     },
     "qual": {
@@ -720,14 +703,14 @@
       "qualitative_score": 32.0
     },
     "sig": {
-      "composite_score": 46.9,
+      "composite_score": 47.0,
       "signal": "HOLD",
-      "confidence_pct": 60.2,
+      "confidence_pct": 60.1,
       "pillar_scores": {
         "fundamentals": 19.0,
         "valuation": 65.0,
         "technicals": 22.0,
-        "sentiment": 50.8,
+        "sentiment": 51.4,
         "analyst": 100.0,
         "macro_moat": 32.0
       },
@@ -764,7 +747,7 @@
       "fifty_two_week_high": 404.47,
       "fifty_two_week_low": 255.8254,
       "volume": 20406971,
-      "avg_volume": 22568138,
+      "avg_volume": 22528376,
       "pe_ratio": 13.679373,
       "forward_pe": 17.00245,
       "peg_ratio": 0.46,
@@ -789,7 +772,7 @@
       "current_ratio": 2.786,
       "quick_ratio": 2.512,
       "free_cash_flow": -1162499968,
-      "dividend_yield_pct": 33.0,
+      "dividend_yield_pct": 34.0,
       "payout_ratio": 0.044899996,
       "target_low": 320.0,
       "target_mean": 389.2,
@@ -816,19 +799,19 @@
       "latest_price": 261.96,
       "sma_20": 275.8588165283203,
       "sma_50": 297.01005798339844,
-      "sma_200": 331.48567306518555,
+      "sma_200": 331.48567352294924,
       "rsi_14": 43.79585640976258,
       "rsi_status": "BEARISH",
       "macd_data": {
-        "macd": -8.356902760952153,
-        "signal": -7.268828795836591,
-        "histogram": -1.0880739651155613,
+        "macd": -8.356902760931462,
+        "signal": -7.268828795806042,
+        "histogram": -1.08807396512542,
         "crossover": "BEARISH"
       },
       "cross_status": "DEATH_CROSS",
-      "fifty_two_week_pos_pct": 4.149949525511644,
+      "fifty_two_week_pos_pct": 4.150206766822697,
       "high_52": 403.64903070004993,
-      "low_52": 255.8253936767578,
+      "low_52": 255.8249969482422,
       "returns": {
         "1m": -5.560263756458983,
         "3m": -23.88005584910279,
@@ -843,15 +826,15 @@
       ]
     },
     "sent": {
-      "combined_polarity": 0.096,
-      "sentiment_score": 53.8,
-      "label": "BULLISH",
+      "combined_polarity": 0.07,
+      "sentiment_score": 52.8,
+      "label": "NEUTRAL",
       "news_stats": {
-        "polarity": 0.13662818662818663,
-        "subjectivity": 0.31277296777296776,
-        "positive_count": 6,
+        "polarity": 0.09962962962962964,
+        "subjectivity": 0.23925925925925925,
+        "positive_count": 4,
         "negative_count": 1,
-        "neutral_count": 8,
+        "neutral_count": 10,
         "total": 15
       },
       "reddit_stats": {
@@ -865,7 +848,7 @@
       "positive_highlights": [
         "Alphabet Inc. (GOOG) Dips More Than Broader Market: What You Should Know - Yahoo Finance",
         "Alphabet Is Our Favorite AI Trade (NASDAQ:GOOGL) - Seeking Alpha",
-        "3 Reasons to Buy and Hold Alphabet Stock Right Now - The Motley Fool"
+        "Alphabet Inc. (GOOG) Stock Drops Despite Market Gains: Important Facts to Note - Yahoo Finance"
       ],
       "negative_highlights": [
         "Alphabet Has 53 Buy Ratings and No Sells. So Why Is the Stock Down 15% This Year? - 24/7 Wall St."
@@ -908,14 +891,14 @@
       "qualitative_score": 80.0
     },
     "sig": {
-      "composite_score": 72.6,
+      "composite_score": 72.4,
       "signal": "BUY",
-      "confidence_pct": 57.0,
+      "confidence_pct": 56.9,
       "pillar_scores": {
         "fundamentals": 95.0,
         "valuation": 85.0,
         "technicals": 5.0,
-        "sentiment": 53.8,
+        "sentiment": 52.8,
         "analyst": 100.0,
         "macro_moat": 80.0
       },
@@ -951,8 +934,8 @@
       "fifty_two_week_high": 155.75,
       "fifty_two_week_low": 119.68,
       "volume": 1080763,
-      "avg_volume": 1500135,
-      "pe_ratio": 20.15244,
+      "avg_volume": 1502858,
+      "pe_ratio": 20.3698,
       "forward_pe": 16.488087,
       "peg_ratio": 1.62,
       "price_to_sales": 1.6513147,
@@ -960,7 +943,7 @@
       "ev_to_ebitda": 15.666,
       "market_cap": 27519160320,
       "enterprise_value": 56273158144,
-      "eps_trailing": 6.56,
+      "eps_trailing": 6.49,
       "eps_forward": 8.01791,
       "earnings_growth": 0.119,
       "revenue_growth": 0.057,
@@ -976,16 +959,16 @@
       "current_ratio": 0.622,
       "quick_ratio": 0.281,
       "free_cash_flow": -2702000128,
-      "dividend_yield_pct": 3.48,
+      "dividend_yield_pct": 3.52,
       "payout_ratio": 0.7104,
-      "target_low": 140.0,
-      "target_mean": 152.43333,
+      "target_low": 141.0,
+      "target_mean": 153.7,
       "target_high": 168.0,
-      "target_median": 153.0,
+      "target_median": 156.0,
       "recommendation_key": "buy",
       "recommendation_mean": 1.94444,
       "number_of_analysts": 15,
-      "implied_upside_pct": 15.305090771558264,
+      "implied_upside_pct": 16.263237518910742,
       "rec_breakdown": {
         "strongBuy": 3,
         "buy": 8,
@@ -996,20 +979,20 @@
       "next_earnings_date": "2027-02-16",
       "earnings_high_est": 2.29,
       "earnings_low_est": 2.05,
-      "earnings_avg_est": 2.14892,
+      "earnings_avg_est": 2.14793,
       "_ticker_obj": "yfinance.Ticker object <DTE>"
     },
     "tech": {
       "latest_price": 132.2,
       "sma_20": 136.44249725341797,
       "sma_50": 134.39859954833983,
-      "sma_200": 139.13114856719972,
+      "sma_200": 139.13114841461183,
       "rsi_14": 29.40741644965277,
       "rsi_status": "OVERSOLD",
       "macd_data": {
-        "macd": -0.5514556525897092,
-        "signal": 0.31955852166819276,
-        "histogram": -0.871014174257902,
+        "macd": -0.5514556525887713,
+        "signal": 0.31955852166958315,
+        "histogram": -0.8710141742583544,
         "crossover": "BEARISH"
       },
       "cross_status": "DEATH_CROSS",
@@ -1031,42 +1014,37 @@
       ]
     },
     "sent": {
-      "combined_polarity": -0.011,
-      "sentiment_score": 49.6,
+      "combined_polarity": 0.05,
+      "sentiment_score": 52.0,
       "label": "NEUTRAL",
       "news_stats": {
-        "polarity": 0.03666666666666667,
-        "subjectivity": 0.06333333333333334,
-        "positive_count": 2,
+        "polarity": 0.07111111111111111,
+        "subjectivity": 0.1338888888888889,
+        "positive_count": 3,
         "negative_count": 0,
-        "neutral_count": 13,
+        "neutral_count": 12,
         "total": 15
       },
       "reddit_stats": {
-        "polarity": -0.12233333333333334,
-        "subjectivity": 0.354,
-        "positive_count": 1,
-        "negative_count": 3,
-        "neutral_count": 6,
-        "total": 10
+        "polarity": 0.0,
+        "subjectivity": 0.0,
+        "positive_count": 0,
+        "negative_count": 0,
+        "neutral_count": 0
       },
-      "headline_count": 25,
+      "headline_count": 15,
       "positive_highlights": [
+        "DTE: DTE Energy Co. Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits",
         "Monday's Top Wall Street Dividend Stock Analyst Calls: TPG RE Finance, DTE Energy, Medtronic and More - 24/7 Wall St.",
-        "DTE Energy Costs really high? - Reddit",
         "DTE Energy: Nearly 8% Yield With A Built-In Spread Cushion (NYSE:DTE) - Seeking Alpha"
       ],
-      "negative_highlights": [
-        "Is DTE really that bad? - Reddit",
-        "[Serious] What alternatives do we have for DTE Energy? - Reddit",
-        "Hate DTE? Time to organize. - Reddit"
-      ],
+      "negative_highlights": [],
       "recent_headlines": [
         "DTE Energy Company (DTE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "DTE Energy Stock: Is DTE Outperforming the Utilities Sector? - Yahoo Finance",
         "DTE Energy: Powering Growth, But Not My Portfolio (NYSE:DTE) - Seeking Alpha",
+        "DTE Energy Stock: Is DTE Outperforming the Utilities Sector? - Yahoo Finance",
         "DTE Energy Company Announces Planned Retirement of Trevor F. Lauer - Nasdaq",
-        "DTE Energy Co. stock outperforms competitors despite losses on the day - MarketWatch"
+        "DTE: DTE Energy Co. Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits"
       ]
     },
     "qual": {
@@ -1074,7 +1052,7 @@
         "valuation_tier": "Fair Value Range",
         "priced_in_points": [
           "P/E ratio reflects balanced market expectations for mid-range growth.",
-          "Forward P/E is 18.2% lower than trailing P/E, pricing in robust earnings recovery/growth."
+          "Forward P/E is 19.1% lower than trailing P/E, pricing in robust earnings recovery/growth."
         ]
       },
       "macro_policy": {
@@ -1096,20 +1074,20 @@
       "qualitative_score": 50.0
     },
     "sig": {
-      "composite_score": 51.2,
+      "composite_score": 51.5,
       "signal": "HOLD",
-      "confidence_pct": 73.1,
+      "confidence_pct": 73.2,
       "pillar_scores": {
         "fundamentals": 27.0,
         "valuation": 65.0,
         "technicals": 39.5,
-        "sentiment": 49.6,
+        "sentiment": 52.0,
         "analyst": 87.0,
         "macro_moat": 50.0
       },
       "key_positives": [
         "Low P/S ratio (1.65x)",
-        "Moderate price target upside (+15.3%)",
+        "Moderate price target upside (+16.3%)",
         "Bullish analyst consensus (Buy)",
         "100% of analyst ratings are Buy/Strong Buy"
       ],
