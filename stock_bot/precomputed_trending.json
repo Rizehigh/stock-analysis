@@ -13,19 +13,19 @@
       "sector": "Technology",
       "industry": "Semiconductors",
       "summary": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and networking platforms and artificial intelligence solutions and software, and automotive platforms and autonomous and electric vehicle solutions, including software. The Graphics segment offers GeForce GPUs for gaming and PCs; Quadro/NVIDIA RTX GPUs for enterprise workstation graphics. The company's products are used in gaming, professional visualization, data center, and automotive markets. It sells its products to original equipment manufacturers, original device manufacturers, system integrators and distributors, independent software vendors, cloud service providers, add-in board manufacturers, distributors, automotive manufacturers and tier-1 automotive suppliers, and other ecosystem participants. It has a collaboration with Cisco to develop Ultra-Dense Small Form Factor Pluggable (USFP), a high-density optical module pluggable transceiver. It has a collaboration with ChipAgents to develop Build-A-Chip-Bench, a benchmark for AI agents carrying chip design tasks and The Company has a strategic alliance with MediaTek to build the next generations of AI computing platforms. NVIDIA Corporation was incorporated in 1993 and is headquartered in Santa Clara, California.",
-      "current_price": 141.22,
-      "previous_close": 137.77,
+      "current_price": 141.44,
+      "previous_close": 141.22,
       "fifty_two_week_high": 243.37,
       "fifty_two_week_low": 118.25,
-      "volume": 380979974,
+      "volume": 234550756,
       "avg_volume": 226095474,
-      "pe_ratio": 14.802936,
-      "forward_pe": 8.495749,
+      "pe_ratio": 14.825996,
+      "forward_pe": 8.508985,
       "peg_ratio": 0.15,
-      "price_to_sales": 9.36762,
-      "price_to_book": 12.743188,
+      "price_to_sales": 9.382214,
+      "price_to_book": 12.76304,
       "ev_to_ebitda": 13.775,
-      "market_cap": 3389279961088,
+      "market_cap": 3394560065536,
       "enterprise_value": 3351262003200,
       "eps_trailing": 9.54,
       "eps_forward": 16.62243,
@@ -52,7 +52,7 @@
       "recommendation_key": "buy",
       "recommendation_mean": 1.66154,
       "number_of_analysts": 58,
-      "implied_upside_pct": 63.72399801727801,
+      "implied_upside_pct": 63.469336821266964,
       "rec_breakdown": {
         "strongBuy": 11,
         "buy": 40,
@@ -67,45 +67,45 @@
       "_ticker_obj": "yfinance.Ticker object <NVDA>"
     },
     "tech": {
-      "latest_price": 141.22,
-      "sma_20": 139.30732917785645,
-      "sma_50": 173.9158268737793,
-      "sma_200": 198.40791553497314,
-      "rsi_14": 42.42237937100023,
+      "latest_price": 141.44,
+      "sma_20": 140.11284484863282,
+      "sma_50": 172.1663444519043,
+      "sma_200": 198.2295074081421,
+      "rsi_14": 39.18568176771041,
       "rsi_status": "BEARISH",
       "macd_data": {
-        "macd": -12.008877716273446,
-        "signal": -14.209414096569239,
-        "histogram": 2.2005363802957927,
+        "macd": -10.564819001150227,
+        "signal": -13.480495100017912,
+        "histogram": 2.915676098867685,
         "crossover": "BULLISH"
       },
       "cross_status": "DEATH_CROSS",
-      "fifty_two_week_pos_pct": 18.415535181944147,
+      "fifty_two_week_pos_pct": 18.591913838453845,
       "high_52": 242.98164517380607,
       "low_52": 118.25,
       "returns": {
-        "1m": -3.106103963502127,
-        "3m": -38.1982282946259,
-        "6m": -29.212166306468156,
-        "1y": -21.666011245060957
+        "1m": 12.854345286689828,
+        "3m": -37.179698877159886,
+        "6m": -28.73136987459923,
+        "1y": -22.697181895815543
       },
-      "technical_score": 30.0,
+      "technical_score": 35.0,
       "signals": [
-        "Price is 18.8% below 50-day SMA (Bearish)",
+        "Price is 17.8% below 50-day SMA (Bearish)",
         "50-day SMA is below 200-day SMA (Death Cross)",
         "MACD histogram indicates positive bullish momentum"
       ]
     },
     "sent": {
-      "combined_polarity": 0.003,
-      "sentiment_score": 50.1,
+      "combined_polarity": -0.007,
+      "sentiment_score": 49.7,
       "label": "NEUTRAL",
       "news_stats": {
-        "polarity": 0.004545454545454545,
-        "subjectivity": 0.06515151515151515,
-        "positive_count": 1,
+        "polarity": -0.010370370370370372,
+        "subjectivity": 0.01925925925925926,
+        "positive_count": 0,
         "negative_count": 1,
-        "neutral_count": 13,
+        "neutral_count": 14,
         "total": 15
       },
       "reddit_stats": {
@@ -116,18 +116,16 @@
         "neutral_count": 0
       },
       "headline_count": 15,
-      "positive_highlights": [
-        "SA Asks: Who would be most impacted by Nvidia's new revenue-sharing model? (NVDA) - Seeking Alpha"
-      ],
+      "positive_highlights": [],
       "negative_highlights": [
-        "Nvidia Is Not A Safe Haven, Yet (Rating Upgrade) (NASDAQ:NVDA) - Seeking Alpha"
+        "Nvidia's Huang tells staff, 'I let you down', vows tighter controls: report (NVDA) - Seeking Alpha"
       ],
       "recent_headlines": [
         "META_TITLE_QUOTE - Yahoo Finance",
-        "Nvidia activist investors file proposals targeting board accountability: report (NVDA) - Seeking Alpha",
-        "What Is Going on With NVIDIA Stock on Friday? - Benzinga",
+        "Nvidia: The Selloff Of A Lifetime, The Opportunity Of A Decade (NASDAQ:NVDA) - Seeking Alpha",
+        "NVIDIA Corporation $NVDA Stock: Calamos Wealth Management LLC Boosts Holdings - InsuranceNewsNet",
         "2 AI Stocks That Could Be the Next NVIDIA by 2027 - Nasdaq",
-        "Nvidia (NVDA) Faces Push to Make It Easier to Oust Directors Amid China Chip Controversy - TipRanks"
+        "U.S. House approves legislation to restrict AI chip exports - CNBC (NVDA) - Seeking Alpha"
       ]
     },
     "qual": {
@@ -160,14 +158,14 @@
       "qualitative_score": 80.0
     },
     "sig": {
-      "composite_score": 79.0,
+      "composite_score": 79.7,
       "signal": "BUY",
-      "confidence_pct": 63.8,
+      "confidence_pct": 65.4,
       "pillar_scores": {
         "fundamentals": 100.0,
         "valuation": 95.0,
-        "technicals": 30.0,
-        "sentiment": 50.1,
+        "technicals": 35.0,
+        "sentiment": 49.7,
         "analyst": 100.0,
         "macro_moat": 80.0
       },
@@ -178,7 +176,7 @@
         "Low debt-to-equity ratio (14.5)"
       ],
       "key_risks": [
-        "Price is 18.8% below 50-day SMA (Bearish)",
+        "Price is 17.8% below 50-day SMA (Bearish)",
         "50-day SMA is below 200-day SMA (Death Cross)"
       ]
     }
@@ -197,22 +195,22 @@
       "sector": "Technology",
       "industry": "Semiconductors",
       "summary": "Micron Technology, Inc. engages in the provision of semiconductor memory and storage products in the United States, Taiwan, Mainland China, other Asia Pacific countries, Japan, Europe, and internationally. It operates through Cloud Memory Business Unit, Core Data Center Business Unit, Mobile and Client Business Unit, and Automotive and Embedded Business Unit segments. The company provides dynamic random access memory (DRAM) products, including High-Bandwidth Memory, doublie data rate, low-power DRAM, and graphics DRAM products; NAND products comprising solid state drives, managed NAND, and multi-chip packages; and NOR products. It also develops silicon carbide (SiC) solutions for advanced packaging. The company sells its products under the Micron brand name and private labels through its own direct sales force, sales or representative offices, as well as through distributors, retailers, and independent sales representatives. Micron Technology, Inc. was founded in 1978 and is headquartered in Boise, Idaho.",
-      "current_price": 806.37,
-      "previous_close": 859.81,
+      "current_price": 800.0,
+      "previous_close": 806.37,
       "fifty_two_week_high": 1255.0,
       "fifty_two_week_low": 268.29,
-      "volume": 70194601,
+      "volume": 28363057,
       "avg_volume": 33441788,
-      "pe_ratio": 7.755795,
-      "forward_pe": 3.913576,
+      "pe_ratio": 7.694527,
+      "forward_pe": 3.877599,
       "peg_ratio": 0.1,
-      "price_to_sales": 4.9778132,
-      "price_to_book": 4.9687595,
+      "price_to_sales": 4.938491,
+      "price_to_book": 4.929508,
       "ev_to_ebitda": 5.4,
-      "market_cap": 911726346240,
+      "market_cap": 904524070912,
       "enterprise_value": 841556361216,
       "eps_trailing": 103.97,
-      "eps_forward": 206.0443,
+      "eps_forward": 206.31323,
       "earnings_growth": 7.954,
       "revenue_growth": 3.663,
       "total_revenue": 183157997568,
@@ -236,7 +234,7 @@
       "recommendation_key": "strong_buy",
       "recommendation_mean": 1.45833,
       "number_of_analysts": 45,
-      "implied_upside_pct": 61.053709835435335,
+      "implied_upside_pct": 62.33609999999998,
       "rec_breakdown": {
         "strongBuy": 9,
         "buy": 33,
@@ -251,45 +249,45 @@
       "_ticker_obj": "yfinance.Ticker object <MU>"
     },
     "tech": {
-      "latest_price": 806.37,
-      "sma_20": 715.4840057373046,
-      "sma_50": 791.8360534667969,
-      "sma_200": 802.265852355957,
-      "rsi_14": 60.9009694105459,
+      "latest_price": 800.0,
+      "sma_20": 725.7585052490234,
+      "sma_50": 787.2592907714844,
+      "sma_200": 804.4157019042968,
+      "rsi_14": 56.88468552635991,
       "rsi_status": "BULLISH",
       "macd_data": {
-        "macd": 6.8510675451414045,
-        "signal": -14.46250559230625,
-        "histogram": 21.313573137447655,
+        "macd": 9.410079234875752,
+        "signal": -9.687988678806995,
+        "histogram": 19.098067913682748,
         "crossover": "BULLISH"
       },
       "cross_status": "DEATH_CROSS",
-      "fifty_two_week_pos_pct": 55.31658102110131,
+      "fifty_two_week_pos_pct": 53.92271124655008,
       "high_52": 1254.6095437059498,
-      "low_52": 251.46440855497463,
+      "low_52": 267.9856428543353,
       "returns": {
-        "1m": 16.79074172247603,
-        "3m": -26.425259040378336,
-        "6m": -23.308235208341777,
-        "1y": 203.58219174147516
+        "1m": 34.56459720760392,
+        "3m": -25.35303143394143,
+        "6m": -23.67750157481534,
+        "1y": 189.565282034645
       },
-      "technical_score": 62.8,
+      "technical_score": 62.4,
       "signals": [
-        "Price is 1.8% above 50-day SMA (Bullish)",
+        "Price is 1.6% above 50-day SMA (Bullish)",
         "50-day SMA is below 200-day SMA (Death Cross)",
         "MACD histogram indicates positive bullish momentum"
       ]
     },
     "sent": {
-      "combined_polarity": -0.024,
-      "sentiment_score": 49.0,
+      "combined_polarity": -0.012,
+      "sentiment_score": 49.5,
       "label": "NEUTRAL",
       "news_stats": {
-        "polarity": -0.034166666666666665,
-        "subjectivity": 0.09361111111111112,
-        "positive_count": 0,
-        "negative_count": 2,
-        "neutral_count": 13,
+        "polarity": -0.016464646464646463,
+        "subjectivity": 0.16752525252525255,
+        "positive_count": 2,
+        "negative_count": 4,
+        "neutral_count": 9,
         "total": 15
       },
       "reddit_stats": {
@@ -300,17 +298,21 @@
         "neutral_count": 0
       },
       "headline_count": 15,
-      "positive_highlights": [],
+      "positive_highlights": [
+        "Micron\u2019s Revenue More Than Quadrupled. Here\u2019s Where The Stock is Headed - 24/7 Wall St.",
+        "Micron Stock Is in Focus as $25 Billion HBM Site Heads to New York - Yahoo Finance"
+      ],
       "negative_highlights": [
-        "Apple Has Given Micron an $8.5 Billion Opportunity. 3 Missing Details Matter for MU Stock. - Barchart.com",
-        "Does Micron\u2019s Slowdown Mean The AI Boom Is Over? - Trefis"
+        "Jim Cramer: Every Stock That\u2019s \u201cCut in Half Has Had Enough Punishment.\u201d Time to Buy Micron and Nvidia? - TIKR.com",
+        "Micron Stock Falls Despite Record Earnings\u2014Is Wall Street Missing the Bigger Picture? - MarketBeat",
+        "Apple Has Given Micron an $8.5 Billion Opportunity. 3 Missing Details Matter for MU Stock. - Barchart.com"
       ],
       "recent_headlines": [
-        "3 Reasons to Stay Optimistic on Micron Stock After Its Post-Earnings Pullback - Barron's",
-        "Micron: Slower Growth Is Still Record Growth (NASDAQ:MU) - Seeking Alpha",
-        "Apple Has Given Micron an $8.5 Billion Opportunity. 3 Missing Details Matter for MU Stock. - Barchart.com",
-        "MU Stock Flashes Death Cross After 2026 Rally: Analyst Warns of a Potential 40% Drop in Micron Shares - Benzinga",
-        "Micron slides as consumer market weakness, looming data-center regulations cloud outlook - Reuters"
+        "What's Going On With Micron Technology Stock Monday? - Benzinga",
+        "Micron: Investors Are Selling For The Wrong Reasons, Making It An Even Stronger Buy (MU) - Seeking Alpha",
+        "Micron Is Priced For Disaster (NASDAQ:MU) - Seeking Alpha",
+        "Here's why Jim Cramer sees a buying opportunity as Micron shares slide - CNBC",
+        "Apple Has Given Micron an $8.5 Billion Opportunity. 3 Missing Details Matter for MU Stock. - Barchart.com"
       ]
     },
     "qual": {
@@ -318,7 +320,7 @@
         "valuation_tier": "Value / Low Expectation",
         "priced_in_points": [
           "Low P/E ratio suggests market is pricing in modest growth or cyclical headwinds.",
-          "Forward P/E is 49.5% lower than trailing P/E, pricing in robust earnings recovery/growth.",
+          "Forward P/E is 49.6% lower than trailing P/E, pricing in robust earnings recovery/growth.",
           "PEG ratio of 0.10 suggests stock may be undervalued relative to expected growth."
         ]
       },
@@ -337,7 +339,7 @@
         "reasons": [
           "Strong Return on Equity (ROE: 104.5%), indicating high capital efficiency and competitive advantage.",
           "High net profit margin (69.3%), demonstrating pricing power.",
-          "Mega-cap scale ($911.73B) provides massive distribution and cost advantages."
+          "Mega-cap scale ($904.52B) provides massive distribution and cost advantages."
         ]
       },
       "qualitative_score": 80.0
@@ -345,12 +347,12 @@
     "sig": {
       "composite_score": 83.8,
       "signal": "STRONG BUY",
-      "confidence_pct": 72.6,
+      "confidence_pct": 72.7,
       "pillar_scores": {
         "fundamentals": 100.0,
         "valuation": 95.0,
-        "technicals": 62.8,
-        "sentiment": 49.0,
+        "technicals": 62.4,
+        "sentiment": 49.5,
         "analyst": 100.0,
         "macro_moat": 80.0
       },
@@ -362,6 +364,377 @@
       ],
       "key_risks": [
         "50-day SMA is below 200-day SMA (Death Cross)"
+      ]
+    }
+  },
+  "ASTS": {
+    "data": {
+      "symbol": "ASTS",
+      "company_name": "AST SpaceMobile, Inc.",
+      "exchange_info": {
+        "country": "United States",
+        "exchange": "NYSE/NASDAQ",
+        "central_bank": "Federal Reserve (FED)",
+        "currency_symbol": "$"
+      },
+      "currency": "USD",
+      "sector": "Technology",
+      "industry": "Communication Equipment",
+      "summary": "AST SpaceMobile, Inc., together with its subsidiaries, designs and develops the constellation of BlueBird satellites in the United States. The company provides a cellular broadband network in space to be accessible directly by smartphones for commercial use and other applications, as well as for government use. Its SpaceMobile service provides cellular broadband services to end-users who are out of terrestrial cellular coverage. The company was founded in 2017 and is headquartered in Midland, Texas.",
+      "current_price": 32.83,
+      "previous_close": 28.12,
+      "fifty_two_week_high": 133.86,
+      "fifty_two_week_low": 21.742,
+      "volume": 54556294,
+      "avg_volume": 16751298,
+      "pe_ratio": null,
+      "forward_pe": -21.635979,
+      "peg_ratio": null,
+      "price_to_sales": 92.07658,
+      "price_to_book": 5.7155294,
+      "ev_to_ebitda": -24.078,
+      "market_cap": 13155901440,
+      "enterprise_value": 11628419072,
+      "eps_trailing": -2.12,
+      "eps_forward": -1.51738,
+      "earnings_growth": null,
+      "revenue_growth": 1.871,
+      "total_revenue": 142880000,
+      "net_income": -628267008,
+      "profit_margins": 0.0,
+      "operating_margins": -3.93346,
+      "return_on_equity": -0.43232,
+      "return_on_assets": -0.07537,
+      "total_debt": 4118731008,
+      "total_cash": 2798910976,
+      "debt_to_equity": 190.454,
+      "current_ratio": 13.651,
+      "quick_ratio": 12.88,
+      "free_cash_flow": -1892670592,
+      "dividend_yield_pct": 0.0,
+      "payout_ratio": null,
+      "target_low": 25.0,
+      "target_mean": 53.32308,
+      "target_high": 108.0,
+      "target_median": 44.0,
+      "recommendation_key": "buy",
+      "recommendation_mean": 2.5,
+      "number_of_analysts": 13,
+      "implied_upside_pct": 62.42180932074323,
+      "rec_breakdown": {
+        "strongBuy": 1,
+        "buy": 4,
+        "hold": 8,
+        "sell": 1,
+        "strongSell": 0
+      },
+      "next_earnings_date": "2027-03-01",
+      "earnings_high_est": 0.014,
+      "earnings_low_est": -0.3,
+      "earnings_avg_est": -0.143,
+      "_ticker_obj": "yfinance.Ticker object <ASTS>"
+    },
+    "tech": {
+      "latest_price": 32.83,
+      "sma_20": 26.745500087738037,
+      "sma_50": 32.94630001068115,
+      "sma_200": 65.39699994087219,
+      "rsi_14": 58.779448261750254,
+      "rsi_status": "BULLISH",
+      "macd_data": {
+        "macd": -1.687237652400757,
+        "signal": -2.7451933965260134,
+        "histogram": 1.0579557441252563,
+        "crossover": "BULLISH"
+      },
+      "cross_status": "DEATH_CROSS",
+      "fifty_two_week_pos_pct": 9.889580100561867,
+      "high_52": 133.86000061035156,
+      "low_52": 21.742000579833984,
+      "returns": {
+        "1m": 41.08293663160105,
+        "3m": -45.26508794505412,
+        "6m": -51.72768862109665,
+        "1y": -62.03746678350721
+      },
+      "technical_score": 59.5,
+      "signals": [
+        "Price is 0.4% below 50-day SMA (Bearish)",
+        "50-day SMA is below 200-day SMA (Death Cross)",
+        "MACD histogram indicates positive bullish momentum"
+      ]
+    },
+    "sent": {
+      "combined_polarity": 0.052,
+      "sentiment_score": 52.1,
+      "label": "NEUTRAL",
+      "news_stats": {
+        "polarity": 0.07402336860670194,
+        "subjectivity": 0.20890652557319225,
+        "positive_count": 4,
+        "negative_count": 0,
+        "neutral_count": 11,
+        "total": 15
+      },
+      "reddit_stats": {
+        "polarity": 0.0,
+        "subjectivity": 0.0,
+        "positive_count": 0,
+        "negative_count": 0,
+        "neutral_count": 0
+      },
+      "headline_count": 15,
+      "positive_highlights": [
+        "Biggest stock movers Monday: ASTS, VKTX, RCAT, GOOG, and more - Seeking Alpha",
+        "AST SpaceMobile Stock Rallies After AT&T, T-Mobile, Verizon JV Selects It As First Satellite Partner - Stocktwits",
+        "AST SpaceMobile (ASTS): A Smart Investment or a Value Trap? An In-Depth Exploration - GuruFocus"
+      ],
+      "negative_highlights": [],
+      "recent_headlines": [
+        "AST SpaceMobile Soars 21% as the Big Three Wireless Carriers' Joint Venture Picks It as Its First Satellite Partner. The Stock Is Still Down 52% This Year - 24/7 Wall St.",
+        "Biggest stock movers Monday: ASTS, VKTX, RCAT, GOOG, and more - Seeking Alpha",
+        "AST SpaceMobile jumps 23% as gains extend (ASTS) - Seeking Alpha",
+        "AST SpaceMobile Just Scored a Major Wireless Deal. What Could Come Next for ASTS Stock, According to Barchart Options Data - Barchart.com",
+        "AST SpaceMobile Stock Soars Monday: Here's Why - TradingView"
+      ]
+    },
+    "qual": {
+      "priced_in": {
+        "valuation_tier": "Moderate",
+        "priced_in_points": [
+          "Market pricing reflects baseline sector performance."
+        ]
+      },
+      "macro_policy": {
+        "macro_factors": [
+          "Operating in United States under Federal Reserve (FED) interest rate policy environment.",
+          "Consumer sentiment and discretionary spending impact demand during inflation/rate shifts."
+        ],
+        "policy_risks": [
+          "Antitrust oversight, data privacy laws, and international tariff trade policies affect cross-border supply chains."
+        ]
+      },
+      "moat": {
+        "moat_tier": "Weak / No Moat",
+        "moat_score": 20.0,
+        "reasons": [
+          "Low Return on Equity (ROE: -43.2%), indicating margin pressure or weak capital efficiency.",
+          "Thin net profit margin (0.0%), making company vulnerable to cost inflation."
+        ]
+      },
+      "qualitative_score": 32.0
+    },
+    "sig": {
+      "composite_score": 51.9,
+      "signal": "HOLD",
+      "confidence_pct": 69.8,
+      "pillar_scores": {
+        "fundamentals": 25.0,
+        "valuation": 65.0,
+        "technicals": 59.5,
+        "sentiment": 52.1,
+        "analyst": 85.0,
+        "macro_moat": 32.0
+      },
+      "key_positives": [
+        "Strong YoY revenue growth (187.1%)",
+        "Attractive Forward P/E (-21.6x)",
+        "Significant price target upside (+62.4%)",
+        "83% of analyst ratings are Buy/Strong Buy"
+      ],
+      "key_risks": [
+        "Subpar Return on Equity (-43.2%)",
+        "Thin profit margin (0.0%)",
+        "Elevated debt-to-equity ratio (190.5)",
+        "Negative free cash flow generation"
+      ]
+    }
+  },
+  "DTE": {
+    "data": {
+      "symbol": "DTE",
+      "company_name": "DTE Energy Company",
+      "exchange_info": {
+        "country": "United States",
+        "exchange": "NYSE/NASDAQ",
+        "central_bank": "Federal Reserve (FED)",
+        "currency_symbol": "$"
+      },
+      "currency": "USD",
+      "sector": "Utilities",
+      "industry": "Utilities - Regulated Electric",
+      "summary": "DTE Energy Company engages in energy-related businesses and services. The company operates through four segments: Electric, Gas, DTE Vantage, and Energy Trading. The company's Electric segment generates, purchases, distributes, and sells electricity to approximately 2.3 million residential, commercial, and industrial customers in southeastern Michigan. It generates electricity through coal-fired plants, natural gas plant, hydroelectric pumped storage, and nuclear plants, as well as wind and solar assets. This segment owns and operates 702 distribution substations with a capacity of approximately 37,870,000 kilovolt-amperes (kVA) and approximately 4,56,900 line transformers with a capacity of approximately 33,770,000 kVA. The company's Gas segment purchases, stores, transports, distributes, and sells natural gas to approximately 1.4 million residential, commercial, and industrial customers throughout Michigan; and sells storage and transportation capacity. This segment has approximately 21,000 miles of distribution mains; 1,242,000 service pipelines; and 1,361,000 active meters, as well as owns approximately 2,000 miles of transmission pipelines. Its DTE Vantage segment offers metallurgical and petroleum coke to steel and other industries; and power generation, steam production, chilled water production, and wastewater treatment services, as well as compressed air supply to industrial customers. This segment also owns and operates 2 renewable generating plants with a capacity of 70 MWs; and 22 gas recovery sites. Its Energy Trading segment engages in power, natural gas, and environmental marketing and trading; structured transactions; and the optimization of contracted natural gas pipeline transportation and storage positions. The company was founded in 1849 and is based in Detroit, Michigan.",
+      "current_price": 133.11,
+      "previous_close": 133.425,
+      "fifty_two_week_high": 155.75,
+      "fifty_two_week_low": 119.68,
+      "volume": 1451507,
+      "avg_volume": 1449817,
+      "pe_ratio": 20.168182,
+      "forward_pe": 16.823622,
+      "peg_ratio": 1.62,
+      "price_to_sales": 1.6626816,
+      "price_to_book": 2.187618,
+      "ev_to_ebitda": 15.719,
+      "market_cap": 27708588032,
+      "enterprise_value": 56462585856,
+      "eps_trailing": 6.6,
+      "eps_forward": 7.91209,
+      "earnings_growth": 0.119,
+      "revenue_growth": 0.057,
+      "total_revenue": 16664999936,
+      "net_income": 1364999936,
+      "profit_margins": 0.08209,
+      "operating_margins": 0.13765,
+      "return_on_equity": 0.11017,
+      "return_on_assets": 0.02616,
+      "total_debt": 28782000128,
+      "total_cash": 33000000,
+      "debt_to_equity": 227.149,
+      "current_ratio": 0.622,
+      "quick_ratio": 0.281,
+      "free_cash_flow": -2702000128,
+      "dividend_yield_pct": 3.48,
+      "payout_ratio": 0.7104,
+      "target_low": 141.0,
+      "target_mean": 153.7,
+      "target_high": 168.0,
+      "target_median": 156.0,
+      "recommendation_key": "buy",
+      "recommendation_mean": 1.94444,
+      "number_of_analysts": 15,
+      "implied_upside_pct": 15.468409586056625,
+      "rec_breakdown": {
+        "strongBuy": 3,
+        "buy": 8,
+        "hold": 7,
+        "sell": 0,
+        "strongSell": 0
+      },
+      "next_earnings_date": "2027-02-16",
+      "earnings_high_est": 2.29,
+      "earnings_low_est": 2.05,
+      "earnings_avg_est": 2.14793,
+      "_ticker_obj": "yfinance.Ticker object <DTE>"
+    },
+    "tech": {
+      "latest_price": 133.11,
+      "sma_20": 136.07949676513672,
+      "sma_50": 134.80679946899414,
+      "sma_200": 138.9500884628296,
+      "rsi_14": 36.002439934077685,
+      "rsi_status": "BEARISH",
+      "macd_data": {
+        "macd": -0.6682130034945146,
+        "signal": -0.13907856092448143,
+        "histogram": -0.5291344425700332,
+        "crossover": "BEARISH"
+      },
+      "cross_status": "DEATH_CROSS",
+      "fifty_two_week_pos_pct": 38.749881113227296,
+      "high_52": 154.3381703666057,
+      "low_52": 119.68000030517578,
+      "returns": {
+        "1m": -2.067391264567664,
+        "3m": 8.316381040858278,
+        "6m": -11.100176739860379,
+        "1y": 6.351412693731606
+      },
+      "technical_score": 23.1,
+      "signals": [
+        "Price is 1.3% below 50-day SMA (Bearish)",
+        "50-day SMA is below 200-day SMA (Death Cross)",
+        "MACD histogram indicates negative bearish momentum"
+      ]
+    },
+    "sent": {
+      "combined_polarity": -0.021,
+      "sentiment_score": 49.2,
+      "label": "NEUTRAL",
+      "news_stats": {
+        "polarity": 0.02666666666666667,
+        "subjectivity": 0.05666666666666667,
+        "positive_count": 2,
+        "negative_count": 0,
+        "neutral_count": 13,
+        "total": 15
+      },
+      "reddit_stats": {
+        "polarity": -0.13233333333333336,
+        "subjectivity": 0.364,
+        "positive_count": 1,
+        "negative_count": 4,
+        "neutral_count": 5,
+        "total": 10
+      },
+      "headline_count": 25,
+      "positive_highlights": [
+        "This Utility Is Raising Its Dividend 7% in 2027, Nearly Double the Pace of Others. The Reason Is Oracle and Google. - The Motley Fool",
+        "DTE Energy Costs really high? - Reddit",
+        "DTE Energy: Nearly 8% Yield With A Built-In Spread Cushion (NYSE:DTE) - Seeking Alpha"
+      ],
+      "negative_highlights": [
+        "Just want to keep DTE front and center - Reddit",
+        "Is DTE really that bad? - Reddit",
+        "[Serious] What alternatives do we have for DTE Energy? - Reddit"
+      ],
+      "recent_headlines": [
+        "Dte Energy Company Stock Price Forecast. Should You Buy DTE? - StockInvest.us",
+        "DTE Energy Stock: Is DTE Outperforming the Utilities Sector? - Yahoo Finance",
+        "DTE Energy Stock Has an Opportunity Investors Shouldn\u2019t Overlook - 24/7 Wall St.",
+        "DTE Energy Co. stock rises Thursday, still underperforms market - MarketWatch",
+        "DTE Energy: Nearly 8% Yield With A Built-In Spread Cushion (NYSE:DTE) - Seeking Alpha"
+      ]
+    },
+    "qual": {
+      "priced_in": {
+        "valuation_tier": "Fair Value Range",
+        "priced_in_points": [
+          "P/E ratio reflects balanced market expectations for mid-range growth.",
+          "Forward P/E is 16.6% lower than trailing P/E, pricing in robust earnings recovery/growth."
+        ]
+      },
+      "macro_policy": {
+        "macro_factors": [
+          "Operating in United States under Federal Reserve (FED) interest rate policy environment.",
+          "Performance closely aligned with overall United States economic trajectory."
+        ],
+        "policy_risks": [
+          "Standard corporate governance and trade policy conditions apply."
+        ]
+      },
+      "moat": {
+        "moat_tier": "Narrow Moat",
+        "moat_score": 50.0,
+        "reasons": [
+          "Standard market positioning within industry."
+        ]
+      },
+      "qualitative_score": 50.0
+    },
+    "sig": {
+      "composite_score": 48.6,
+      "signal": "HOLD",
+      "confidence_pct": 69.9,
+      "pillar_scores": {
+        "fundamentals": 27.0,
+        "valuation": 65.0,
+        "technicals": 23.1,
+        "sentiment": 49.2,
+        "analyst": 87.0,
+        "macro_moat": 50.0
+      },
+      "key_positives": [
+        "Low P/S ratio (1.66x)",
+        "Moderate price target upside (+15.5%)",
+        "Bullish analyst consensus (Buy)",
+        "100% of analyst ratings are Buy/Strong Buy"
+      ],
+      "key_risks": [
+        "Elevated debt-to-equity ratio (227.1)",
+        "Current ratio below 1.0 (0.62)",
+        "Negative free cash flow generation",
+        "Price is 1.3% below 50-day SMA (Bearish)"
       ]
     }
   },
@@ -379,20 +752,20 @@
       "sector": "Communication Services",
       "industry": "Internet Content & Information",
       "summary": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Cloud, and Other Bets segments. The Google Services segment provides products and services, including ads, Android, Chrome, devices, Gmail, Google Drive, Google Maps, Google Photos, Google Play, Search, and YouTube. It is also involved in the sale of apps and in-app purchases and digital content in Google Play and YouTube; and devices, as well as the provision of YouTube consumer subscription services, such as YouTube TV, YouTube Music and Premium, NFL Sunday Ticket, and Google One. The Google Cloud segment offers consumption-based fees and subscriptions for AI solutions, including AI infrastructure, Vertex AI platform, and Gemini enterprise. It also provides cybersecurity, and data and analytics services; Google Workspace that include cloud-based communication and collaboration tools for enterprises, such as Calendar, Gmail, Docs, Drive, and Meet; and other enterprise services. The Other Bets segment sells transportation and internet services. Alphabet Inc. was incorporated in 1998 and is headquartered in Mountain View, California.",
-      "current_price": 278.61,
-      "previous_close": 275.29,
+      "current_price": 285.87,
+      "previous_close": 278.61,
       "fifty_two_week_high": 404.47,
       "fifty_two_week_low": 255.825,
-      "volume": 51154263,
+      "volume": 23609444,
       "avg_volume": 23041400,
-      "pe_ratio": 14.376161,
-      "forward_pe": 18.093449,
+      "pe_ratio": 14.750774,
+      "forward_pe": 18.564928,
       "peg_ratio": 0.48,
-      "price_to_sales": 7.27074,
-      "price_to_book": 5.1934905,
-      "ev_to_ebitda": 17.942,
-      "market_cap": 3425231175680,
-      "enterprise_value": 3328487456768,
+      "price_to_sales": 7.460201,
+      "price_to_book": 5.328822,
+      "ev_to_ebitda": 18.423,
+      "market_cap": 3514485702656,
+      "enterprise_value": 3417741721600,
       "eps_trailing": 19.38,
       "eps_forward": 15.39839,
       "earnings_growth": -0.262,
@@ -418,7 +791,7 @@
       "recommendation_key": "strong_buy",
       "recommendation_mean": 1.43548,
       "number_of_analysts": 15,
-      "implied_upside_pct": 39.693478338896654,
+      "implied_upside_pct": 36.145800538706396,
       "rec_breakdown": {
         "strongBuy": 11,
         "buy": 43,
@@ -433,45 +806,45 @@
       "_ticker_obj": "yfinance.Ticker object <GOOG>"
     },
     "tech": {
-      "latest_price": 278.61,
-      "sma_20": 276.0642974853516,
-      "sma_50": 294.25426879882815,
-      "sma_200": 331.2416296386719,
-      "rsi_14": 40.320638410146195,
+      "latest_price": 285.87,
+      "sma_20": 277.16810455322263,
+      "sma_50": 293.01990112304685,
+      "sma_200": 331.1835546875,
+      "rsi_14": 42.42521259308516,
       "rsi_status": "BEARISH",
       "macd_data": {
-        "macd": -6.34163169277673,
-        "signal": -7.108034780239908,
-        "histogram": 0.7664030874631784,
-        "crossover": "BULLISH_CROSS"
+        "macd": -4.843098325794301,
+        "signal": -6.65504750343854,
+        "histogram": 1.8119491776442391,
+        "crossover": "BULLISH"
       },
       "cross_status": "DEATH_CROSS",
-      "fifty_two_week_pos_pct": 15.413598501860113,
+      "fifty_two_week_pos_pct": 20.32484318632686,
       "high_52": 403.64903070004993,
       "low_52": 255.8249969482422,
       "returns": {
-        "1m": 2.880863535090583,
-        "3m": -19.741021791392065,
-        "6m": -19.380271988818222,
-        "1y": -9.473661915604136
+        "1m": 8.368711372759607,
+        "3m": -14.593890949114584,
+        "6m": -17.030172060264405,
+        "1y": -7.926240641759064
       },
-      "technical_score": 37.0,
+      "technical_score": 46.3,
       "signals": [
-        "Price is 5.3% below 50-day SMA (Bearish)",
+        "Price is 2.4% below 50-day SMA (Bearish)",
         "50-day SMA is below 200-day SMA (Death Cross)",
         "MACD histogram indicates positive bullish momentum"
       ]
     },
     "sent": {
-      "combined_polarity": 0.079,
-      "sentiment_score": 53.2,
-      "label": "NEUTRAL",
+      "combined_polarity": 0.112,
+      "sentiment_score": 54.5,
+      "label": "BULLISH",
       "news_stats": {
-        "polarity": 0.11333333333333334,
-        "subjectivity": 0.23333333333333334,
-        "positive_count": 3,
+        "polarity": 0.16000000000000003,
+        "subjectivity": 0.26,
+        "positive_count": 4,
         "negative_count": 0,
-        "neutral_count": 12,
+        "neutral_count": 11,
         "total": 15
       },
       "reddit_stats": {
@@ -484,16 +857,16 @@
       "headline_count": 15,
       "positive_highlights": [
         "Alphabet: Neon, Nano Banana, A Test Of Conviction, And A Price Too Attractive (Rating Upgrade) - Seeking Alpha",
-        "Alphabet Inc. (GOOG) Dips More Than Broader Market: What You Should Know - Yahoo Finance",
-        "Alphabet Inc. (GOOG) Stock Drops Despite Market Gains: Important Facts to Note - Yahoo Finance"
+        "Why Alphabet Stock Dropped on Friday - The Motley Fool",
+        "Alphabet vs Anthropic stock: Why a top analyst favours Google - TradingView"
       ],
       "negative_highlights": [],
       "recent_headlines": [
+        "Alphabet Inc Class C - Google",
+        "Alphabet Stock Rallies as Gemini Launch Reignites AI Optimism - Benzinga",
+        "Alphabet Has Helium, But I'm Keeping My Feet On The Ground (NASDAQ:GOOG) - Seeking Alpha",
         "Google\u2019s Cloud Business Could Change How Investors Value Alphabet - 24/7 Wall St.",
-        "Alphabet: Neon, Nano Banana, A Test Of Conviction, And A Price Too Attractive (Rating Upgrade) - Seeking Alpha",
-        "Alphabet Inc. (GOOG) Outperforms Broader Market: What You Need to Know - Yahoo Finance",
-        "Meta vs Google Stock: $127.6B Quarter Frames the Debate - shattered.io",
-        "Alphabet Inc Class C - Google"
+        "Alphabet vs Anthropic stock: Why a top analyst favours Google - TradingView"
       ]
     },
     "qual": {
@@ -520,20 +893,20 @@
         "reasons": [
           "Strong Return on Equity (ROE: 44.3%), indicating high capital efficiency and competitive advantage.",
           "High net profit margin (50.0%), demonstrating pricing power.",
-          "Mega-cap scale ($3.43T) provides massive distribution and cost advantages."
+          "Mega-cap scale ($3.51T) provides massive distribution and cost advantages."
         ]
       },
       "qualitative_score": 80.0
     },
     "sig": {
-      "composite_score": 77.3,
+      "composite_score": 78.9,
       "signal": "BUY",
-      "confidence_pct": 68.9,
+      "confidence_pct": 72.1,
       "pillar_scores": {
         "fundamentals": 95.0,
         "valuation": 85.0,
-        "technicals": 37.0,
-        "sentiment": 53.2,
+        "technicals": 46.3,
+        "sentiment": 54.5,
         "analyst": 100.0,
         "macro_moat": 80.0
       },
@@ -545,196 +918,8 @@
       ],
       "key_risks": [
         "Negative free cash flow generation",
-        "Price is 5.3% below 50-day SMA (Bearish)",
+        "Price is 2.4% below 50-day SMA (Bearish)",
         "50-day SMA is below 200-day SMA (Death Cross)"
-      ]
-    }
-  },
-  "DTE": {
-    "data": {
-      "symbol": "DTE",
-      "company_name": "DTE Energy Company",
-      "exchange_info": {
-        "country": "United States",
-        "exchange": "NYSE/NASDAQ",
-        "central_bank": "Federal Reserve (FED)",
-        "currency_symbol": "$"
-      },
-      "currency": "USD",
-      "sector": "Utilities",
-      "industry": "Utilities - Regulated Electric",
-      "summary": "DTE Energy Company engages in energy-related businesses and services. The company operates through four segments: Electric, Gas, DTE Vantage, and Energy Trading. The company's Electric segment generates, purchases, distributes, and sells electricity to approximately 2.3 million residential, commercial, and industrial customers in southeastern Michigan. It generates electricity through coal-fired plants, natural gas plant, hydroelectric pumped storage, and nuclear plants, as well as wind and solar assets. This segment owns and operates 702 distribution substations with a capacity of approximately 37,870,000 kilovolt-amperes (kVA) and approximately 4,56,900 line transformers with a capacity of approximately 33,770,000 kVA. The company's Gas segment purchases, stores, transports, distributes, and sells natural gas to approximately 1.4 million residential, commercial, and industrial customers throughout Michigan; and sells storage and transportation capacity. This segment has approximately 21,000 miles of distribution mains; 1,242,000 service pipelines; and 1,361,000 active meters, as well as owns approximately 2,000 miles of transmission pipelines. Its DTE Vantage segment offers metallurgical and petroleum coke to steel and other industries; and power generation, steam production, chilled water production, and wastewater treatment services, as well as compressed air supply to industrial customers. This segment also owns and operates 2 renewable generating plants with a capacity of 70 MWs; and 22 gas recovery sites. Its Energy Trading segment engages in power, natural gas, and environmental marketing and trading; structured transactions; and the optimization of contracted natural gas pipeline transportation and storage positions. The company was founded in 1849 and is based in Detroit, Michigan.",
-      "current_price": 134.67,
-      "previous_close": 133.87,
-      "fifty_two_week_high": 155.75,
-      "fifty_two_week_low": 119.68,
-      "volume": 1749753,
-      "avg_volume": 1449817,
-      "pe_ratio": 20.750385,
-      "forward_pe": 16.796148,
-      "peg_ratio": 1.62,
-      "price_to_sales": 1.6821676,
-      "price_to_book": 2.2132561,
-      "ev_to_ebitda": 15.809,
-      "market_cap": 28033323008,
-      "enterprise_value": 56787320832,
-      "eps_trailing": 6.49,
-      "eps_forward": 8.01791,
-      "earnings_growth": 0.119,
-      "revenue_growth": 0.057,
-      "total_revenue": 16664999936,
-      "net_income": 1364999936,
-      "profit_margins": 0.08209,
-      "operating_margins": 0.13765,
-      "return_on_equity": 0.11017,
-      "return_on_assets": 0.02616,
-      "total_debt": 28782000128,
-      "total_cash": 33000000,
-      "debt_to_equity": 227.149,
-      "current_ratio": 0.622,
-      "quick_ratio": 0.281,
-      "free_cash_flow": -2702000128,
-      "dividend_yield_pct": 3.48,
-      "payout_ratio": 0.7104,
-      "target_low": 141.0,
-      "target_mean": 153.7,
-      "target_high": 168.0,
-      "target_median": 156.0,
-      "recommendation_key": "buy",
-      "recommendation_mean": 1.94444,
-      "number_of_analysts": 15,
-      "implied_upside_pct": 14.13083834558551,
-      "rec_breakdown": {
-        "strongBuy": 3,
-        "buy": 8,
-        "hold": 7,
-        "sell": 0,
-        "strongSell": 0
-      },
-      "next_earnings_date": "2027-02-16",
-      "earnings_high_est": 2.29,
-      "earnings_low_est": 2.05,
-      "earnings_avg_est": 2.14793,
-      "_ticker_obj": "yfinance.Ticker object <DTE>"
-    },
-    "tech": {
-      "latest_price": 134.67,
-      "sma_20": 136.2199966430664,
-      "sma_50": 134.68259948730469,
-      "sma_200": 139.01676319122313,
-      "rsi_14": 40.9889316770063,
-      "rsi_status": "BEARISH",
-      "macd_data": {
-        "macd": -0.5737054406162656,
-        "signal": -0.006794946047735784,
-        "histogram": -0.5669104945685298,
-        "crossover": "BEARISH"
-      },
-      "cross_status": "DEATH_CROSS",
-      "fifty_two_week_pos_pct": 43.25098430833238,
-      "high_52": 154.3381703666057,
-      "low_52": 119.68000030517578,
-      "returns": {
-        "1m": -1.072507772308795,
-        "3m": 7.383778061947677,
-        "6m": -8.906819675359523,
-        "1y": 8.162609864015046
-      },
-      "technical_score": 25.0,
-      "signals": [
-        "Price is 0.0% below 50-day SMA (Bearish)",
-        "50-day SMA is below 200-day SMA (Death Cross)",
-        "MACD histogram indicates negative bearish momentum"
-      ]
-    },
-    "sent": {
-      "combined_polarity": -0.021,
-      "sentiment_score": 49.2,
-      "label": "NEUTRAL",
-      "news_stats": {
-        "polarity": 0.02666666666666667,
-        "subjectivity": 0.08047619047619047,
-        "positive_count": 2,
-        "negative_count": 0,
-        "neutral_count": 13,
-        "total": 15
-      },
-      "reddit_stats": {
-        "polarity": -0.13233333333333336,
-        "subjectivity": 0.364,
-        "positive_count": 1,
-        "negative_count": 4,
-        "neutral_count": 5,
-        "total": 10
-      },
-      "headline_count": 25,
-      "positive_highlights": [
-        "This Utility Is Raising Its Dividend 7% in 2027, Nearly Double the Pace of Others. The Reason Is Oracle and Google. - The Motley Fool",
-        "DTE Energy Costs really high? - Reddit",
-        "DTE Energy: Nearly 8% Yield With A Built-In Spread Cushion (NYSE:DTE) - Seeking Alpha"
-      ],
-      "negative_highlights": [
-        "Just want to keep DTE front and center - Reddit",
-        "Is DTE really that bad? - Reddit",
-        "[Serious] What alternatives do we have for DTE Energy? - Reddit"
-      ],
-      "recent_headlines": [
-        "DTE Energy Company (DTE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "Dte Energy Company Stock Price Forecast. Should You Buy DTE? - StockInvest.us",
-        "DTE Energy Stock Has an Opportunity Investors Shouldn\u2019t Overlook - 24/7 Wall St.",
-        "DTE Energy Co. stock rises Thursday, still underperforms market - MarketWatch",
-        "DTE Energy: Nearly 8% Yield With A Built-In Spread Cushion (NYSE:DTE) - Seeking Alpha"
-      ]
-    },
-    "qual": {
-      "priced_in": {
-        "valuation_tier": "Fair Value Range",
-        "priced_in_points": [
-          "P/E ratio reflects balanced market expectations for mid-range growth.",
-          "Forward P/E is 19.1% lower than trailing P/E, pricing in robust earnings recovery/growth."
-        ]
-      },
-      "macro_policy": {
-        "macro_factors": [
-          "Operating in United States under Federal Reserve (FED) interest rate policy environment.",
-          "Performance closely aligned with overall United States economic trajectory."
-        ],
-        "policy_risks": [
-          "Standard corporate governance and trade policy conditions apply."
-        ]
-      },
-      "moat": {
-        "moat_tier": "Narrow Moat",
-        "moat_score": 50.0,
-        "reasons": [
-          "Standard market positioning within industry."
-        ]
-      },
-      "qualitative_score": 50.0
-    },
-    "sig": {
-      "composite_score": 48.9,
-      "signal": "HOLD",
-      "confidence_pct": 70.3,
-      "pillar_scores": {
-        "fundamentals": 27.0,
-        "valuation": 65.0,
-        "technicals": 25.0,
-        "sentiment": 49.2,
-        "analyst": 87.0,
-        "macro_moat": 50.0
-      },
-      "key_positives": [
-        "Low P/S ratio (1.68x)",
-        "Moderate price target upside (+14.1%)",
-        "Bullish analyst consensus (Buy)",
-        "100% of analyst ratings are Buy/Strong Buy"
-      ],
-      "key_risks": [
-        "Elevated debt-to-equity ratio (227.1)",
-        "Current ratio below 1.0 (0.62)",
-        "Negative free cash flow generation",
-        "Price is 0.0% below 50-day SMA (Bearish)"
       ]
     }
   },
@@ -752,20 +937,20 @@
       "sector": "Communication Services",
       "industry": "Internet Content & Information",
       "summary": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Cloud, and Other Bets segments. The Google Services segment provides products and services, including ads, Android, Chrome, devices, Gmail, Google Drive, Google Maps, Google Photos, Google Play, Search, and YouTube. It is also involved in the sale of apps and in-app purchases and digital content in Google Play and YouTube; and devices, as well as the provision of YouTube consumer subscription services, such as YouTube TV, YouTube Music and Premium, NFL Sunday Ticket, and Google One. The Google Cloud segment offers consumption-based fees and subscriptions for AI solutions, including AI infrastructure, Vertex AI platform, and Gemini enterprise. It also provides cybersecurity, and data and analytics services; Google Workspace that include cloud-based communication and collaboration tools for enterprises, such as Calendar, Gmail, Docs, Drive, and Meet; and other enterprise services. The Other Bets segment sells transportation and internet services. Alphabet Inc. was incorporated in 1998 and is headquartered in Mountain View, California.",
-      "current_price": 282.49,
-      "previous_close": 279.92,
+      "current_price": 290.16,
+      "previous_close": 282.49,
       "fifty_two_week_high": 408.61,
       "fifty_two_week_low": 259.0,
-      "volume": 59693567,
+      "volume": 37620755,
       "avg_volume": 34931222,
-      "pe_ratio": 14.614071,
-      "forward_pe": 18.345425,
+      "pe_ratio": 15.010864,
+      "forward_pe": 18.843529,
       "peg_ratio": 0.49,
-      "price_to_sales": 7.3719945,
-      "price_to_book": 5.2658167,
-      "ev_to_ebitda": 18.199,
-      "market_cap": 3472931946496,
-      "enterprise_value": 3376187965440,
+      "price_to_sales": 7.572155,
+      "price_to_book": 5.408791,
+      "ev_to_ebitda": 18.707,
+      "market_cap": 3567226978304,
+      "enterprise_value": 3470482997248,
       "eps_trailing": 19.33,
       "eps_forward": 15.39839,
       "earnings_growth": -0.262,
@@ -791,7 +976,7 @@
       "recommendation_key": "strong_buy",
       "recommendation_mean": 1.40984,
       "number_of_analysts": 55,
-      "implied_upside_pct": 38.56528372685758,
+      "implied_upside_pct": 34.90249172870139,
       "rec_breakdown": {
         "strongBuy": 11,
         "buy": 43,
@@ -806,79 +991,74 @@
       "_ticker_obj": "yfinance.Ticker object <GOOGL>"
     },
     "tech": {
-      "latest_price": 282.49,
-      "sma_20": 279.47110137939455,
-      "sma_50": 297.30452392578127,
-      "sma_200": 333.7354217529297,
-      "rsi_14": 40.74701121529009,
+      "latest_price": 290.16,
+      "sma_20": 280.7248260498047,
+      "sma_50": 296.07994567871094,
+      "sma_200": 333.69766815185545,
+      "rsi_14": 43.15953189475339,
       "rsi_status": "BEARISH",
       "macd_data": {
-        "macd": -5.967596961395998,
-        "signal": -6.783457260860735,
-        "histogram": 0.8158602994647373,
-        "crossover": "BULLISH_CROSS"
+        "macd": -4.458339151644623,
+        "signal": -6.31843363835094,
+        "histogram": 1.8600944867063172,
+        "crossover": "BULLISH"
       },
       "cross_status": "DEATH_CROSS",
-      "fifty_two_week_pos_pct": 15.787438339194967,
-      "high_52": 407.7891796966335,
+      "fifty_two_week_pos_pct": 20.942387505959395,
+      "high_52": 407.7891482818427,
       "low_52": 259.0,
       "returns": {
-        "1m": 3.6851448692576616,
-        "3m": -19.49313081359523,
-        "6m": -18.270689188134448,
-        "1y": -7.781653508650455
+        "1m": 9.459019364007016,
+        "3m": -14.044379779593664,
+        "6m": -15.847408487461001,
+        "1y": -6.078915948105323
       },
-      "technical_score": 37.5,
+      "technical_score": 47.0,
       "signals": [
-        "Price is 5.0% below 50-day SMA (Bearish)",
+        "Price is 2.0% below 50-day SMA (Bearish)",
         "50-day SMA is below 200-day SMA (Death Cross)",
         "MACD histogram indicates positive bullish momentum"
       ]
     },
     "sent": {
-      "combined_polarity": 0.059,
-      "sentiment_score": 52.4,
+      "combined_polarity": 0.07,
+      "sentiment_score": 52.8,
       "label": "NEUTRAL",
       "news_stats": {
-        "polarity": 0.07454545454545454,
-        "subjectivity": 0.1951515151515152,
+        "polarity": 0.1,
+        "subjectivity": 0.20666666666666667,
         "positive_count": 3,
         "negative_count": 0,
         "neutral_count": 12,
         "total": 15
       },
       "reddit_stats": {
-        "polarity": 0.02327380952380952,
-        "subjectivity": 0.33973214285714287,
-        "positive_count": 2,
-        "negative_count": 4,
-        "neutral_count": 4,
-        "total": 10
+        "polarity": 0.0,
+        "subjectivity": 0.0,
+        "positive_count": 0,
+        "negative_count": 0,
+        "neutral_count": 0
       },
-      "headline_count": 25,
+      "headline_count": 15,
       "positive_highlights": [
         "Alphabet: Neon, Nano Banana, A Test Of Conviction, And A Price Too Attractive (Rating Upgrade) - Seeking Alpha",
-        "GOOG is The Most Undervalued Stock in the Magnificent Seven - Reddit",
-        "Bear Case: Why I believe Alphabet will do everything right and still lose - Reddit"
+        "Why Alphabet Stock Dropped on Friday - The Motley Fool",
+        "Google's Old Business Model Is Gone, and That's Why GOOGL Stock Can't Rally - Barchart.com"
       ],
-      "negative_highlights": [
-        "Google - could the share price fall be due to something very basic? - Reddit",
-        "What would you do? Currently holding 1.1 million in Google stock which husband accumulated over the past 12 years of working there. - Reddit",
-        "Alphabet Inc ($GOOG) voting rights are essentially worthless, right? - Reddit"
-      ],
+      "negative_highlights": [],
       "recent_headlines": [
-        "'Buy' Google, Its TPU And Search Business May Beat Expectations - Seeking Alpha",
-        "Meta vs Google Stock: $127.6B Quarter Frames the Debate - shattered.io",
-        "Google's Old Business Model Is Gone, and That's Why GOOGL Stock Can't Rally - Barchart.com",
         "Alphabet Inc Class C - Google",
-        "Google Searches Are Growing at Their Fastest Pace in 5 Years. So What's Going on With Alphabet Stock? - Yahoo Finance"
+        "Alphabet is Overvalued at 18.84X P/E: Buy, Sell or Hold the Stock? - Nasdaq",
+        "Alphabet Stock Rallies as Gemini Launch Reignites AI Optimism - Benzinga",
+        "Alphabet Has Helium, But I'm Keeping My Feet On The Ground (NASDAQ:GOOG) - Seeking Alpha",
+        "Meta vs Google Stock: $127.6B Quarter Frames the Debate - shattered.io"
       ]
     },
     "qual": {
       "priced_in": {
-        "valuation_tier": "Value / Low Expectation",
+        "valuation_tier": "Fair Value Range",
         "priced_in_points": [
-          "Low P/E ratio suggests market is pricing in modest growth or cyclical headwinds.",
+          "P/E ratio reflects balanced market expectations for mid-range growth.",
           "Forward P/E is higher than trailing P/E, pricing in potential earnings contraction.",
           "PEG ratio of 0.49 suggests stock may be undervalued relative to expected growth."
         ]
@@ -898,20 +1078,20 @@
         "reasons": [
           "Strong Return on Equity (ROE: 44.3%), indicating high capital efficiency and competitive advantage.",
           "High net profit margin (50.0%), demonstrating pricing power.",
-          "Mega-cap scale ($3.47T) provides massive distribution and cost advantages."
+          "Mega-cap scale ($3.57T) provides massive distribution and cost advantages."
         ]
       },
       "qualitative_score": 80.0
     },
     "sig": {
-      "composite_score": 77.2,
+      "composite_score": 76.7,
       "signal": "BUY",
-      "confidence_pct": 68.9,
+      "confidence_pct": 72.4,
       "pillar_scores": {
         "fundamentals": 95.0,
-        "valuation": 85.0,
-        "technicals": 37.5,
-        "sentiment": 52.4,
+        "valuation": 75.0,
+        "technicals": 47.0,
+        "sentiment": 52.8,
         "analyst": 100.0,
         "macro_moat": 80.0
       },
@@ -923,192 +1103,7 @@
       ],
       "key_risks": [
         "Negative free cash flow generation",
-        "Price is 5.0% below 50-day SMA (Bearish)",
-        "50-day SMA is below 200-day SMA (Death Cross)"
-      ]
-    }
-  },
-  "AGI": {
-    "data": {
-      "symbol": "AGI",
-      "company_name": "Alamos Gold Inc.",
-      "exchange_info": {
-        "country": "United States",
-        "exchange": "NYSE/NASDAQ",
-        "central_bank": "Federal Reserve (FED)",
-        "currency_symbol": "$"
-      },
-      "currency": "USD",
-      "sector": "Basic Materials",
-      "industry": "Gold",
-      "summary": "Alamos Gold Inc. operates as a gold producer in Canada and Mexico. It primarily explores for gold deposits. The company was founded in 2003 and is based in Toronto, Canada.",
-      "current_price": 27.68,
-      "previous_close": 27.45,
-      "fifty_two_week_high": 55.41,
-      "fifty_two_week_low": 24.17,
-      "volume": 6332043,
-      "avg_volume": 4004393,
-      "pe_ratio": 10.984127,
-      "forward_pe": 11.002334,
-      "peg_ratio": 0.09,
-      "price_to_sales": 5.0892925,
-      "price_to_book": 2.3398142,
-      "ev_to_ebitda": 7.861,
-      "market_cap": 11585774592,
-      "enterprise_value": 11170674688,
-      "eps_trailing": 2.52,
-      "eps_forward": 2.51583,
-      "earnings_growth": -0.4,
-      "revenue_growth": 0.104,
-      "total_revenue": 2276499968,
-      "net_income": 1062300032,
-      "profit_margins": 0.46664003,
-      "operating_margins": 0.54074,
-      "return_on_equity": 0.23632,
-      "return_on_assets": 0.11936,
-      "total_debt": 226500000,
-      "total_cash": 641600000,
-      "debt_to_equity": 4.574,
-      "current_ratio": 2.013,
-      "quick_ratio": 1.265,
-      "free_cash_flow": 221837504,
-      "dividend_yield_pct": 57.99999999999999,
-      "payout_ratio": 0.0575,
-      "target_low": 29.0,
-      "target_mean": 37.66667,
-      "target_high": 42.0,
-      "target_median": 42.0,
-      "recommendation_key": "buy",
-      "recommendation_mean": 1.58333,
-      "number_of_analysts": 3,
-      "implied_upside_pct": 36.079010115606955,
-      "rec_breakdown": {
-        "strongBuy": 3,
-        "buy": 7,
-        "hold": 2,
-        "sell": 0,
-        "strongSell": 0
-      },
-      "next_earnings_date": "2027-02-17",
-      "earnings_high_est": 0.67,
-      "earnings_low_est": 0.48,
-      "earnings_avg_est": 0.56626,
-      "_ticker_obj": "yfinance.Ticker object <AGI>"
-    },
-    "tech": {
-      "latest_price": 27.68,
-      "sma_20": 27.792268371582033,
-      "sma_50": 29.174248428344725,
-      "sma_200": 35.27242144584656,
-      "rsi_14": 47.99866513341036,
-      "rsi_status": "NEUTRAL",
-      "macd_data": {
-        "macd": -0.3930152382067078,
-        "signal": -0.37885174080349937,
-        "histogram": -0.014163497403208436,
-        "crossover": "BEARISH"
-      },
-      "cross_status": "DEATH_CROSS",
-      "fifty_two_week_pos_pct": 11.424338858566458,
-      "high_52": 55.159787377123315,
-      "low_52": 24.135703533995287,
-      "returns": {
-        "1m": 6.735975794838622,
-        "3m": -23.617160824012785,
-        "6m": -10.137987058322262,
-        "1y": -27.740232555059375
-      },
-      "technical_score": 27.3,
-      "signals": [
-        "Price is 5.1% below 50-day SMA (Bearish)",
-        "50-day SMA is below 200-day SMA (Death Cross)",
-        "MACD histogram indicates negative bearish momentum"
-      ]
-    },
-    "sent": {
-      "combined_polarity": 0.075,
-      "sentiment_score": 53.0,
-      "label": "NEUTRAL",
-      "news_stats": {
-        "polarity": 0.10722222222222223,
-        "subjectivity": 0.2788888888888889,
-        "positive_count": 5,
-        "negative_count": 1,
-        "neutral_count": 9,
-        "total": 15
-      },
-      "reddit_stats": {
-        "polarity": 0.0,
-        "subjectivity": 0.0,
-        "positive_count": 0,
-        "negative_count": 0,
-        "neutral_count": 0
-      },
-      "headline_count": 15,
-      "positive_highlights": [
-        "Alamos Gold (TSX:AGI) Stock Still Trades Below Fair Value After A 296% Run - Yahoo Finance",
-        "Alamos Gold: The Recent Selloff Has Created An Even More Attractive Opportunity (NYSE:AGI) - Seeking Alpha",
-        "Alamos Gold: A Rare Opportunity To Buy A Quality Gold Mining Company Cheap (NYSE:AGI) - Seeking Alpha"
-      ],
-      "negative_highlights": [
-        "Alamos Gold Inc. Class A Common Shares (AGI) Stock Price and Data - Business Insider"
-      ],
-      "recent_headlines": [
-        "Alamos Gold Stock Price Forecast. Should You Buy AGI? - StockInvest.us",
-        "Alamos Gold Inc. Class A Common Shares (AGI) Stock Price and Data - Business Insider",
-        "AGI: Alamos Gold Inc. - Ordinary Shares - Class A Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits",
-        "Alamos Gold: Minor Delays With Island Gold Growth, But There Is Still A Lot Of Value Here - Seeking Alpha",
-        "Implied Volatility Surging for Alamos Gold Stock Options - Yahoo Finance"
-      ]
-    },
-    "qual": {
-      "priced_in": {
-        "valuation_tier": "Value / Low Expectation",
-        "priced_in_points": [
-          "Low P/E ratio suggests market is pricing in modest growth or cyclical headwinds.",
-          "Forward P/E is higher than trailing P/E, pricing in potential earnings contraction.",
-          "PEG ratio of 0.09 suggests stock may be undervalued relative to expected growth."
-        ]
-      },
-      "macro_policy": {
-        "macro_factors": [
-          "Operating in United States under Federal Reserve (FED) interest rate policy environment.",
-          "Highly commodity price sensitive (oil, copper, iron ore) and global economic expansion cycles."
-        ],
-        "policy_risks": [
-          "Environmental emissions regulations, ESG mandates, and resource taxation policies."
-        ]
-      },
-      "moat": {
-        "moat_tier": "Wide Moat",
-        "moat_score": 85.0,
-        "reasons": [
-          "Strong Return on Equity (ROE: 23.6%), indicating high capital efficiency and competitive advantage.",
-          "High net profit margin (46.7%), demonstrating pricing power."
-        ]
-      },
-      "qualitative_score": 71.0
-    },
-    "sig": {
-      "composite_score": 78.1,
-      "signal": "BUY",
-      "confidence_pct": 63.4,
-      "pillar_scores": {
-        "fundamentals": 100.0,
-        "valuation": 95.0,
-        "technicals": 27.3,
-        "sentiment": 53.0,
-        "analyst": 100.0,
-        "macro_moat": 71.0
-      },
-      "key_positives": [
-        "Exceptional Return on Equity (23.6%)",
-        "High profit margin (46.7%)",
-        "Low debt-to-equity ratio (4.6)",
-        "Positive free cash flow generation"
-      ],
-      "key_risks": [
-        "Price is 5.1% below 50-day SMA (Bearish)",
+        "Price is 2.0% below 50-day SMA (Bearish)",
         "50-day SMA is below 200-day SMA (Death Cross)"
       ]
     }
