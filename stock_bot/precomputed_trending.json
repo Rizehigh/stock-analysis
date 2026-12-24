@@ -18,15 +18,15 @@
       "fifty_two_week_high": 243.37,
       "fifty_two_week_low": 118.25,
       "volume": 196558036,
-      "avg_volume": 230676435,
+      "avg_volume": 230298619,
       "pe_ratio": 15.856981,
       "forward_pe": 8.471084,
       "peg_ratio": 0.16,
       "price_to_sales": 9.340424,
       "price_to_book": 12.70619,
-      "ev_to_ebitda": 13.155,
+      "ev_to_ebitda": 13.735,
       "market_cap": 3379439861760,
-      "enterprise_value": 3200301924352,
+      "enterprise_value": 3341421903872,
       "eps_trailing": 8.88,
       "eps_forward": 16.62243,
       "earnings_growth": 1.077,
@@ -46,13 +46,13 @@
       "dividend_yield_pct": 73.0,
       "payout_ratio": 0.0559,
       "target_low": 135.0,
-      "target_mean": 231.21103,
-      "target_high": 350.0,
+      "target_mean": 233.3939,
+      "target_high": 360.0,
       "target_median": 230.0,
       "recommendation_key": "buy",
       "recommendation_mean": 1.66154,
-      "number_of_analysts": 58,
-      "implied_upside_pct": 64.20071727860235,
+      "number_of_analysts": 59,
+      "implied_upside_pct": 65.75094098430509,
       "rec_breakdown": {
         "strongBuy": 11,
         "buy": 40,
@@ -68,15 +68,15 @@
     },
     "tech": {
       "latest_price": 140.81,
-      "sma_20": 138.914013671875,
-      "sma_50": 170.46336715698243,
-      "sma_200": 198.02389240264893,
-      "rsi_14": 41.63215163379478,
+      "sma_20": 137.90391006469727,
+      "sma_50": 168.59886001586915,
+      "sma_200": 197.77831981658935,
+      "rsi_14": 43.56200168651818,
       "rsi_status": "BEARISH",
       "macd_data": {
-        "macd": -9.363293968470686,
-        "signal": -12.657054890924849,
-        "histogram": 3.2937609224541635,
+        "macd": -8.677375892546792,
+        "signal": -11.936168726208834,
+        "histogram": 3.258792833662042,
         "crossover": "BULLISH"
       },
       "cross_status": "DEATH_CROSS",
@@ -84,28 +84,28 @@
       "high_52": 242.98164517380607,
       "low_52": 118.25,
       "returns": {
-        "1m": -14.550101782904623,
-        "3m": -37.20052898383207,
-        "6m": -27.86713975014289,
+        "1m": -9.232175718163205,
+        "3m": -37.33725230536121,
+        "6m": -26.66448316043534,
         "1y": -25.049002900372884
       },
       "technical_score": 25.0,
       "signals": [
-        "Price is 17.4% below 50-day SMA (Bearish)",
+        "Price is 16.5% below 50-day SMA (Bearish)",
         "50-day SMA is below 200-day SMA (Death Cross)",
         "MACD histogram indicates positive bullish momentum"
       ]
     },
     "sent": {
-      "combined_polarity": 0.006,
-      "sentiment_score": 50.3,
+      "combined_polarity": 0.027,
+      "sentiment_score": 51.1,
       "label": "NEUTRAL",
       "news_stats": {
-        "polarity": 0.00909090909090909,
-        "subjectivity": 0.09696969696969697,
-        "positive_count": 1,
+        "polarity": 0.037979797979797975,
+        "subjectivity": 0.14585858585858583,
+        "positive_count": 2,
         "negative_count": 0,
-        "neutral_count": 14,
+        "neutral_count": 13,
         "total": 15
       },
       "reddit_stats": {
@@ -117,6 +117,7 @@
       },
       "headline_count": 15,
       "positive_highlights": [
+        "NVIDIA Corporation (NVDA) Expects Revenue Growth to Remain Strong as AI Spending Continues - Yahoo Finance",
         "NVDA Stock Alert: How to Play Nvidia as New York AG Launches an Investigation - Barchart.com"
       ],
       "negative_highlights": [],
@@ -125,7 +126,7 @@
         "Nvidia: The Valuation Has Collapsed, But The Growth Story Remains Intact (NASDAQ:NVDA) - Seeking Alpha",
         "What To Watch Before Buying Nvidia Stock In 2027 - Forbes",
         "NVIDIA Corporation $NVDA Stock: Calamos Wealth Management LLC Boosts Holdings - InsuranceNewsNet",
-        "Why Is NVIDIA Stock Falling Tuesday? - NVIDIA (NASDAQ:NVDA) - Benzinga"
+        "NVIDIA Corporation (NVDA) Expects Revenue Growth to Remain Strong as AI Spending Continues - Yahoo Finance"
       ]
     },
     "qual": {
@@ -158,14 +159,14 @@
       "qualitative_score": 80.0
     },
     "sig": {
-      "composite_score": 76.3,
+      "composite_score": 76.4,
       "signal": "BUY",
-      "confidence_pct": 63.2,
+      "confidence_pct": 63.4,
       "pillar_scores": {
         "fundamentals": 100.0,
         "valuation": 85.0,
         "technicals": 25.0,
-        "sentiment": 50.3,
+        "sentiment": 51.1,
         "analyst": 100.0,
         "macro_moat": 80.0
       },
@@ -176,7 +177,7 @@
         "Low debt-to-equity ratio (14.5)"
       ],
       "key_risks": [
-        "Price is 17.4% below 50-day SMA (Bearish)",
+        "Price is 16.5% below 50-day SMA (Bearish)",
         "50-day SMA is below 200-day SMA (Death Cross)"
       ]
     }
@@ -200,15 +201,15 @@
       "fifty_two_week_high": 1255.0,
       "fifty_two_week_low": 277.25,
       "volume": 23255009,
-      "avg_volume": 33649377,
+      "avg_volume": 33581417,
       "pe_ratio": 7.189091,
       "forward_pe": 3.747574,
       "peg_ratio": 0.09,
       "price_to_sales": 4.759656,
       "price_to_book": 4.7509985,
-      "ev_to_ebitda": 5.164,
+      "ev_to_ebitda": 5.143,
       "market_cap": 871769047040,
-      "enterprise_value": 804860919808,
+      "enterprise_value": 801598996480,
       "eps_trailing": 107.25,
       "eps_forward": 205.7411,
       "earnings_growth": 7.954,
@@ -250,15 +251,15 @@
     },
     "tech": {
       "latest_price": 771.03,
-      "sma_20": 728.9250061035157,
-      "sma_50": 782.9022045898438,
-      "sma_200": 806.325678100586,
-      "rsi_14": 55.01362778471521,
-      "rsi_status": "BULLISH",
+      "sma_20": 736.1315063476562,
+      "sma_50": 779.3198034667969,
+      "sma_200": 808.1812010192871,
+      "rsi_14": 51.05144502439417,
+      "rsi_status": "NEUTRAL",
       "macd_data": {
-        "macd": 8.996770726956925,
-        "signal": -5.951036857272709,
-        "histogram": 14.947807584229633,
+        "macd": 8.748419683391717,
+        "signal": -2.974259531509897,
+        "histogram": 11.722679214901614,
         "crossover": "BULLISH"
       },
       "cross_status": "DEATH_CROSS",
@@ -266,28 +267,28 @@
       "high_52": 1254.6095437059498,
       "low_52": 276.93547208143985,
       "returns": {
-        "1m": 8.948705200027906,
-        "3m": -28.632121658125165,
-        "6m": -36.445670531578,
+        "1m": 22.426527398078733,
+        "3m": -28.747522489061318,
+        "6m": -31.886472381265417,
         "1y": 169.25691110127565
       },
-      "technical_score": 57.7,
+      "technical_score": 53.4,
       "signals": [
-        "Price is 1.5% below 50-day SMA (Bearish)",
+        "Price is 1.1% below 50-day SMA (Bearish)",
         "50-day SMA is below 200-day SMA (Death Cross)",
         "MACD histogram indicates positive bullish momentum"
       ]
     },
     "sent": {
-      "combined_polarity": 0.126,
-      "sentiment_score": 55.0,
+      "combined_polarity": 0.143,
+      "sentiment_score": 55.7,
       "label": "BULLISH",
       "news_stats": {
-        "polarity": 0.17968173801507134,
-        "subjectivity": 0.3329926246592913,
-        "positive_count": 8,
+        "polarity": 0.20480519480519482,
+        "subjectivity": 0.326017316017316,
+        "positive_count": 7,
         "negative_count": 0,
-        "neutral_count": 7,
+        "neutral_count": 8,
         "total": 15
       },
       "reddit_stats": {
@@ -299,17 +300,17 @@
       },
       "headline_count": 15,
       "positive_highlights": [
+        "Micron vs. NVIDIA: Which Is the Best AI Investment for 2027? - Zacks Investment Research",
         "'I'd Still Rather Own Micron,' Says Jim Cramer. MU Stock Has Soared 168% This Year, and Its AI Memory Is Already Sold Out for 2027 - 24/7 Wall St.",
-        "Micron completes $200M equity investment in Wolfspeed; acquires 9.6% of outstanding shares - Seeking Alpha",
-        "2026\u2019s 5 Most Upgraded Stocks: Which Can Keep Their Momentum in 2027? - MarketBeat"
+        "Prediction: This Is What a $1,000 Investment in Micron Stock Will Be Worth by 2028 - The Motley Fool"
       ],
       "negative_highlights": [],
       "recent_headlines": [
-        "Nvidia, Broadcom, and Micron Are Each Down Big From Their Highs. Here's the One I'd Buy for 2027. - The Motley Fool",
-        "Micron completes $200M equity investment in Wolfspeed; acquires 9.6% of outstanding shares - Seeking Alpha",
+        "Prediction: Here's the Micron Stock Price I Expect at the End of 2028 - Yahoo Finance",
         "Micron Technology (MU) After The House Passed New AI Chip Export Controls - Yahoo Finance",
-        "Extra HBM Requests Come \u201cWith Even Higher Prices\u201d Than 2027 Contracts, Says Micron\u2019s CEO. That\u2019s Upside the Selloff Ignores - TIKR.com",
-        "Here's why Jim Cramer sees a buying opportunity as Micron shares slide - CNBC"
+        "Prediction: This Is What a $1,000 Investment in Micron Stock Will Be Worth by 2028 - The Motley Fool",
+        "The Potential 2027 Market Superstar Nobody Is Talking About - 24/7 Wall St.",
+        "Micron Stock (MU) Slips in Overnight Trading Despite Securing 9.6% Stake in Wolfspeed - TipRanks"
       ]
     },
     "qual": {
@@ -342,14 +343,14 @@
       "qualitative_score": 80.0
     },
     "sig": {
-      "composite_score": 83.9,
+      "composite_score": 83.4,
       "signal": "STRONG BUY",
-      "confidence_pct": 73.4,
+      "confidence_pct": 72.4,
       "pillar_scores": {
         "fundamentals": 100.0,
         "valuation": 95.0,
-        "technicals": 57.7,
-        "sentiment": 55.0,
+        "technicals": 53.4,
+        "sentiment": 55.7,
         "analyst": 100.0,
         "macro_moat": 80.0
       },
@@ -360,7 +361,7 @@
         "Low debt-to-equity ratio (2.6)"
       ],
       "key_risks": [
-        "Price is 1.5% below 50-day SMA (Bearish)",
+        "Price is 1.1% below 50-day SMA (Bearish)",
         "50-day SMA is below 200-day SMA (Death Cross)"
       ]
     }
@@ -384,15 +385,15 @@
       "fifty_two_week_high": 225.64,
       "fifty_two_week_low": 104.83,
       "volume": 112134798,
-      "avg_volume": 105518904,
+      "avg_volume": 105224665,
       "pe_ratio": 645.4584,
       "forward_pe": 56.48846,
       "peg_ratio": null,
       "price_to_sales": 65.65686,
       "price_to_book": 11.899678,
-      "ev_to_ebitda": 169.672,
+      "ev_to_ebitda": 174.949,
       "market_cap": 2103842701312,
-      "enterprise_value": 1991275970560,
+      "enterprise_value": 2053205524480,
       "eps_trailing": 0.24,
       "eps_forward": 2.74233,
       "earnings_growth": null,
@@ -434,15 +435,15 @@
     },
     "tech": {
       "latest_price": 154.91,
-      "sma_20": 140.73349990844727,
-      "sma_50": 141.6443997192383,
+      "sma_20": NaN,
+      "sma_50": NaN,
       "sma_200": null,
-      "rsi_14": 66.0272954209307,
+      "rsi_14": 63.17222906815421,
       "rsi_status": "BULLISH",
       "macd_data": {
-        "macd": 3.7689494464175084,
-        "signal": 1.6549561785545799,
-        "histogram": 2.1139932678629285,
+        "macd": 3.4051889574128893,
+        "signal": 1.9468010560855027,
+        "histogram": 1.4583879013273866,
         "crossover": "BULLISH"
       },
       "cross_status": "NEUTRAL",
@@ -450,27 +451,26 @@
       "high_52": 225.63999938964844,
       "low_52": 104.83000183105469,
       "returns": {
-        "1m": 16.167973685541483,
-        "3m": 4.647707408929147,
-        "6m": 1.2483660130718999,
+        "1m": 23.130119232260093,
+        "3m": 4.190212288888251,
+        "6m": 1.0963938649767968,
         "1y": 0.0
       },
-      "technical_score": 84.0,
+      "technical_score": 70.0,
       "signals": [
-        "Price is 9.4% above 50-day SMA (Bullish)",
         "MACD histogram indicates positive bullish momentum"
       ]
     },
     "sent": {
-      "combined_polarity": 0.049,
-      "sentiment_score": 52.0,
+      "combined_polarity": 0.057,
+      "sentiment_score": 52.3,
       "label": "NEUTRAL",
       "news_stats": {
-        "polarity": 0.06999999999999999,
-        "subjectivity": 0.20666666666666667,
-        "positive_count": 3,
+        "polarity": 0.08166666666666668,
+        "subjectivity": 0.2533333333333333,
+        "positive_count": 4,
         "negative_count": 1,
-        "neutral_count": 11,
+        "neutral_count": 10,
         "total": 15
       },
       "reddit_stats": {
@@ -483,18 +483,18 @@
       "headline_count": 15,
       "positive_highlights": [
         "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks - The Motley Fool",
-        "Could SpaceX Stock Fall to $100? That's 1 Possibility, and Here's What Else Analysts Are Forecasting for 2027. - The Motley Fool",
-        "SpaceX Will Fuel Most Of Nvidia's Growth In 2027 - Investor's Business Daily"
+        "Why SpaceX Shares Popped Higher Today - The Motley Fool",
+        "Prediction: These Will Be SpaceX's and Tesla's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy) - The Motley Fool"
       ],
       "negative_highlights": [
         "Space Exploration Technologies Corp. Class a Common Stock (SPCX) Stock Price and Data - Business Insider"
       ],
       "recent_headlines": [
-        "Stock Market Today, Dec. 22: SpaceX Falls as Tech Stocks Sell Off Amid Starship's Historic Return - Yahoo Finance",
-        "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks - The Motley Fool",
-        "SA Asks: Is SpaceX a buy, sell, or hold? (SPCX) - Seeking Alpha",
-        "Stocks to Watch: MP Materials, SpaceX, Anthropic - WSJ",
-        "SpaceX shares hit Trump Accounts on Monday, earlier than expected - CNBC"
+        "SpaceX stock donations sparked 2.3 million Trump Account sign-ups. There's still time to claim yours. - Yahoo Finance",
+        "Prediction: These Will Be SpaceX's and Tesla's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy) - The Motley Fool",
+        "SpaceX Makes History With \u2018Double Catch.\u2019 How It Helps the Stock. - Barron's",
+        "SpaceX shares hit Trump Accounts on Monday, earlier than expected - CNBC",
+        "SpaceX: Stay Away From This Stock (NASDAQ:SPCX) - Seeking Alpha"
       ]
     },
     "qual": {
@@ -525,14 +525,14 @@
       "qualitative_score": 50.0
     },
     "sig": {
-      "composite_score": 63.2,
+      "composite_score": 61.2,
       "signal": "HOLD",
-      "confidence_pct": 63.8,
+      "confidence_pct": 65.5,
       "pillar_scores": {
         "fundamentals": 73.0,
         "valuation": 23.0,
-        "technicals": 84.0,
-        "sentiment": 52.0,
+        "technicals": 70.0,
+        "sentiment": 52.3,
         "analyst": 100.0,
         "macro_moat": 50.0
       },
@@ -568,15 +568,15 @@
       "fifty_two_week_high": 287.2,
       "fifty_two_week_low": 196.0,
       "volume": 22760861,
-      "avg_volume": 43846109,
+      "avg_volume": 43786155,
       "pe_ratio": 22.088924,
       "forward_pe": 24.995996,
       "peg_ratio": 0.59,
       "price_to_sales": 3.7050138,
       "price_to_book": 4.8142076,
-      "ev_to_ebitda": 17.095,
+      "ev_to_ebitda": 17.12,
       "market_cap": 2954581770240,
-      "enterprise_value": 3140763516928,
+      "enterprise_value": 3145196896256,
       "eps_trailing": 12.37,
       "eps_forward": 10.93135,
       "earnings_growth": -0.031,
@@ -618,15 +618,15 @@
     },
     "tech": {
       "latest_price": 273.24,
-      "sma_20": 257.1729965209961,
-      "sma_50": 257.01059875488284,
-      "sma_200": 250.28804962158202,
-      "rsi_14": 60.40981353180484,
+      "sma_20": 258.1999961853027,
+      "sma_50": 257.2955987548828,
+      "sma_200": 250.58054954528808,
+      "rsi_14": 65.0499563580646,
       "rsi_status": "BULLISH",
       "macd_data": {
-        "macd": 2.1437826358559846,
-        "signal": 0.24379855175788714,
-        "histogram": 1.8999840840980975,
+        "macd": 2.9667438278766554,
+        "signal": 0.7831545118071419,
+        "histogram": 2.1835893160695132,
         "crossover": "BULLISH"
       },
       "cross_status": "GOLDEN_CROSS",
@@ -634,28 +634,28 @@
       "high_52": 287.20001220703125,
       "low_52": 196.0,
       "returns": {
-        "1m": 6.989310722037256,
-        "3m": 9.567725820039064,
-        "6m": 20.364744553910796,
+        "1m": 8.303938828880497,
+        "3m": 9.440462211685308,
+        "6m": 17.426617874914797,
         "1y": 17.583266313206636
       },
-      "technical_score": 89.5,
+      "technical_score": 89.3,
       "signals": [
-        "Price is 6.3% above 50-day SMA (Bullish)",
+        "Price is 6.2% above 50-day SMA (Bullish)",
         "50-day SMA is above 200-day SMA (Golden Cross)",
         "MACD histogram indicates positive bullish momentum"
       ]
     },
     "sent": {
-      "combined_polarity": 0.106,
-      "sentiment_score": 54.2,
+      "combined_polarity": 0.092,
+      "sentiment_score": 53.7,
       "label": "BULLISH",
       "news_stats": {
-        "polarity": 0.15125000000000002,
-        "subjectivity": 0.4025,
-        "positive_count": 7,
+        "polarity": 0.13125,
+        "subjectivity": 0.3358333333333334,
+        "positive_count": 6,
         "negative_count": 1,
-        "neutral_count": 7,
+        "neutral_count": 8,
         "total": 15
       },
       "reddit_stats": {
@@ -677,8 +677,8 @@
       "recent_headlines": [
         "Amazon: I'll Gladly Buy Your FCF Fears (NASDAQ:AMZN) - Seeking Alpha",
         "Amazon Stock Edges Higher Tuesday: What's Going On? - Benzinga",
-        "Jeff Bezos Calls AI a Bubble While Amazon Spends $77 Billion a Quarter. Should Shareholders Worry? - 24/7 Wall St.",
         "Amazon $AMZN Confronts NYC Delivery Law as Other Cities Look On - Fundstrat Direct",
+        "Jeff Bezos Calls AI a Bubble While Amazon Spends $77 Billion a Quarter. Should Shareholders Worry? - 24/7 Wall St.",
         "Amazon: My Favorite Pick For 2027 - Seeking Alpha"
       ]
     },
@@ -712,14 +712,14 @@
       "qualitative_score": 80.0
     },
     "sig": {
-      "composite_score": 75.8,
+      "composite_score": 75.7,
       "signal": "BUY",
-      "confidence_pct": 79.8,
+      "confidence_pct": 79.7,
       "pillar_scores": {
         "fundamentals": 68.0,
         "valuation": 75.0,
-        "technicals": 89.5,
-        "sentiment": 54.2,
+        "technicals": 89.3,
+        "sentiment": 53.7,
         "analyst": 95.0,
         "macro_moat": 80.0
       },
@@ -754,15 +754,15 @@
       "fifty_two_week_high": 155.75,
       "fifty_two_week_low": 119.68,
       "volume": 918583,
-      "avg_volume": 1423487,
+      "avg_volume": 1427701,
       "pe_ratio": 20.975348,
       "forward_pe": 16.978241,
       "peg_ratio": 1.62,
       "price_to_sales": 1.7004045,
       "price_to_book": 2.2372508,
-      "ev_to_ebitda": 15.813,
+      "ev_to_ebitda": 15.894,
       "market_cap": 28337242112,
-      "enterprise_value": 56799813632,
+      "enterprise_value": 57091239936,
       "eps_trailing": 6.49,
       "eps_forward": 8.01791,
       "earnings_growth": 0.119,
@@ -804,15 +804,15 @@
     },
     "tech": {
       "latest_price": 136.13,
-      "sma_20": 134.89589004516603,
-      "sma_50": 133.7704248046875,
-      "sma_200": 137.63252296447754,
-      "rsi_14": 44.3384898317358,
-      "rsi_status": "BEARISH",
+      "sma_20": 134.81104049682617,
+      "sma_50": 133.92215240478515,
+      "sma_200": 137.59216995239257,
+      "rsi_14": 45.917540377299254,
+      "rsi_status": "NEUTRAL",
       "macd_data": {
-        "macd": -0.3129815412740413,
-        "signal": -0.15712419347098117,
-        "histogram": -0.15585734780306015,
+        "macd": -0.1990769791260334,
+        "signal": -0.18338381328152403,
+        "histogram": -0.01569316584450936,
         "crossover": "BEARISH"
       },
       "cross_status": "DEATH_CROSS",
@@ -820,14 +820,14 @@
       "high_52": 152.9113404971485,
       "low_52": 118.57358394848323,
       "returns": {
-        "1m": 0.18976524052172206,
-        "3m": 13.385243079021492,
-        "6m": -9.261739866007368,
-        "1y": 9.370064401635325
+        "1m": -0.21768911088049236,
+        "3m": 13.142485737843668,
+        "6m": -10.213598548992152,
+        "1y": 9.370071105622756
       },
-      "technical_score": 27.6,
+      "technical_score": 32.5,
       "signals": [
-        "Price is 1.8% above 50-day SMA (Bullish)",
+        "Price is 1.6% above 50-day SMA (Bullish)",
         "50-day SMA is below 200-day SMA (Death Cross)",
         "MACD histogram indicates negative bearish momentum"
       ]
@@ -866,8 +866,8 @@
       "recent_headlines": [
         "DTE Energy Co. stock outperforms competitors on strong trading day - MarketWatch",
         "Dte Energy Company Stock Price Forecast. Should You Buy DTE? - StockInvest.us",
+        "DTE Energy Company Market Cap \u2013 NYSE:DTE - TradingView",
         "DTE Energy Stock: Is DTE Outperforming the Utilities Sector? - Yahoo Finance",
-        "DTE Energy Stock Has an Opportunity Investors Shouldn\u2019t Overlook - 24/7 Wall St.",
         "DTE Energy Company (DTE) Stock Price and Data - Business Insider"
       ]
     },
@@ -898,13 +898,13 @@
       "qualitative_score": 50.0
     },
     "sig": {
-      "composite_score": 49.4,
+      "composite_score": 50.1,
       "signal": "HOLD",
-      "confidence_pct": 70.9,
+      "confidence_pct": 72.0,
       "pillar_scores": {
         "fundamentals": 27.0,
         "valuation": 65.0,
-        "technicals": 27.6,
+        "technicals": 32.5,
         "sentiment": 49.4,
         "analyst": 87.0,
         "macro_moat": 50.0
@@ -942,15 +942,15 @@
       "fifty_two_week_high": 658.52,
       "fifty_two_week_low": 188.22,
       "volume": 15608814,
-      "avg_volume": 30296387,
+      "avg_volume": 30210633,
       "pe_ratio": 104.192314,
       "forward_pe": 27.641853,
       "peg_ratio": 14.26,
       "price_to_sales": 17.762196,
       "price_to_book": 11.693245,
-      "ev_to_ebitda": 69.418,
+      "ev_to_ebitda": 71.181,
       "market_cap": 807043072000,
-      "enterprise_value": 773526126592,
+      "enterprise_value": 793174343680,
       "eps_trailing": 4.68,
       "eps_forward": 17.64064,
       "earnings_growth": 0.938,
@@ -992,15 +992,15 @@
     },
     "tech": {
       "latest_price": 487.62,
-      "sma_20": 446.9595031738281,
-      "sma_50": 489.83660095214844,
-      "sma_200": 455.33455047607424,
-      "rsi_14": 54.855172233164936,
+      "sma_20": 450.07800445556643,
+      "sma_50": 487.2388006591797,
+      "sma_200": 456.6966005706787,
+      "rsi_14": 49.52992782948956,
       "rsi_status": "NEUTRAL",
       "macd_data": {
-        "macd": -0.42088710559011133,
-        "signal": -12.074313689369855,
-        "histogram": 11.653426583779744,
+        "macd": 0.48065638184181125,
+        "signal": -9.716226548346894,
+        "histogram": 10.196882930188705,
         "crossover": "BULLISH"
       },
       "cross_status": "GOLDEN_CROSS",
@@ -1008,27 +1008,27 @@
       "high_52": 658.52001953125,
       "low_52": 188.22000122070312,
       "returns": {
-        "1m": 7.533191282280072,
-        "3m": -22.50898000309608,
-        "6m": -8.440206302653097,
+        "1m": 17.990662995823904,
+        "3m": -22.677323276013084,
+        "6m": -6.510988913901206,
         "1y": 126.75781957971486
       },
-      "technical_score": 74.3,
+      "technical_score": 75.1,
       "signals": [
-        "Price is 0.5% below 50-day SMA (Bearish)",
+        "Price is 0.1% above 50-day SMA (Bullish)",
         "50-day SMA is above 200-day SMA (Golden Cross)",
         "MACD histogram indicates positive bullish momentum"
       ]
     },
     "sent": {
-      "combined_polarity": 0.067,
-      "sentiment_score": 52.7,
-      "label": "NEUTRAL",
+      "combined_polarity": 0.127,
+      "sentiment_score": 55.1,
+      "label": "BULLISH",
       "news_stats": {
-        "polarity": 0.09530158730158728,
-        "subjectivity": 0.23098412698412693,
-        "positive_count": 4,
-        "negative_count": 3,
+        "polarity": 0.18133333333333332,
+        "subjectivity": 0.35177777777777774,
+        "positive_count": 6,
+        "negative_count": 1,
         "neutral_count": 8,
         "total": 15
       },
@@ -1042,20 +1042,18 @@
       "headline_count": 15,
       "positive_highlights": [
         "Micron Just Delivered Incredible News for AMD and Intel Stock Investors for 2027 - The Motley Fool",
-        "Cantor Fitzgerald\u2019s Top 3 Chip Stocks for 2027 -- and the 1 Stock on the List I\u2019d Dump - Yahoo Finance",
+        "Applied Materials vs. Advanced Micro Devices: AMD Could Deliver Explosive AI Growth in 2027. But Is Applied Materials the Smarter Buy? - The Motley Fool",
         "Advanced Micro Devices (NASDAQ:AMD) Stock Jumps 2.5% After Analyst Upgrade - MarketBeat"
       ],
       "negative_highlights": [
-        "Analyst Says OpenAI Hit Chip Stocks Harder Than Congress Did. Here's Why AMD Could Benefit - 24/7 Wall St.",
-        "AMD Stock Forecast: Tight CPU Supply Meets Export-Control Risks - Benzinga",
-        "AMD Stock Forecast: Tight CPU Supply Meets Export-Control Risks - TradingView"
+        "Analyst Says OpenAI Hit Chip Stocks Harder Than Congress Did. Here's Why AMD Could Benefit - 24/7 Wall St."
       ],
       "recent_headlines": [
-        "Cantor Fitzgerald\u2019s Top 3 Chip Stocks for 2027 -- and the 1 Stock on the List I\u2019d Dump - Yahoo Finance",
-        "Micron Just Delivered Incredible News for AMD and Intel Stock Investors for 2027 - The Motley Fool",
         "AI Stocks Tumble After Congress Passes Chip-Export Bill and It Doesn\u2019t Make Sense - Barron's",
+        "SA analyst upgrades/downgrades: ORCL, AMD, GAP, BIIB (AMD) - Seeking Alpha",
         "AMD Stock Falls \u2014 What's at Stake as AI Chip Export Bill Reaches Trump's Desk? - Benzinga",
-        "SA analyst upgrades/downgrades: ORCL, AMD, GAP, BIIB (AMD) - Seeking Alpha"
+        "Micron Just Delivered Incredible News for AMD and Intel Stock Investors for 2027 - The Motley Fool",
+        "AMD CEO Lisa Su Sold $16 Million of Stock Last Week. Shares Have Climbed 14% in a Week and Are Up 121% This Year - 24/7 Wall St."
       ]
     },
     "qual": {
@@ -1087,14 +1085,14 @@
       "qualitative_score": 68.0
     },
     "sig": {
-      "composite_score": 68.7,
+      "composite_score": 69.2,
       "signal": "BUY",
-      "confidence_pct": 65.2,
+      "confidence_pct": 65.5,
       "pillar_scores": {
         "fundamentals": 93.0,
         "valuation": 23.0,
-        "technicals": 74.3,
-        "sentiment": 52.7,
+        "technicals": 75.1,
+        "sentiment": 55.1,
         "analyst": 100.0,
         "macro_moat": 68.0
       },
@@ -1106,8 +1104,7 @@
       ],
       "key_risks": [
         "High P/E ratio (104.2x)",
-        "High PEG ratio (14.26x)",
-        "Price is 0.5% below 50-day SMA (Bearish)"
+        "High PEG ratio (14.26x)"
       ]
     }
   }
