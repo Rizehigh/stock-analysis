@@ -23,7 +23,7 @@
       "forward_pe": null,
       "peg_ratio": null,
       "price_to_sales": null,
-      "price_to_book": null,
+      "price_to_book": 1.7415198,
       "ev_to_ebitda": null,
       "market_cap": null,
       "enterprise_value": null,
@@ -70,13 +70,13 @@
       "latest_price": 680.68,
       "sma_20": 662.5879943847656,
       "sma_50": 677.1254760742188,
-      "sma_200": 673.6856585693359,
+      "sma_200": 673.6856591796875,
       "rsi_14": 56.62867928279367,
       "rsi_status": "BULLISH",
       "macd_data": {
-        "macd": -1.3094854325609049,
-        "signal": -5.6478383362956235,
-        "histogram": 4.338352903734719,
+        "macd": -1.3094854328462588,
+        "signal": -5.647838336715239,
+        "histogram": 4.33835290386898,
         "crossover": "BULLISH"
       },
       "cross_status": "GOLDEN_CROSS",
@@ -87,7 +87,7 @@
         "1m": 3.62601844187731,
         "3m": -2.9631809929230646,
         "6m": 0.5148753935846573,
-        "1y": 8.480355564444064
+        "1y": 8.480366116554116
       },
       "technical_score": 75.8,
       "signals": [
@@ -97,26 +97,25 @@
       ]
     },
     "sent": {
-      "combined_polarity": 0.285,
-      "sentiment_score": 61.4,
+      "combined_polarity": 0.261,
+      "sentiment_score": 60.4,
       "label": "VERY BULLISH",
       "news_stats": {
-        "polarity": 0.3582010582010582,
-        "subjectivity": 0.5187566137566139,
+        "polarity": 0.3722222222222222,
+        "subjectivity": 0.49944444444444447,
         "positive_count": 11,
         "negative_count": 0,
         "neutral_count": 4,
         "total": 15
       },
       "reddit_stats": {
-        "polarity": 0.11499999999999999,
-        "subjectivity": 0.18,
-        "positive_count": 3,
+        "polarity": 0.0,
+        "subjectivity": 0.0,
+        "positive_count": 0,
         "negative_count": 0,
-        "neutral_count": 7,
-        "total": 10
+        "neutral_count": 0
       },
-      "headline_count": 25,
+      "headline_count": 15,
       "positive_highlights": [
         "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027. - The Motley Fool",
         "Is VOO Still the Best S&P 500 ETF to Own in 2027? Here's My Honest Assessment. - Yahoo Finance",
@@ -127,7 +126,7 @@
         "If a Bear Market Is Coming, History Says Investors Who Avoid This 1 Mistake Will Win Out - The Motley Fool",
         "The Man Behind the 4% Rule Moved 70% of His Own Money to Cash in 2022. The S&P 500 Has Nearly Doubled Since - Yahoo Finance",
         "SCHD vs. QQQI vs. VOO: Which Dividend ETF Offers More Income and Upside in 2027? - TipRanks",
-        "Dividend Yield vs Dividend Growth: What Should You Prioritize for Your ETF Portfolio? - Kiplinger",
+        "Should You Buy Vanguard's S&P 500 ETF Now or Wait for Another Drop? - The Motley Fool",
         "The Man Behind the 4% Rule Moved 70% of His Own Money to Cash in 2022. The S&P 500 Has Nearly Doubled Since - 24/7 Wall St."
       ]
     },
@@ -157,14 +156,14 @@
       "qualitative_score": 50.0
     },
     "sig": {
-      "composite_score": 56.6,
+      "composite_score": 56.4,
       "signal": "HOLD",
-      "confidence_pct": 78.8,
+      "confidence_pct": 78.9,
       "pillar_scores": {
         "fundamentals": 50.0,
         "valuation": 55.0,
         "technicals": 75.8,
-        "sentiment": 61.4,
+        "sentiment": 60.4,
         "analyst": 50.0,
         "macro_moat": 50.0
       },
@@ -248,13 +247,13 @@
       "latest_price": 141.83,
       "sma_20": 137.5423225402832,
       "sma_50": 167.01652267456055,
-      "sma_200": 197.56092197418212,
+      "sma_200": 197.56092296600343,
       "rsi_14": 52.32093680387375,
       "rsi_status": "NEUTRAL",
       "macd_data": {
-        "macd": -7.592223039430195,
-        "signal": -11.06737959876709,
-        "histogram": 3.475156559336895,
+        "macd": -7.592223044816308,
+        "signal": -11.067379606668034,
+        "histogram": 3.475156561851726,
         "crossover": "BULLISH"
       },
       "cross_status": "DEATH_CROSS",
@@ -359,10 +358,10 @@
       ]
     }
   },
-  "AMD": {
+  "SGOV": {
     "data": {
-      "symbol": "AMD",
-      "company_name": "Advanced Micro Devices, Inc.",
+      "symbol": "SGOV",
+      "company_name": "iShares 0-3 Month Treasury Bond ETF",
       "exchange_info": {
         "country": "United States",
         "exchange": "NYSE/NASDAQ",
@@ -370,178 +369,172 @@
         "currency_symbol": "$"
       },
       "currency": "USD",
-      "sector": "Technology",
-      "industry": "Semiconductors",
-      "summary": "Advanced Micro Devices, Inc. operates as a semiconductor company internationally. It operates in three segments: Data Center, Client and Gaming, and Embedded. The company offers artificial intelligence (AI) accelerators, microprocessors, and graphics processing units (GPUs) as standalone devices or as incorporated into accelerated processing units, chipsets, and data center and professional GPUs; and embedded processors and semi-custom system-on-chip (SoC) products, microprocessor and SoC development services and technology, data processing units, field programmable gate arrays (FPGA), system on modules, AI network interface cards, and adaptive SoC products. It provides processors under the AMD Ryzen, AMD Ryzen AI, AMD Ryzen PRO, AMD Ryzen Threadripper, AMD Ryzen Threadripper PRO, AMD Athlon, and AMD PRO A-Series brands; graphics under the AMD Radeon graphics and AMD Embedded Radeon graphics; professional graphics under the AMD Radeon Pro graphics brand; and AI and general-purpose compute infrastructure for hyperscale providers. The company offers data center graphics under the AMD Instinct accelerators and Radeon PRO V-series brands; server microprocessors under the AMD EPYC brand; low power solutions under the AMD Athlon, AMD Geode, AMD Ryzen, AMD EPYC, and AMD R-Series and G-Series brands; FPGA products under the Virtex-6, Virtex-7, Virtex UltraScale+, Kintex-7, Kintex UltraScale, Kintex UltraScale+, Artix-7, Artix UltraScale+, Spartan-6, and Spartan-7 brands; adaptive SOCs under the Zynq-7000, Zynq UltraScale+ MPSoC, Zynq UltraScale+ RFSoCs, Versal HBM, Versal Premium, Versal Prime, Versal AI Core, Versal AI Edge, Vitis, and Vivado brands; and compute and network acceleration board products under the Alveo and Pensando brands. It serves original equipment and design manufacturers, public cloud service providers, system integrators, distributors, and add-in-board manufacturers. The company was incorporated in 1969 and is headquartered in Santa Clara, California.",
-      "current_price": 481.1,
-      "previous_close": 487.62,
-      "fifty_two_week_high": 658.52,
-      "fifty_two_week_low": 188.22,
-      "volume": 9151990,
-      "avg_volume": 29924923,
-      "pe_ratio": 102.79915,
-      "forward_pe": 27.32568,
-      "peg_ratio": 13.59,
-      "price_to_sales": 17.524696,
-      "price_to_book": 11.536894,
-      "ev_to_ebitda": 70.222,
-      "market_cap": 796252045312,
-      "enterprise_value": 782480965632,
-      "eps_trailing": 4.68,
-      "eps_forward": 17.60615,
-      "earnings_growth": 0.938,
-      "revenue_growth": 0.447,
-      "total_revenue": 45435998208,
-      "net_income": 7725000192,
-      "profit_margins": 0.16769,
-      "operating_margins": 0.17820999,
-      "return_on_equity": 0.1196,
-      "return_on_assets": 0.05895,
-      "total_debt": 9210999808,
-      "total_cash": 15776000000,
-      "debt_to_equity": 13.469,
-      "current_ratio": 2.725,
-      "quick_ratio": 1.725,
-      "free_cash_flow": 7357125120,
-      "dividend_yield_pct": 0.0,
-      "payout_ratio": 0.0,
-      "target_low": 500.0,
-      "target_mean": 643.3347,
-      "target_high": 1250.0,
-      "target_median": 650.0,
-      "recommendation_key": "strong_buy",
-      "recommendation_mean": 1.35185,
-      "number_of_analysts": 49,
-      "implied_upside_pct": 33.72161712741633,
+      "sector": "N/A",
+      "industry": "N/A",
+      "summary": "The index measures the performance of public obligations of the U.S. Treasury that have a remaining maturity of less than or equal to three months. The fund will invest at least 80% of its assets in the component securities of the underlying index, and the fund will invest at least 90% of its assets in U.S. Treasury securities that BFA believes will help the fund track the underlying index.",
+      "current_price": 100.37,
+      "previous_close": 100.33,
+      "fifty_two_week_high": 100.74,
+      "fifty_two_week_low": 100.28,
+      "volume": 19156182,
+      "avg_volume": 25546390,
+      "pe_ratio": null,
+      "forward_pe": null,
+      "peg_ratio": null,
+      "price_to_sales": null,
+      "price_to_book": null,
+      "ev_to_ebitda": null,
+      "market_cap": null,
+      "enterprise_value": null,
+      "eps_trailing": null,
+      "eps_forward": null,
+      "earnings_growth": null,
+      "revenue_growth": null,
+      "total_revenue": null,
+      "net_income": null,
+      "profit_margins": null,
+      "operating_margins": null,
+      "return_on_equity": null,
+      "return_on_assets": null,
+      "total_debt": null,
+      "total_cash": null,
+      "debt_to_equity": null,
+      "current_ratio": null,
+      "quick_ratio": null,
+      "free_cash_flow": null,
+      "dividend_yield_pct": 3.62,
+      "payout_ratio": null,
+      "target_low": null,
+      "target_mean": null,
+      "target_high": null,
+      "target_median": null,
+      "recommendation_key": "N/A",
+      "recommendation_mean": null,
+      "number_of_analysts": 0,
+      "implied_upside_pct": null,
       "rec_breakdown": {
-        "strongBuy": 5,
-        "buy": 42,
-        "hold": 7,
+        "strongBuy": 0,
+        "buy": 0,
+        "hold": 0,
         "sell": 0,
         "strongSell": 0
       },
-      "next_earnings_date": "2027-02-02",
-      "earnings_high_est": 3.05,
-      "earnings_low_est": 2.86,
-      "earnings_avg_est": 2.93762,
-      "_ticker_obj": "yfinance.Ticker object <AMD>"
+      "next_earnings_date": "Unknown",
+      "earnings_high_est": null,
+      "earnings_low_est": null,
+      "earnings_avg_est": null,
+      "_ticker_obj": "yfinance.Ticker object <SGOV>"
     },
     "tech": {
-      "latest_price": 481.1,
-      "sma_20": 453.83150482177734,
-      "sma_50": 485.4444006347656,
-      "sma_200": 458.077950592041,
-      "rsi_14": 55.62903738334155,
-      "rsi_status": "BULLISH",
+      "latest_price": 100.37,
+      "sma_20": 100.19393386840821,
+      "sma_50": 99.95821990966797,
+      "sma_200": 98.86472751617431,
+      "rsi_14": 50.0,
+      "rsi_status": "NEUTRAL",
       "macd_data": {
-        "macd": 1.4101459247220873,
-        "signal": -7.49095205347401,
-        "histogram": 8.901097978196098,
+        "macd": 0.11181952531312334,
+        "signal": 0.1097080619230869,
+        "histogram": 0.0021114633900364416,
         "crossover": "BULLISH"
       },
       "cross_status": "GOLDEN_CROSS",
-      "fifty_two_week_pos_pct": 62.2751408412456,
-      "high_52": 658.52001953125,
-      "low_52": 188.22000122070312,
+      "fifty_two_week_pos_pct": 99.99992426155025,
+      "high_52": 100.37000274658203,
+      "low_52": 96.74359893798828,
       "returns": {
-        "1m": 18.488781973350797,
-        "3m": -20.854787394588914,
-        "6m": -10.823183245533086,
-        "1y": 123.77784441486388
+        "1m": 0.34608328520333576,
+        "3m": 0.9878215366792009,
+        "6m": 1.9060388543935547,
+        "1y": 3.7484661536482777
       },
-      "technical_score": 78.7,
+      "technical_score": 70.6,
       "signals": [
-        "Price is 0.9% below 50-day SMA (Bearish)",
+        "Price is 0.4% above 50-day SMA (Bullish)",
         "50-day SMA is above 200-day SMA (Golden Cross)",
         "MACD histogram indicates positive bullish momentum"
       ]
     },
     "sent": {
-      "combined_polarity": 0.215,
-      "sentiment_score": 58.6,
+      "combined_polarity": 0.161,
+      "sentiment_score": 56.5,
       "label": "BULLISH",
       "news_stats": {
-        "polarity": 0.30666666666666664,
-        "subjectivity": 0.4644444444444444,
-        "positive_count": 12,
+        "polarity": 0.1583333333333333,
+        "subjectivity": 0.3177777777777778,
+        "positive_count": 6,
         "negative_count": 1,
-        "neutral_count": 2,
+        "neutral_count": 8,
         "total": 15
       },
       "reddit_stats": {
-        "polarity": 0.0,
-        "subjectivity": 0.0,
-        "positive_count": 0,
+        "polarity": 0.16833333333333333,
+        "subjectivity": 0.275,
+        "positive_count": 4,
         "negative_count": 0,
-        "neutral_count": 0
+        "neutral_count": 6,
+        "total": 10
       },
-      "headline_count": 15,
+      "headline_count": 25,
       "positive_highlights": [
-        "Wall Street Expects AMD Stock to Jump 33% by the End of 2027. Can It Deliver? - The Motley Fool",
-        "AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027 - The Motley Fool",
-        "AMD Is Up 128% in 2026: Take Profits, or Buy More? - TIKR.com"
+        "SGOV ETF a good option? - Reddit",
+        "Ultra-Short-Term Bond ETFs Have Attracted $75 Billion of Investor Money in October. Are They a Good Choice for Your Cash? - The Motley Fool",
+        "How to Buy iShares 0-3 Month Treasury Bond ETF (SGOV) - The Motley Fool"
       ],
       "negative_highlights": [
-        "AMD Stock Is Heading to $648 as Data Center Growth Accelerates - Barchart.com"
+        "TLT\u2019s Yield Edge Is Thin Over SGOV (NASDAQ:TLT) - Seeking Alpha"
       ],
       "recent_headlines": [
-        "Advanced Micro Devices (AMD), Why Is Fresh Attention Building Around It? - Yahoo Finance",
-        "Wall Street Expects AMD Stock to Jump 33% by the End of 2027. Can It Deliver? - The Motley Fool",
-        "Hold AMD Near $480: Export Headlines Keep Volatility High\u2014Here\u2019s What I Need to See to Add More - 24/7 Wall St.",
-        "Stock Market: Micron, Advanced Micro Devices Among Top IBD 50 Performers In 2026 - Investor's Business Daily",
-        "Advanced Micro Devices (NASDAQ:AMD) Stock Rating Lowered by Wall Street Zen - MarketBeat"
+        "41% of S&P 500 Stocks Couldn\u2019t Beat Treasury Bills This Year - 24/7 Wall St.",
+        "SGOV ETF Beat Bitcoin, Nvidia and Gold in 2026: Should Investors Buy Treasury ETFs for 2027? - Benzinga",
+        "iShares 0-3 Month Treasury Bond ETF (SGOV) Stock Price | Quotes & News - Moomoo",
+        "How to Buy iShares 0-3 Month Treasury Bond ETF (SGOV) - The Motley Fool",
+        "Global ETFs Hit Record $3 Trillion in Inflows as Stocks Slide - ETF Database"
       ]
     },
     "qual": {
       "priced_in": {
-        "valuation_tier": "High Growth Premium",
+        "valuation_tier": "Moderate",
         "priced_in_points": [
-          "High P/E ratio indicates market has priced in strong future earnings acceleration.",
-          "Forward P/E is 73.4% lower than trailing P/E, pricing in robust earnings recovery/growth.",
-          "PEG ratio of 13.59 signals premium valuation relative to growth rate."
+          "Market pricing reflects baseline sector performance."
         ]
       },
       "macro_policy": {
         "macro_factors": [
           "Operating in United States under Federal Reserve (FED) interest rate policy environment.",
-          "Consumer sentiment and discretionary spending impact demand during inflation/rate shifts."
+          "Performance closely aligned with overall United States economic trajectory."
         ],
         "policy_risks": [
-          "Antitrust oversight, data privacy laws, and international tariff trade policies affect cross-border supply chains."
+          "Standard corporate governance and trade policy conditions apply."
         ]
       },
       "moat": {
-        "moat_tier": "Wide Moat",
-        "moat_score": 80.0,
+        "moat_tier": "Narrow Moat",
+        "moat_score": 50.0,
         "reasons": [
-          "High net profit margin (16.8%), demonstrating pricing power.",
-          "Mega-cap scale ($796.25B) provides massive distribution and cost advantages."
+          "Standard market positioning within industry."
         ]
       },
-      "qualitative_score": 68.0
+      "qualitative_score": 50.0
     },
     "sig": {
-      "composite_score": 70.2,
-      "signal": "BUY",
-      "confidence_pct": 65.6,
+      "composite_score": 54.1,
+      "signal": "HOLD",
+      "confidence_pct": 78.9,
       "pillar_scores": {
-        "fundamentals": 93.0,
-        "valuation": 23.0,
-        "technicals": 78.7,
-        "sentiment": 58.6,
-        "analyst": 100.0,
-        "macro_moat": 68.0
+        "fundamentals": 50.0,
+        "valuation": 50.0,
+        "technicals": 70.6,
+        "sentiment": 56.5,
+        "analyst": 50.0,
+        "macro_moat": 50.0
       },
       "key_positives": [
-        "Strong YoY revenue growth (44.7%)",
-        "Low debt-to-equity ratio (13.5)",
-        "Positive free cash flow generation",
-        "Significant price target upside (+33.7%)"
+        "Price is 0.4% above 50-day SMA (Bullish)",
+        "50-day SMA is above 200-day SMA (Golden Cross)"
       ],
       "key_risks": [
-        "High P/E ratio (102.8x)",
-        "High PEG ratio (13.59x)",
-        "Price is 0.9% below 50-day SMA (Bearish)"
+        "Standard market risk and volatility."
       ]
     }
   },
@@ -616,13 +609,13 @@
       "latest_price": 150.92,
       "sma_20": 148.9289993286133,
       "sma_50": 152.01239959716796,
-      "sma_200": 153.26016960144042,
+      "sma_200": 153.26017013549804,
       "rsi_14": 50.157722379730664,
       "rsi_status": "NEUTRAL",
       "macd_data": {
-        "macd": -0.7961915981027801,
-        "signal": -1.4256004858902587,
-        "histogram": 0.6294088877874786,
+        "macd": -0.7961915980715162,
+        "signal": -1.4256004858442686,
+        "histogram": 0.6294088877727524,
         "crossover": "BULLISH"
       },
       "cross_status": "DEATH_CROSS",
@@ -663,9 +656,9 @@
       },
       "headline_count": 15,
       "positive_highlights": [
+        "Why This Vanguard ETF Is One of the Best - Morningstar",
         "10 Best Low-Cost Index Funds to Buy in 2027 | Investing - US News Money",
-        "The Best ETF to Give a Grandchild for Christmas: VT Owns 10,206 Stocks Worldwide for 0.06% - AOL.com",
-        "Why This Vanguard ETF Is One of the Best - Morningstar"
+        "7 Best Long-Term ETFs to Buy and Hold | Investing - US News Money"
       ],
       "negative_highlights": [],
       "recent_headlines": [
@@ -722,10 +715,10 @@
       ]
     }
   },
-  "SPCX": {
+  "DTE": {
     "data": {
-      "symbol": "SPCX",
-      "company_name": "Space Exploration Technologies Corp.",
+      "symbol": "DTE",
+      "company_name": "DTE Energy Company",
       "exchange_info": {
         "country": "United States",
         "exchange": "NYSE/NASDAQ",
@@ -733,320 +726,136 @@
         "currency_symbol": "$"
       },
       "currency": "USD",
-      "sector": "Industrials",
-      "industry": "Aerospace & Defense",
-      "summary": "Space Exploration Technologies Corp. provides satellite-based broadband services in the United States, Ireland, Canada, and internationally. It operates through three operating segments: Space, Connectivity, and AI. The Space segment designs, manufactures, and launches reusable rockets to provide access to space. It also provides launch services for the deployment of payloads to intended orbits for commercial and government customers utilizing Falcon 9 and Falcon Heavy; and engages in the launch and development for the development of spacecraft and the provision of launch and mission services for government agency space programs utilizing Falcon 9, Falcon Heavy, Starship, and Dragon. Its company's Connectivity segment operates broadband data and communications network by various Starlink satellites in low-earth orbit, delivering connectivity to various consumers, enterprise, and government customers. The company's AI segment operates a vertically integrated AI platform spanning a frontier LLM Grok; AI solutions for consumer and enterprise customers; X, a real-time information, entertainment, and free speech platform; and AI computational infrastructure. Space Exploration Technologies Corp. was incorporated in 2002 and is based in Starbase, Texas.",
-      "current_price": 155.15,
-      "previous_close": 154.91,
-      "fifty_two_week_high": 225.64,
-      "fifty_two_week_low": 104.83,
-      "volume": 44347471,
-      "avg_volume": 105698379,
-      "pe_ratio": 674.5652,
-      "forward_pe": 46.610626,
-      "peg_ratio": null,
-      "price_to_sales": 65.758575,
-      "price_to_book": 11.918114,
-      "ev_to_ebitda": 175.227,
-      "market_cap": 2107102068736,
-      "enterprise_value": 2056465022976,
-      "eps_trailing": 0.23,
-      "eps_forward": 3.32864,
-      "earnings_growth": null,
-      "revenue_growth": 1.614,
-      "total_revenue": 32042999808,
-      "net_income": -3431000064,
-      "profit_margins": -0.08613,
-      "operating_margins": 0.01794,
-      "return_on_equity": null,
-      "return_on_assets": null,
-      "total_debt": 39217999872,
-      "total_cash": 89855000576,
-      "debt_to_equity": 22.186,
-      "current_ratio": 3.084,
-      "quick_ratio": 2.945,
-      "free_cash_flow": 15761999872,
-      "dividend_yield_pct": 0.0,
-      "payout_ratio": 0.0,
-      "target_low": 70.0,
-      "target_mean": 254.104,
-      "target_high": 800.0,
-      "target_median": 242.5,
+      "sector": "Utilities",
+      "industry": "Utilities - Regulated Electric",
+      "summary": "DTE Energy Company engages in energy-related businesses and services. The company operates through four segments: Electric, Gas, DTE Vantage, and Energy Trading. The company's Electric segment generates, purchases, distributes, and sells electricity to approximately 2.3 million residential, commercial, and industrial customers in southeastern Michigan. It generates electricity through coal-fired plants, natural gas plant, hydroelectric pumped storage, and nuclear plants, as well as wind and solar assets. This segment owns and operates 702 distribution substations with a capacity of approximately 37,870,000 kilovolt-amperes (kVA) and approximately 4,56,900 line transformers with a capacity of approximately 33,770,000 kVA. The company's Gas segment purchases, stores, transports, distributes, and sells natural gas to approximately 1.4 million residential, commercial, and industrial customers throughout Michigan; and sells storage and transportation capacity. This segment has approximately 21,000 miles of distribution mains; 1,242,000 service pipelines; and 1,361,000 active meters, as well as owns approximately 2,000 miles of transmission pipelines. Its DTE Vantage segment offers metallurgical and petroleum coke to steel and other industries; and power generation, steam production, chilled water production, and wastewater treatment services, as well as compressed air supply to industrial customers. This segment also owns and operates 2 renewable generating plants with a capacity of 70 MWs; and 22 gas recovery sites. Its Energy Trading segment engages in power, natural gas, and environmental marketing and trading; structured transactions; and the optimization of contracted natural gas pipeline transportation and storage positions. The company was founded in 1849 and is based in Detroit, Michigan.",
+      "current_price": 137.79,
+      "previous_close": 136.13,
+      "fifty_two_week_high": 155.75,
+      "fifty_two_week_low": 119.68,
+      "volume": 714686,
+      "avg_volume": 1397860,
+      "pe_ratio": 21.231125,
+      "forward_pe": 17.185276,
+      "peg_ratio": 1.67,
+      "price_to_sales": 1.7211396,
+      "price_to_book": 2.2645323,
+      "ev_to_ebitda": 15.99,
+      "market_cap": 28682790912,
+      "enterprise_value": 57436790784,
+      "eps_trailing": 6.49,
+      "eps_forward": 8.01791,
+      "earnings_growth": 0.119,
+      "revenue_growth": 0.057,
+      "total_revenue": 16664999936,
+      "net_income": 1364999936,
+      "profit_margins": 0.08209,
+      "operating_margins": 0.13765,
+      "return_on_equity": 0.11017,
+      "return_on_assets": 0.02616,
+      "total_debt": 28782000128,
+      "total_cash": 33000000,
+      "debt_to_equity": 227.149,
+      "current_ratio": 0.622,
+      "quick_ratio": 0.281,
+      "free_cash_flow": -2702000128,
+      "dividend_yield_pct": 3.44,
+      "payout_ratio": 0.7104,
+      "target_low": 141.0,
+      "target_mean": 153.7,
+      "target_high": 168.0,
+      "target_median": 156.0,
       "recommendation_key": "buy",
-      "recommendation_mean": 1.72093,
-      "number_of_analysts": 40,
-      "implied_upside_pct": 63.77956815984531,
+      "recommendation_mean": 1.94444,
+      "number_of_analysts": 15,
+      "implied_upside_pct": 11.546556353871832,
       "rec_breakdown": {
-        "strongBuy": 8,
-        "buy": 26,
-        "hold": 6,
-        "sell": 2,
-        "strongSell": 1
-      },
-      "next_earnings_date": "2027-02-09",
-      "earnings_high_est": 0.75029,
-      "earnings_low_est": 0.07,
-      "earnings_avg_est": 0.36157,
-      "_ticker_obj": "yfinance.Ticker object <SPCX>"
-    },
-    "tech": {
-      "latest_price": 155.15,
-      "sma_20": 143.34599990844725,
-      "sma_50": 141.58039978027344,
-      "sma_200": null,
-      "rsi_14": 77.45611827561797,
-      "rsi_status": "OVERBOUGHT",
-      "macd_data": {
-        "macd": 4.1243064195912496,
-        "signal": 2.4490059894919267,
-        "histogram": 1.6753004300993228,
-        "crossover": "BULLISH"
-      },
-      "cross_status": "NEUTRAL",
-      "fifty_two_week_pos_pct": 41.65218043692099,
-      "high_52": 225.63999938964844,
-      "low_52": 104.83000183105469,
-      "returns": {
-        "1m": 21.743563267219912,
-        "3m": 6.654292086387392,
-        "6m": -5.505817837253712,
-        "1y": 0.0
-      },
-      "technical_score": 71.4,
-      "signals": [
-        "Price is 9.6% above 50-day SMA (Bullish)",
-        "RSI is overbought at 77.5 (Pullback Risk)",
-        "MACD histogram indicates positive bullish momentum"
-      ]
-    },
-    "sent": {
-      "combined_polarity": 0.128,
-      "sentiment_score": 55.1,
-      "label": "BULLISH",
-      "news_stats": {
-        "polarity": 0.18333333333333332,
-        "subjectivity": 0.277037037037037,
-        "positive_count": 7,
-        "negative_count": 1,
-        "neutral_count": 7,
-        "total": 15
-      },
-      "reddit_stats": {
-        "polarity": 0.0,
-        "subjectivity": 0.0,
-        "positive_count": 0,
-        "negative_count": 0,
-        "neutral_count": 0
-      },
-      "headline_count": 15,
-      "positive_highlights": [
-        "Prediction: This Is Where SpaceX Shares Will Trade 2 Years From Now - The Motley Fool",
-        "So Your Kid Owns SpaceX Stock in a Trump Account. Now What? - The Motley Fool",
-        "Could Investing $300 a Month in SpaceX Help You Retire a Millionaire? - The Motley Fool"
-      ],
-      "negative_highlights": [
-        "Rocket Lab vs. SpaceX: $3.57B Order Book vs. Launch Monopoly\u2014Which Orbit Bet Punishes Late Money? - 24/7 Wall St."
-      ],
-      "recent_headlines": [
-        "Stifel Raises SpaceX Stock Target to $225 After Starship Success - Yahoo Finance",
-        "So Your Kid Owns SpaceX Stock in a Trump Account. Now What? - The Motley Fool",
-        "SpaceX, Visa Lead Five Stocks Near Buy Points - Investor's Business Daily",
-        "3 Space Stocks With More Than 50% Upside Heading Into 2027 - Barchart.com",
-        "Rocket Lab vs. SpaceX: $3.57B Order Book vs. Launch Monopoly\u2014Which Orbit Bet Punishes Late Money? - 24/7 Wall St."
-      ]
-    },
-    "qual": {
-      "priced_in": {
-        "valuation_tier": "High Growth Premium",
-        "priced_in_points": [
-          "High P/E ratio indicates market has priced in strong future earnings acceleration.",
-          "Forward P/E is 93.1% lower than trailing P/E, pricing in robust earnings recovery/growth."
-        ]
-      },
-      "macro_policy": {
-        "macro_factors": [
-          "Operating in United States under Federal Reserve (FED) interest rate policy environment.",
-          "Performance closely aligned with overall United States economic trajectory."
-        ],
-        "policy_risks": [
-          "Standard corporate governance and trade policy conditions apply."
-        ]
-      },
-      "moat": {
-        "moat_tier": "Narrow Moat",
-        "moat_score": 50.0,
-        "reasons": [
-          "Thin net profit margin (-8.6%), making company vulnerable to cost inflation.",
-          "Mega-cap scale ($2.11T) provides massive distribution and cost advantages."
-        ]
-      },
-      "qualitative_score": 50.0
-    },
-    "sig": {
-      "composite_score": 61.8,
-      "signal": "HOLD",
-      "confidence_pct": 65.6,
-      "pillar_scores": {
-        "fundamentals": 73.0,
-        "valuation": 23.0,
-        "technicals": 71.4,
-        "sentiment": 55.1,
-        "analyst": 100.0,
-        "macro_moat": 50.0
-      },
-      "key_positives": [
-        "Strong YoY revenue growth (161.4%)",
-        "Low debt-to-equity ratio (22.2)",
-        "Positive free cash flow generation",
-        "Significant price target upside (+63.8%)"
-      ],
-      "key_risks": [
-        "Thin profit margin (-8.6%)",
-        "High P/E ratio (674.6x)",
-        "Elevated Forward P/E (46.6x)",
-        "RSI is overbought at 77.5 (Pullback Risk)"
-      ]
-    }
-  },
-  "SGOV": {
-    "data": {
-      "symbol": "SGOV",
-      "company_name": "iShares 0-3 Month Treasury Bond ETF",
-      "exchange_info": {
-        "country": "United States",
-        "exchange": "NYSE/NASDAQ",
-        "central_bank": "Federal Reserve (FED)",
-        "currency_symbol": "$"
-      },
-      "currency": "USD",
-      "sector": "N/A",
-      "industry": "N/A",
-      "summary": "The index measures the performance of public obligations of the U.S. Treasury that have a remaining maturity of less than or equal to three months. The fund will invest at least 80% of its assets in the component securities of the underlying index, and the fund will invest at least 90% of its assets in U.S. Treasury securities that BFA believes will help the fund track the underlying index.",
-      "current_price": 100.37,
-      "previous_close": 100.33,
-      "fifty_two_week_high": 100.74,
-      "fifty_two_week_low": 100.28,
-      "volume": 19156182,
-      "avg_volume": 25546390,
-      "pe_ratio": null,
-      "forward_pe": null,
-      "peg_ratio": null,
-      "price_to_sales": null,
-      "price_to_book": null,
-      "ev_to_ebitda": null,
-      "market_cap": null,
-      "enterprise_value": null,
-      "eps_trailing": null,
-      "eps_forward": null,
-      "earnings_growth": null,
-      "revenue_growth": null,
-      "total_revenue": null,
-      "net_income": null,
-      "profit_margins": null,
-      "operating_margins": null,
-      "return_on_equity": null,
-      "return_on_assets": null,
-      "total_debt": null,
-      "total_cash": null,
-      "debt_to_equity": null,
-      "current_ratio": null,
-      "quick_ratio": null,
-      "free_cash_flow": null,
-      "dividend_yield_pct": 3.62,
-      "payout_ratio": null,
-      "target_low": null,
-      "target_mean": null,
-      "target_high": null,
-      "target_median": null,
-      "recommendation_key": "N/A",
-      "recommendation_mean": null,
-      "number_of_analysts": 0,
-      "implied_upside_pct": null,
-      "rec_breakdown": {
-        "strongBuy": 0,
-        "buy": 0,
-        "hold": 0,
+        "strongBuy": 3,
+        "buy": 8,
+        "hold": 7,
         "sell": 0,
         "strongSell": 0
       },
-      "next_earnings_date": "Unknown",
-      "earnings_high_est": null,
-      "earnings_low_est": null,
-      "earnings_avg_est": null,
-      "_ticker_obj": "yfinance.Ticker object <SGOV>"
+      "next_earnings_date": "2027-02-16",
+      "earnings_high_est": 2.29,
+      "earnings_low_est": 2.05,
+      "earnings_avg_est": 2.14793,
+      "_ticker_obj": "yfinance.Ticker object <DTE>"
     },
     "tech": {
-      "latest_price": 100.37,
-      "sma_20": 100.19393386840821,
-      "sma_50": 99.9582194519043,
-      "sma_200": 98.86472808837891,
-      "rsi_14": 50.0,
+      "latest_price": 137.79,
+      "sma_20": 134.87621841430663,
+      "sma_50": 134.13547637939453,
+      "sma_200": 137.57310974121094,
+      "rsi_14": 52.93703223071229,
       "rsi_status": "NEUTRAL",
       "macd_data": {
-        "macd": 0.11181975020024026,
-        "signal": 0.10970827468965808,
-        "histogram": 0.002111475510582189,
-        "crossover": "BULLISH"
+        "macd": 0.11235375884172072,
+        "signal": -0.12423630000289926,
+        "histogram": 0.23659005884461998,
+        "crossover": "BULLISH_CROSS"
       },
-      "cross_status": "GOLDEN_CROSS",
-      "fifty_two_week_pos_pct": 99.99992426139089,
-      "high_52": 100.37000274658203,
-      "low_52": 96.74360656738281,
+      "cross_status": "DEATH_CROSS",
+      "fifty_two_week_pos_pct": 55.96293404981844,
+      "high_52": 152.9113404971485,
+      "low_52": 118.57358394848323,
       "returns": {
-        "1m": 0.34607563122959206,
-        "3m": 0.9878292888653162,
-        "6m": 1.9060388543935547,
-        "1y": 3.748457971836494
+        "1m": 0.9550876349600612,
+        "3m": 15.100327983860318,
+        "6m": -8.876807172473312,
+        "1y": 10.48069620096359
       },
-      "technical_score": 70.6,
+      "technical_score": 54.1,
       "signals": [
-        "Price is 0.4% above 50-day SMA (Bullish)",
-        "50-day SMA is above 200-day SMA (Golden Cross)",
+        "Price is 2.7% above 50-day SMA (Bullish)",
+        "50-day SMA is below 200-day SMA (Death Cross)",
         "MACD histogram indicates positive bullish momentum"
       ]
     },
     "sent": {
-      "combined_polarity": 0.149,
-      "sentiment_score": 56.0,
-      "label": "BULLISH",
+      "combined_polarity": 0.021,
+      "sentiment_score": 50.8,
+      "label": "NEUTRAL",
       "news_stats": {
-        "polarity": 0.15833333333333333,
-        "subjectivity": 0.31777777777777777,
-        "positive_count": 6,
-        "negative_count": 1,
-        "neutral_count": 8,
+        "polarity": 0.09333333333333332,
+        "subjectivity": 0.17333333333333334,
+        "positive_count": 4,
+        "negative_count": 0,
+        "neutral_count": 11,
         "total": 15
       },
       "reddit_stats": {
-        "polarity": 0.12833333333333335,
-        "subjectivity": 0.23500000000000001,
-        "positive_count": 4,
-        "negative_count": 0,
+        "polarity": -0.14833333333333334,
+        "subjectivity": 0.30999999999999994,
+        "positive_count": 0,
+        "negative_count": 4,
         "neutral_count": 6,
         "total": 10
       },
       "headline_count": 25,
       "positive_highlights": [
-        "Ultra-Short-Term Bond ETFs Have Attracted $75 Billion of Investor Money in October. Are They a Good Choice for Your Cash? - The Motley Fool",
-        "How to Buy iShares 0-3 Month Treasury Bond ETF (SGOV) - The Motley Fool",
-        "Two More Fed Hikes in 2027? Bond ETFs Reveal Where Investors Are Placing Their Bets - Benzinga"
+        "DTE Energy Co. stock outperforms competitors on strong trading day - MarketWatch",
+        "DTE Energy: Nearly 8% Yield With A Built-In Spread Cushion (NYSE:DTE) - Seeking Alpha"
       ],
       "negative_highlights": [
-        "TLT\u2019s Yield Edge Is Thin Over SGOV (NASDAQ:TLT) - Seeking Alpha"
+        "Just want to keep DTE front and center - Reddit",
+        "Is DTE really that bad? - Reddit",
+        "[Serious] What alternatives do we have for DTE Energy? - Reddit"
       ],
       "recent_headlines": [
-        "41% of S&P 500 Stocks Couldn\u2019t Beat Treasury Bills This Year - 24/7 Wall St.",
-        "SGOV ETF Beat Bitcoin, Nvidia and Gold in 2026: Should Investors Buy Treasury ETFs for 2027? - Benzinga",
-        "iShares 0-3 Month Treasury Bond ETF (SGOV) Stock Price | Quotes & News - Moomoo",
-        "How to Buy iShares 0-3 Month Treasury Bond ETF (SGOV) - The Motley Fool",
-        "About 41% of current S&P 500 stocks lagged Trea... - Pluang"
+        "Dte Energy Company Stock Price Forecast. Should You Buy DTE? - StockInvest.us",
+        "DTE Energy Co. stock outperforms competitors on strong trading day - MarketWatch",
+        "DTE Energy Stock: Is DTE Outperforming the Utilities Sector? - Yahoo Finance",
+        "DTE Energy Company (DTE) Stock Chart - StockTitan",
+        "DTE Energy Company Market Cap \u2013 NYSE:DTE - TradingView"
       ]
     },
     "qual": {
       "priced_in": {
-        "valuation_tier": "Moderate",
+        "valuation_tier": "Fair Value Range",
         "priced_in_points": [
-          "Market pricing reflects baseline sector performance."
+          "P/E ratio reflects balanced market expectations for mid-range growth.",
+          "Forward P/E is 19.1% lower than trailing P/E, pricing in robust earnings recovery/growth."
         ]
       },
       "macro_policy": {
@@ -1068,23 +877,211 @@
       "qualitative_score": 50.0
     },
     "sig": {
-      "composite_score": 54.0,
+      "composite_score": 53.5,
       "signal": "HOLD",
-      "confidence_pct": 78.9,
+      "confidence_pct": 74.4,
       "pillar_scores": {
-        "fundamentals": 50.0,
-        "valuation": 50.0,
-        "technicals": 70.6,
-        "sentiment": 56.0,
-        "analyst": 50.0,
+        "fundamentals": 27.0,
+        "valuation": 65.0,
+        "technicals": 54.1,
+        "sentiment": 50.8,
+        "analyst": 87.0,
         "macro_moat": 50.0
       },
       "key_positives": [
-        "Price is 0.4% above 50-day SMA (Bullish)",
-        "50-day SMA is above 200-day SMA (Golden Cross)"
+        "Low P/S ratio (1.72x)",
+        "Moderate price target upside (+11.5%)",
+        "Bullish analyst consensus (Buy)",
+        "100% of analyst ratings are Buy/Strong Buy"
       ],
       "key_risks": [
-        "Standard market risk and volatility."
+        "Elevated debt-to-equity ratio (227.1)",
+        "Current ratio below 1.0 (0.62)",
+        "Negative free cash flow generation",
+        "50-day SMA is below 200-day SMA (Death Cross)"
+      ]
+    }
+  },
+  "AGI": {
+    "data": {
+      "symbol": "AGI",
+      "company_name": "Alamos Gold Inc.",
+      "exchange_info": {
+        "country": "United States",
+        "exchange": "NYSE/NASDAQ",
+        "central_bank": "Federal Reserve (FED)",
+        "currency_symbol": "$"
+      },
+      "currency": "USD",
+      "sector": "Basic Materials",
+      "industry": "Gold",
+      "summary": "Alamos Gold Inc. operates as a gold producer in Canada and Mexico. It primarily explores for gold deposits. The company was founded in 2003 and is based in Toronto, Canada.",
+      "current_price": 27.81,
+      "previous_close": 27.86,
+      "fifty_two_week_high": 55.41,
+      "fifty_two_week_low": 24.17,
+      "volume": 1551858,
+      "avg_volume": 3906536,
+      "pe_ratio": 11.035714,
+      "forward_pe": 11.054006,
+      "peg_ratio": 0.1,
+      "price_to_sales": 5.1131945,
+      "price_to_book": 2.350803,
+      "ev_to_ebitda": 7.899,
+      "market_cap": 11640186880,
+      "enterprise_value": 11225086976,
+      "eps_trailing": 2.52,
+      "eps_forward": 2.51583,
+      "earnings_growth": -0.4,
+      "revenue_growth": 0.104,
+      "total_revenue": 2276499968,
+      "net_income": 1062300032,
+      "profit_margins": 0.46664003,
+      "operating_margins": 0.54074,
+      "return_on_equity": 0.23632,
+      "return_on_assets": 0.11936,
+      "total_debt": 226500000,
+      "total_cash": 641600000,
+      "debt_to_equity": 4.574,
+      "current_ratio": 2.013,
+      "quick_ratio": 1.265,
+      "free_cash_flow": 221837504,
+      "dividend_yield_pct": 57.99999999999999,
+      "payout_ratio": 0.0575,
+      "target_low": 29.0,
+      "target_mean": 37.66667,
+      "target_high": 42.0,
+      "target_median": 42.0,
+      "recommendation_key": "buy",
+      "recommendation_mean": 1.58333,
+      "number_of_analysts": 3,
+      "implied_upside_pct": 35.44289823804389,
+      "rec_breakdown": {
+        "strongBuy": 3,
+        "buy": 7,
+        "hold": 2,
+        "sell": 0,
+        "strongSell": 0
+      },
+      "next_earnings_date": "2027-02-17",
+      "earnings_high_est": 0.57,
+      "earnings_low_est": 0.48,
+      "earnings_avg_est": 0.5205,
+      "_ticker_obj": "yfinance.Ticker object <AGI>"
+    },
+    "tech": {
+      "latest_price": 27.81,
+      "sma_20": 28.20006456375122,
+      "sma_50": 28.83727752685547,
+      "sma_200": 34.82606023788452,
+      "rsi_14": 31.200002685546053,
+      "rsi_status": "BEARISH",
+      "macd_data": {
+        "macd": -0.32679012056201984,
+        "signal": -0.36527089193206846,
+        "histogram": 0.03848077137004863,
+        "crossover": "BULLISH"
+      },
+      "cross_status": "DEATH_CROSS",
+      "fifty_two_week_pos_pct": 11.843368154185107,
+      "high_52": 55.159787377123315,
+      "low_52": 24.135703533995287,
+      "returns": {
+        "1m": 5.97228670245773,
+        "3m": -14.885340543299675,
+        "6m": -9.304768574734767,
+        "1y": -31.478658703648133
+      },
+      "technical_score": 44.7,
+      "signals": [
+        "Price is 3.6% below 50-day SMA (Bearish)",
+        "50-day SMA is below 200-day SMA (Death Cross)",
+        "MACD histogram indicates positive bullish momentum"
+      ]
+    },
+    "sent": {
+      "combined_polarity": 0.089,
+      "sentiment_score": 53.6,
+      "label": "BULLISH",
+      "news_stats": {
+        "polarity": 0.1272222222222222,
+        "subjectivity": 0.3122222222222222,
+        "positive_count": 6,
+        "negative_count": 0,
+        "neutral_count": 9,
+        "total": 15
+      },
+      "reddit_stats": {
+        "polarity": 0.0,
+        "subjectivity": 0.0,
+        "positive_count": 0,
+        "negative_count": 0,
+        "neutral_count": 0
+      },
+      "headline_count": 15,
+      "positive_highlights": [
+        "Alamos Gold (TSX:AGI) Stock Still Trades Below Fair Value After A 296% Run - Yahoo Finance",
+        "Alamos Gold: The Recent Selloff Has Created An Even More Attractive Opportunity (NYSE:AGI) - Seeking Alpha",
+        "Alamos Gold: A Rare Opportunity To Buy A Quality Gold Mining Company Cheap (NYSE:AGI) - Seeking Alpha"
+      ],
+      "negative_highlights": [],
+      "recent_headlines": [
+        "Alamos Gold (NYSE:AGI): A Growth-at-a-Reasonable-Price Pick Passing Peter Lynch\u2019s GARP Screen - ChartMill",
+        "AGI: Alamos Gold Inc. - Ordinary Shares - Class A Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits",
+        "Alamos Gold Stock Price Forecast. Should You Buy AGI? - StockInvest.us",
+        "Alamos Gold Inc. (TSX:AGI) Announces Normal Course Issuer Bid - Yahoo Finance",
+        "Alamos Gold Inc. Market Cap \u2013 BX:AGI - TradingView"
+      ]
+    },
+    "qual": {
+      "priced_in": {
+        "valuation_tier": "Value / Low Expectation",
+        "priced_in_points": [
+          "Low P/E ratio suggests market is pricing in modest growth or cyclical headwinds.",
+          "Forward P/E is higher than trailing P/E, pricing in potential earnings contraction.",
+          "PEG ratio of 0.10 suggests stock may be undervalued relative to expected growth."
+        ]
+      },
+      "macro_policy": {
+        "macro_factors": [
+          "Operating in United States under Federal Reserve (FED) interest rate policy environment.",
+          "Highly commodity price sensitive (oil, copper, iron ore) and global economic expansion cycles."
+        ],
+        "policy_risks": [
+          "Environmental emissions regulations, ESG mandates, and resource taxation policies."
+        ]
+      },
+      "moat": {
+        "moat_tier": "Wide Moat",
+        "moat_score": 85.0,
+        "reasons": [
+          "Strong Return on Equity (ROE: 23.6%), indicating high capital efficiency and competitive advantage.",
+          "High net profit margin (46.7%), demonstrating pricing power."
+        ]
+      },
+      "qualitative_score": 71.0
+    },
+    "sig": {
+      "composite_score": 80.8,
+      "signal": "BUY",
+      "confidence_pct": 69.1,
+      "pillar_scores": {
+        "fundamentals": 100.0,
+        "valuation": 95.0,
+        "technicals": 44.7,
+        "sentiment": 53.6,
+        "analyst": 100.0,
+        "macro_moat": 71.0
+      },
+      "key_positives": [
+        "Exceptional Return on Equity (23.6%)",
+        "High profit margin (46.7%)",
+        "Low debt-to-equity ratio (4.6)",
+        "Positive free cash flow generation"
+      ],
+      "key_risks": [
+        "Price is 3.6% below 50-day SMA (Bearish)",
+        "50-day SMA is below 200-day SMA (Death Cross)"
       ]
     }
   }
