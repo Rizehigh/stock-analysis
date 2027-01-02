@@ -18,7 +18,7 @@
       "fifty_two_week_high": 243.37,
       "fifty_two_week_low": 118.25,
       "volume": 139787428,
-      "avg_volume": 234461511,
+      "avg_volume": 236063022,
       "pe_ratio": 14.484426,
       "forward_pe": 8.10366,
       "peg_ratio": 0.15,
@@ -70,13 +70,13 @@
       "latest_price": 134.85,
       "sma_20": 134.68150100708007,
       "sma_50": 160.81532669067383,
-      "sma_200": 196.69972888946532,
+      "sma_200": 196.69972980499267,
       "rsi_14": 58.767954191357305,
       "rsi_status": "BULLISH",
       "macd_data": {
-        "macd": -5.491031511382829,
-        "signal": -7.984249358928704,
-        "histogram": 2.493217847545875,
+        "macd": -5.491031515343764,
+        "signal": -7.984249364743426,
+        "histogram": 2.493217849399662,
         "crossover": "BULLISH"
       },
       "cross_status": "DEATH_CROSS",
@@ -97,15 +97,15 @@
       ]
     },
     "sent": {
-      "combined_polarity": 0.034,
-      "sentiment_score": 51.3,
+      "combined_polarity": 0.024,
+      "sentiment_score": 51.0,
       "label": "NEUTRAL",
       "news_stats": {
-        "polarity": 0.04814814814814814,
-        "subjectivity": 0.23296296296296296,
-        "positive_count": 3,
+        "polarity": 0.03481481481481481,
+        "subjectivity": 0.17296296296296296,
+        "positive_count": 2,
         "negative_count": 2,
-        "neutral_count": 10,
+        "neutral_count": 11,
         "total": 15
       },
       "reddit_stats": {
@@ -118,8 +118,7 @@
       "headline_count": 15,
       "positive_highlights": [
         "Nvidia: Setting Out My Top Pick For 2027 (Rating Upgrade) (NASDAQ:NVDA) - Seeking Alpha",
-        "Nvidia (NVDA) Registers a Bigger Fall Than the Market: Important Facts to Note - Yahoo Finance",
-        "Fund Highlights Nvidia\u2019s (NVDA) Unappreciated Free Cash Flow Growth Potential - Yahoo Finance"
+        "Nvidia (NVDA) Registers a Bigger Fall Than the Market: Important Facts to Note - Yahoo Finance"
       ],
       "negative_highlights": [
         "NVIDIA Is Down 27% in 2026 as the Megaspeed Chip Probe Hangs Over the Stock. What Will It Take to Get NVDA Stock Back to $175? - 24/7 Wall St.",
@@ -170,7 +169,7 @@
         "fundamentals": 100.0,
         "valuation": 95.0,
         "technicals": 35.0,
-        "sentiment": 51.3,
+        "sentiment": 51.0,
         "analyst": 100.0,
         "macro_moat": 80.0
       },
@@ -205,7 +204,7 @@
       "fifty_two_week_high": 155.75,
       "fifty_two_week_low": 119.68,
       "volume": 793051,
-      "avg_volume": 1292600,
+      "avg_volume": 1285693,
       "pe_ratio": 20.457317,
       "forward_pe": 16.961384,
       "peg_ratio": 1.63,
@@ -257,13 +256,13 @@
       "latest_price": 134.2,
       "sma_20": 134.70106353759766,
       "sma_50": 134.82036987304687,
-      "sma_200": 137.40172004699707,
+      "sma_200": 137.4017192840576,
       "rsi_14": 49.220831734906525,
       "rsi_status": "NEUTRAL",
       "macd_data": {
-        "macd": 0.2830950906139833,
-        "signal": 0.1637472853970086,
-        "histogram": 0.11934780521697469,
+        "macd": 0.28309509041096703,
+        "signal": 0.16374728509604905,
+        "histogram": 0.11934780531491798,
         "crossover": "BULLISH"
       },
       "cross_status": "DEATH_CROSS",
@@ -274,7 +273,7 @@
         "1m": -2.7692012430162283,
         "3m": 8.840682354120478,
         "6m": -9.69126389887479,
-        "1y": 6.520913749480695
+        "1y": 6.520926650896519
       },
       "technical_score": 49.3,
       "signals": [
@@ -284,36 +283,42 @@
       ]
     },
     "sent": {
-      "combined_polarity": 0.025,
-      "sentiment_score": 51.0,
+      "combined_polarity": -0.026,
+      "sentiment_score": 49.0,
       "label": "NEUTRAL",
       "news_stats": {
-        "polarity": 0.035555555555555556,
-        "subjectivity": 0.07555555555555556,
-        "positive_count": 2,
+        "polarity": 0.006666666666666667,
+        "subjectivity": 0.02666666666666667,
+        "positive_count": 1,
         "negative_count": 0,
-        "neutral_count": 13,
+        "neutral_count": 14,
         "total": 15
       },
       "reddit_stats": {
-        "polarity": 0.0,
-        "subjectivity": 0.0,
-        "positive_count": 0,
-        "negative_count": 0,
-        "neutral_count": 0
+        "polarity": -0.10067911255411255,
+        "subjectivity": 0.44759740259740266,
+        "positive_count": 2,
+        "negative_count": 4,
+        "neutral_count": 4,
+        "total": 10
       },
-      "headline_count": 15,
+      "headline_count": 25,
       "positive_highlights": [
-        "DTE Energy Co. stock outperforms competitors on strong trading day - MarketWatch",
+        "DTE Energy giving out FREE Smart Thermostats! - Reddit",
+        "Has anyone switched their DTE \"time-of-day\" electric plan from [11am - 7pm] to the new [3pm - 7pm]? Have you seen any savings? - Reddit",
         "DTE Energy: Nearly 8% Yield With A Built-In Spread Cushion (NYSE:DTE) - Seeking Alpha"
       ],
-      "negative_highlights": [],
+      "negative_highlights": [
+        "Figured I\u2019d put in a dugout so we\u2019d have a little extra water around the farm. - Reddit",
+        "Is DTE really that bad? - Reddit",
+        "[Serious] What alternatives do we have for DTE Energy? - Reddit"
+      ],
       "recent_headlines": [
         "DTE Energy Company Stock | Price | Dividend | News (853943, US2333311072) - extraETF",
+        "Dte Energy Company Stock Price Forecast. Should You Buy DTE? - StockInvest.us",
         "Can DTE Energy Stock Jump 40% After Its Run? - Trefis",
         "DTE Energy Co. stock underperforms Wednesday when compared to competitors - MarketWatch",
-        "DTE Energy Company (DTE) Stock Price and Data - Business Insider",
-        "DTE Energy Stock Has an Opportunity Investors Shouldn\u2019t Overlook - 24/7 Wall St."
+        "DTE Energy Company (DTE) Stock Price and Data - Business Insider"
       ]
     },
     "qual": {
@@ -343,14 +348,14 @@
       "qualitative_score": 50.0
     },
     "sig": {
-      "composite_score": 52.8,
+      "composite_score": 52.5,
       "signal": "HOLD",
-      "confidence_pct": 74.2,
+      "confidence_pct": 74.1,
       "pillar_scores": {
         "fundamentals": 27.0,
         "valuation": 65.0,
         "technicals": 49.3,
-        "sentiment": 51.0,
+        "sentiment": 49.0,
         "analyst": 87.0,
         "macro_moat": 50.0
       },
@@ -368,10 +373,10 @@
       ]
     }
   },
-  "EU": {
+  "USO": {
     "data": {
-      "symbol": "EU",
-      "company_name": "enCore Energy Corp.",
+      "symbol": "USO",
+      "company_name": "United States Oil Fund, LP",
       "exchange_info": {
         "country": "United States",
         "exchange": "NYSE/NASDAQ",
@@ -379,128 +384,129 @@
         "currency_symbol": "$"
       },
       "currency": "USD",
-      "sector": "Energy",
-      "industry": "Uranium",
-      "summary": "enCore Energy Corp., together with its subsidiaries, engages in the acquisition, exploration, development, and extraction of uranium resource properties in the United States. The company is headquartered in Dallas, Texas.",
-      "current_price": 0.354,
-      "previous_close": 0.35,
-      "fifty_two_week_high": 3.68,
-      "fifty_two_week_low": 0.34,
-      "volume": 2063956,
-      "avg_volume": 3340415,
+      "sector": "N/A",
+      "industry": "N/A",
+      "summary": "USO seeks to achieve its investment objective by investing primarily in futures contracts for light, sweet crude oil, other types of crude oil, diesel-heating oil, gasoline, natural gas, and other petroleum-based fuels.",
+      "current_price": 136.25,
+      "previous_close": 130.31,
+      "fifty_two_week_high": 171.82,
+      "fifty_two_week_low": 67.35,
+      "volume": 3884869,
+      "avg_volume": 3750546,
       "pe_ratio": null,
-      "forward_pe": -2.8987472,
+      "forward_pe": null,
       "peg_ratio": null,
-      "price_to_sales": 1.0983526,
-      "price_to_book": 0.36913452,
-      "ev_to_ebitda": -1.88,
-      "market_cap": 69266504,
-      "enterprise_value": 165753504,
-      "eps_trailing": -0.47,
-      "eps_forward": -0.12212172,
+      "price_to_sales": null,
+      "price_to_book": null,
+      "ev_to_ebitda": null,
+      "market_cap": null,
+      "enterprise_value": null,
+      "eps_trailing": null,
+      "eps_forward": null,
       "earnings_growth": null,
-      "revenue_growth": 0.881,
-      "total_revenue": 63064000,
-      "net_income": -91506000,
-      "profit_margins": -1.4510001,
-      "operating_margins": -1.49646,
-      "return_on_equity": -0.41374,
-      "return_on_assets": -0.14403,
-      "total_debt": 113837000,
-      "total_cash": 38632000,
-      "debt_to_equity": 54.815,
-      "current_ratio": 5.538,
-      "quick_ratio": 4.617,
-      "free_cash_flow": -86864376,
+      "revenue_growth": null,
+      "total_revenue": null,
+      "net_income": null,
+      "profit_margins": null,
+      "operating_margins": null,
+      "return_on_equity": null,
+      "return_on_assets": null,
+      "total_debt": null,
+      "total_cash": null,
+      "debt_to_equity": null,
+      "current_ratio": null,
+      "quick_ratio": null,
+      "free_cash_flow": null,
       "dividend_yield_pct": 0.0,
-      "payout_ratio": 0.0,
-      "target_low": 1.4186947,
-      "target_mean": 2.0641594,
-      "target_high": 2.7246957,
-      "target_median": 1.9704093,
-      "recommendation_key": "none",
+      "payout_ratio": null,
+      "target_low": null,
+      "target_mean": null,
+      "target_high": null,
+      "target_median": null,
+      "recommendation_key": "N/A",
       "recommendation_mean": null,
-      "number_of_analysts": 5,
-      "implied_upside_pct": 483.0958757062146,
+      "number_of_analysts": 0,
+      "implied_upside_pct": null,
       "rec_breakdown": {
-        "strongBuy": 2,
-        "buy": 5,
+        "strongBuy": 0,
+        "buy": 0,
         "hold": 0,
         "sell": 0,
         "strongSell": 0
       },
-      "next_earnings_date": "2027-03-08",
-      "earnings_high_est": -0.1,
-      "earnings_low_est": -0.1,
-      "earnings_avg_est": -0.1,
-      "_ticker_obj": "yfinance.Ticker object <EU>"
+      "next_earnings_date": "Unknown",
+      "earnings_high_est": null,
+      "earnings_low_est": null,
+      "earnings_avg_est": null,
+      "_ticker_obj": "yfinance.Ticker object <USO>"
     },
     "tech": {
-      "latest_price": 0.354,
-      "sma_20": 0.4134999990463257,
-      "sma_50": 0.5359999996423721,
-      "sma_200": 1.1916000027954579,
-      "rsi_14": 40.740735835007236,
-      "rsi_status": "BEARISH",
+      "latest_price": 136.25,
+      "sma_20": 135.24850006103514,
+      "sma_50": 143.43680084228515,
+      "sma_200": 135.33625022888182,
+      "rsi_14": 49.90859028187249,
+      "rsi_status": "NEUTRAL",
       "macd_data": {
-        "macd": -0.052942522543835135,
-        "signal": -0.057491570009319176,
-        "histogram": 0.004549047465484041,
+        "macd": -1.8613063580673668,
+        "signal": -2.209725105411877,
+        "histogram": 0.3484187473445104,
         "crossover": "BULLISH"
       },
-      "cross_status": "DEATH_CROSS",
-      "fifty_two_week_pos_pct": 0.41916156164344753,
-      "high_52": 3.680000066757202,
-      "low_52": 0.3400000035762787,
+      "cross_status": "GOLDEN_CROSS",
+      "fifty_two_week_pos_pct": 65.9519438011558,
+      "high_52": 171.82000732421875,
+      "low_52": 67.3499984741211,
       "returns": {
-        "1m": -39.999997332944595,
-        "3m": -65.29411699807629,
-        "6m": -73.38345950545715,
-        "1y": -86.98529425454181
+        "1m": -6.331641886958039,
+        "3m": -7.545630376349655,
+        "6m": 30.570198363529588,
+        "1y": 97.578308887592
       },
-      "technical_score": 25.0,
+      "technical_score": 57.5,
       "signals": [
-        "Price is 34.0% below 50-day SMA (Bearish)",
-        "50-day SMA is below 200-day SMA (Death Cross)",
+        "Price is 5.0% below 50-day SMA (Bearish)",
+        "50-day SMA is above 200-day SMA (Golden Cross)",
         "MACD histogram indicates positive bullish momentum"
       ]
     },
     "sent": {
-      "combined_polarity": 0.087,
-      "sentiment_score": 53.5,
+      "combined_polarity": 0.127,
+      "sentiment_score": 55.1,
       "label": "BULLISH",
       "news_stats": {
-        "polarity": 0.1238095238095238,
-        "subjectivity": 0.35142857142857137,
-        "positive_count": 6,
-        "negative_count": 3,
-        "neutral_count": 6,
+        "polarity": 0.19433333333333333,
+        "subjectivity": 0.39066666666666666,
+        "positive_count": 8,
+        "negative_count": 2,
+        "neutral_count": 5,
         "total": 15
       },
       "reddit_stats": {
-        "polarity": 0.0,
-        "subjectivity": 0.0,
-        "positive_count": 0,
-        "negative_count": 0,
-        "neutral_count": 0
+        "polarity": -0.02976190476190475,
+        "subjectivity": 0.4502380952380952,
+        "positive_count": 4,
+        "negative_count": 2,
+        "neutral_count": 4,
+        "total": 10
       },
-      "headline_count": 15,
+      "headline_count": 25,
       "positive_highlights": [
-        "enCore Energy (EU) Stock Sees Fair Value Falls As Analysts Cut Targets On Production Reset - Yahoo Finance",
-        "EnCore Energy (EU) Stock Sees Fair Value Cut As Analysts Weigh Funding And Timing - Yahoo Finance",
-        "enCore Energy Finalizes Special Dividend of Verdera Shares to Shareholders - The Globe and Mail"
+        "5 Best Oil ETFs for 2027 and How to Invest - The Motley Fool",
+        "How to Buy United States Oil Fund LP (USO) - The Motley Fool",
+        "Ride the 2026 Oil Shock With These Top ETFs - ETF Database"
       ],
       "negative_highlights": [
-        "VanEck Reports 10.01% Stake in enCore Energy | EU SEC Filing - Form SCHEDULE 13G/A - StockTitan",
-        "enCore Energy Completes Distribution of Verdera Common Shares to its Shareholders - Investing News Network",
-        "enCore Energy Provides Update on Distribution of Verdera Common Shares to its Shareholders - Nasdaq"
+        "Why the USO oil ETF is a better buy than crude futures as the Iran war rages - MarketWatch",
+        "United States Oil Fund LP(USO.US) None Buys US$16.61 Million in Common Stock - Moomoo",
+        "Retail investors who believed they were investing in crude oil get a rude awakening - Reddit"
       ],
       "recent_headlines": [
-        "EnCore Energy Corp. (EU) Stock Price and Data - Business Insider",
-        "enCore Energy (EU) Stock Sees Fair Value Falls As Analysts Cut Targets On Production Reset - Yahoo Finance",
-        "enCore Energy (EU) Stock News, Feb-May 2021 - StockTitan",
-        "enCore Energy: Production Needs To Catch Up With Its Contracts (NASDAQ:EU) - Seeking Alpha",
-        "enCore Energy Completes Distribution of Verdera Common Shares to its Shareholders - Investing News Network"
+        "United States Oil Fund Breaks Below 200-Day Moving Average - Notable for USO - Nasdaq",
+        "United States Oil Fund Reports $470 Million November Net Loss - TradingView",
+        "United States Oil Fund Reports November Monthly Account Statement Losses - TipRanks",
+        "How to Buy United States Oil Fund LP (USO) - The Motley Fool",
+        "Why the USO oil ETF is a better buy than crude futures as the Iran war rages - MarketWatch"
       ]
     },
     "qual": {
@@ -513,45 +519,38 @@
       "macro_policy": {
         "macro_factors": [
           "Operating in United States under Federal Reserve (FED) interest rate policy environment.",
-          "Highly commodity price sensitive (oil, copper, iron ore) and global economic expansion cycles."
+          "Performance closely aligned with overall United States economic trajectory."
         ],
         "policy_risks": [
-          "Environmental emissions regulations, ESG mandates, and resource taxation policies."
+          "Standard corporate governance and trade policy conditions apply."
         ]
       },
       "moat": {
-        "moat_tier": "Weak / No Moat",
-        "moat_score": 20.0,
+        "moat_tier": "Narrow Moat",
+        "moat_score": 50.0,
         "reasons": [
-          "Low Return on Equity (ROE: -41.4%), indicating margin pressure or weak capital efficiency.",
-          "Thin net profit margin (-145.1%), making company vulnerable to cost inflation."
+          "Standard market positioning within industry."
         ]
       },
-      "qualitative_score": 32.0
+      "qualitative_score": 50.0
     },
     "sig": {
-      "composite_score": 50.5,
+      "composite_score": 51.9,
       "signal": "HOLD",
-      "confidence_pct": 68.0,
+      "confidence_pct": 84.3,
       "pillar_scores": {
-        "fundamentals": 35.0,
-        "valuation": 70.0,
-        "technicals": 25.0,
-        "sentiment": 53.5,
-        "analyst": 85.0,
-        "macro_moat": 32.0
+        "fundamentals": 50.0,
+        "valuation": 50.0,
+        "technicals": 57.5,
+        "sentiment": 55.1,
+        "analyst": 50.0,
+        "macro_moat": 50.0
       },
       "key_positives": [
-        "Strong YoY revenue growth (88.1%)",
-        "Attractive Forward P/E (-2.9x)",
-        "Low P/S ratio (1.10x)",
-        "Significant price target upside (+483.1%)"
+        "50-day SMA is above 200-day SMA (Golden Cross)"
       ],
       "key_risks": [
-        "Subpar Return on Equity (-41.4%)",
-        "Thin profit margin (-145.1%)",
-        "Negative free cash flow generation",
-        "Price is 34.0% below 50-day SMA (Bearish)"
+        "Price is 5.0% below 50-day SMA (Bearish)"
       ]
     }
   },
@@ -572,9 +571,9 @@
       "current_price": 680.03,
       "previous_close": 698.22,
       "fifty_two_week_high": 1255.0,
-      "fifty_two_week_low": 294.86,
+      "fifty_two_week_low": 309.55,
       "volume": 26527114,
-      "avg_volume": 33302484,
+      "avg_volume": 33398693,
       "pe_ratio": 6.1341333,
       "forward_pe": 3.2688854,
       "peg_ratio": 0.08,
@@ -626,24 +625,24 @@
       "latest_price": 680.03,
       "sma_20": 746.3772094726562,
       "sma_50": 760.6183020019531,
-      "sma_200": 815.247950592041,
+      "sma_200": 815.2479446411132,
       "rsi_14": 45.93199018643361,
       "rsi_status": "NEUTRAL",
       "macd_data": {
-        "macd": -9.075194708008894,
-        "signal": -2.2098610706203257,
-        "histogram": -6.865333637388568,
+        "macd": -9.075194484275926,
+        "signal": -2.2098607440373392,
+        "histogram": -6.865333740238587,
         "crossover": "BEARISH"
       },
       "cross_status": "DEATH_CROSS",
-      "fifty_two_week_pos_pct": 40.159759370607595,
-      "high_52": 1254.3621158571498,
-      "low_52": 294.5863699437073,
+      "fifty_two_week_pos_pct": 40.15976643148595,
+      "high_52": 1254.3619896184514,
+      "low_52": 294.58634141535697,
       "returns": {
         "1m": -5.468416679068255,
-        "3m": -36.71248391201603,
-        "6m": -30.91939912538256,
-        "1y": 115.79531772523426
+        "3m": -36.7124767221941,
+        "6m": -30.91939484222326,
+        "1y": 115.79533862329896
       },
       "technical_score": 10.0,
       "signals": [
@@ -653,15 +652,15 @@
       ]
     },
     "sent": {
-      "combined_polarity": 0.07,
-      "sentiment_score": 52.8,
-      "label": "NEUTRAL",
+      "combined_polarity": 0.081,
+      "sentiment_score": 53.3,
+      "label": "BULLISH",
       "news_stats": {
-        "polarity": 0.1002797619047619,
-        "subjectivity": 0.2594126984126984,
-        "positive_count": 5,
+        "polarity": 0.11612962962962964,
+        "subjectivity": 0.32525925925925925,
+        "positive_count": 7,
         "negative_count": 1,
-        "neutral_count": 9,
+        "neutral_count": 7,
         "total": 15
       },
       "reddit_stats": {
@@ -673,19 +672,19 @@
       },
       "headline_count": 15,
       "positive_highlights": [
-        "2 Dirt-Cheap AI Chip Stocks to Buy Hand Over Fist in 2027 - The Motley Fool",
-        "Micron vs. Sandisk: Which Stock Could Win Big as the AI Memory Boom Faces a Major Test in 2027? - The Motley Fool",
-        "Micron stock on track for first 9-day losing streak since 2015 (MU) - Seeking Alpha"
+        "Sandisk or Micron: Here's the Stock I Think Is Better Protected If Memory Prices Fall - The Motley Fool",
+        "Micron vs. Sandisk: Which Stock Could Win Big as the AI Memory Boom Faces a Major Test in 2027? - Yahoo Finance",
+        "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First. - Yahoo Finance"
       ],
       "negative_highlights": [
-        "Micron: The Upside Is Limited (NASDAQ:MU) - Seeking Alpha"
+        "Chamath Palihapitiya Says Micron CEO Sanjay Mehrotra Made Investors Almost $600 Billion. Shares Are Down 11% in a Week as TrendForce Warns of Weaker Gadget Demand - 24/7 Wall St."
       ],
       "recent_headlines": [
         "Micron stock on track for first 9-day losing streak since 2015 (MU) - Seeking Alpha",
-        "Micron vs. Sandisk: Which Stock Could Win Big as the AI Memory Boom Faces a Major Test in 2027? - The Motley Fool",
-        "Micron Technology (MU) Keeps Declining. Here\u2019s What\u2019s Happening - Yahoo Finance",
-        "Micron Technology, Inc. (MU) Stock Price and Data - Business Insider",
-        "Micron Technology (NASDAQ:MU) Delivers High Growth and Improving Fundamentals Across Earnings, Sales, and Cash Flow - ChartMill"
+        "Sandisk or Micron: Here's the Stock I Think Is Better Protected If Memory Prices Fall - The Motley Fool",
+        "Chamath Palihapitiya Says Micron CEO Sanjay Mehrotra Made Investors Almost $600 Billion. Shares Are Down 11% in a Week as TrendForce Warns of Weaker Gadget Demand - 24/7 Wall St.",
+        "Micron (MU) Stock $684: Longest Losing Streak Since 2015 - FinanceFeeds",
+        "Micron Faces Apple Threat After Pentagon's CXMT Move - Apple (NASDAQ:AAPL), Micron Technology (NASDAQ:MU) - Benzinga"
       ]
     },
     "qual": {
@@ -718,14 +717,14 @@
       "qualitative_score": 80.0
     },
     "sig": {
-      "composite_score": 76.4,
+      "composite_score": 76.5,
       "signal": "BUY",
-      "confidence_pct": 56.9,
+      "confidence_pct": 57.0,
       "pillar_scores": {
         "fundamentals": 100.0,
         "valuation": 95.0,
         "technicals": 10.0,
-        "sentiment": 52.8,
+        "sentiment": 53.3,
         "analyst": 100.0,
         "macro_moat": 80.0
       },
@@ -737,183 +736,6 @@
       ],
       "key_risks": [
         "Price is 10.6% below 50-day SMA (Bearish)",
-        "50-day SMA is below 200-day SMA (Death Cross)"
-      ]
-    }
-  },
-  "VOO": {
-    "data": {
-      "symbol": "VOO",
-      "company_name": "Vanguard S&P 500 ETF",
-      "exchange_info": {
-        "country": "United States",
-        "exchange": "NYSE/NASDAQ",
-        "central_bank": "Federal Reserve (FED)",
-        "currency_symbol": "$"
-      },
-      "currency": "USD",
-      "sector": "N/A",
-      "industry": "N/A",
-      "summary": "The fund manager employs an indexing investment approach designed to track the performance of the Standard & Poor's 500 Index, a widely recognized benchmark of U.S. stock market performance that is dominated by the stocks of large U.S. companies. The advisor attempts to replicate the target index by investing all, or substantially all, of its assets in the stocks that make up the index, holding each stock in approximately the same proportion as its weighting in the index. The fund is non-diversified.",
-      "current_price": 665.01,
-      "previous_close": 670.86,
-      "fifty_two_week_high": 718.47,
-      "fifty_two_week_low": 578.46,
-      "volume": 8029250,
-      "avg_volume": 9242157,
-      "pe_ratio": 21.946312,
-      "forward_pe": null,
-      "peg_ratio": null,
-      "price_to_sales": null,
-      "price_to_book": null,
-      "ev_to_ebitda": null,
-      "market_cap": null,
-      "enterprise_value": null,
-      "eps_trailing": null,
-      "eps_forward": null,
-      "earnings_growth": null,
-      "revenue_growth": null,
-      "total_revenue": null,
-      "net_income": null,
-      "profit_margins": null,
-      "operating_margins": null,
-      "return_on_equity": null,
-      "return_on_assets": null,
-      "total_debt": null,
-      "total_cash": null,
-      "debt_to_equity": null,
-      "current_ratio": null,
-      "quick_ratio": null,
-      "free_cash_flow": null,
-      "dividend_yield_pct": 1.1,
-      "payout_ratio": null,
-      "target_low": null,
-      "target_mean": null,
-      "target_high": null,
-      "target_median": null,
-      "recommendation_key": "N/A",
-      "recommendation_mean": null,
-      "number_of_analysts": 0,
-      "implied_upside_pct": null,
-      "rec_breakdown": {
-        "strongBuy": 0,
-        "buy": 0,
-        "hold": 0,
-        "sell": 0,
-        "strongSell": 0
-      },
-      "next_earnings_date": "Unknown",
-      "earnings_high_est": null,
-      "earnings_low_est": null,
-      "earnings_avg_est": null,
-      "_ticker_obj": "yfinance.Ticker object <VOO>"
-    },
-    "tech": {
-      "latest_price": 665.01,
-      "sma_20": 662.5410888671875,
-      "sma_50": 674.68791015625,
-      "sma_200": 675.0195654296875,
-      "rsi_14": 61.58032288868662,
-      "rsi_status": "BULLISH",
-      "macd_data": {
-        "macd": 0.45873823357760557,
-        "signal": -2.0042087015422663,
-        "histogram": 2.462946935119872,
-        "crossover": "BULLISH"
-      },
-      "cross_status": "DEATH_CROSS",
-      "fifty_two_week_pos_pct": 64.07942355657283,
-      "high_52": 716.2803745959515,
-      "low_52": 573.5477692974275,
-      "returns": {
-        "1m": -1.7855790662894333,
-        "3m": -5.723646418458205,
-        "6m": -3.1655491764712607,
-        "1y": 7.086209246909081
-      },
-      "technical_score": 52.8,
-      "signals": [
-        "Price is 1.4% below 50-day SMA (Bearish)",
-        "50-day SMA is below 200-day SMA (Death Cross)",
-        "MACD histogram indicates positive bullish momentum"
-      ]
-    },
-    "sent": {
-      "combined_polarity": 0.219,
-      "sentiment_score": 58.8,
-      "label": "BULLISH",
-      "news_stats": {
-        "polarity": 0.3134126984126984,
-        "subjectivity": 0.38674603174603184,
-        "positive_count": 12,
-        "negative_count": 0,
-        "neutral_count": 3,
-        "total": 15
-      },
-      "reddit_stats": {
-        "polarity": 0.0,
-        "subjectivity": 0.0,
-        "positive_count": 0,
-        "negative_count": 0,
-        "neutral_count": 0
-      },
-      "headline_count": 15,
-      "positive_highlights": [
-        "3 Best Low-Cost Vanguard ETFs for First-Time Investors - TipRanks",
-        "Should You Buy Vanguard's S&P 500 ETF Now or Wait for Another Drop? - The Motley Fool",
-        "These 2 S&P 500 ETFs Could Be Better Buys Than VOO Heading Into 2027 - 24/7 Wall St."
-      ],
-      "negative_highlights": [],
-      "recent_headlines": [
-        "Jim Cramer Has Been Picking Stocks for Decades but Says Your First $10,000 Belongs in an Index Fund - Yahoo Finance",
-        "Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000. - The Motley Fool",
-        "VOO vs. VOOG: One Vanguard ETF Has a Clear Edge for 2027 with 31% Upside - TipRanks",
-        "These 2 S&P 500 ETFs Could Be Better Buys Than VOO Heading Into 2027 - 24/7 Wall St.",
-        "VOO, SPYM and QQQM ETFs Pull Record Inflows in 2026 as Clear Pattern Emerges - Benzinga"
-      ]
-    },
-    "qual": {
-      "priced_in": {
-        "valuation_tier": "Fair Value Range",
-        "priced_in_points": [
-          "P/E ratio reflects balanced market expectations for mid-range growth."
-        ]
-      },
-      "macro_policy": {
-        "macro_factors": [
-          "Operating in United States under Federal Reserve (FED) interest rate policy environment.",
-          "Performance closely aligned with overall United States economic trajectory."
-        ],
-        "policy_risks": [
-          "Standard corporate governance and trade policy conditions apply."
-        ]
-      },
-      "moat": {
-        "moat_tier": "Narrow Moat",
-        "moat_score": 50.0,
-        "reasons": [
-          "Standard market positioning within industry."
-        ]
-      },
-      "qualitative_score": 50.0
-    },
-    "sig": {
-      "composite_score": 52.7,
-      "signal": "HOLD",
-      "confidence_pct": 86.1,
-      "pillar_scores": {
-        "fundamentals": 50.0,
-        "valuation": 55.0,
-        "technicals": 52.8,
-        "sentiment": 58.8,
-        "analyst": 50.0,
-        "macro_moat": 50.0
-      },
-      "key_positives": [
-        "Stable underlying corporate metrics."
-      ],
-      "key_risks": [
-        "Price is 1.4% below 50-day SMA (Bearish)",
         "50-day SMA is below 200-day SMA (Death Cross)"
       ]
     }
@@ -937,7 +759,7 @@
       "fifty_two_week_high": 34.3,
       "fifty_two_week_low": 24.508,
       "volume": 3814251,
-      "avg_volume": 8666625,
+      "avg_volume": 8663379,
       "pe_ratio": 16.361963,
       "forward_pe": 6.325978,
       "peg_ratio": 1.68,
@@ -1044,10 +866,10 @@
       ],
       "recent_headlines": [
         "JD.com (JD) Has a Logistics Moat That Rivals May Struggle to Match. Wall Street Sees 35% Upside - Yahoo Finance",
-        "JD.com: Food Delivery Losses Are Narrowing, And Shares Look Cheap (NASDAQ:JD) - Seeking Alpha",
         "Is Trending Stock JD.com, Inc. (JD) a Buy Now? - Yahoo Finance",
-        "JD.com, Inc. Announces Public Delisting Acquisition Offer for CECONOMY AG at EUR 4.60 Per Share - Nasdaq",
-        "JD.com (NasdaqGS:JD) Stock Forecast & Analyst Predictions - Simply Wall St"
+        "JD.com Inc (JD) Stock Price, Quote, News & History - Benzinga",
+        "JD.com: Food Delivery Losses Are Narrowing, And Shares Look Cheap (NASDAQ:JD) - Seeking Alpha",
+        "JD.com, Inc. Announces Public Delisting Acquisition Offer for CECONOMY AG at EUR 4.60 Per Share - Nasdaq"
       ]
     },
     "qual": {
@@ -1097,6 +919,191 @@
       "key_risks": [
         "Thin profit margin (1.2%)",
         "50-day SMA is below 200-day SMA (Death Cross)"
+      ]
+    }
+  },
+  "EU": {
+    "data": {
+      "symbol": "EU",
+      "company_name": "enCore Energy Corp.",
+      "exchange_info": {
+        "country": "United States",
+        "exchange": "NYSE/NASDAQ",
+        "central_bank": "Federal Reserve (FED)",
+        "currency_symbol": "$"
+      },
+      "currency": "USD",
+      "sector": "Energy",
+      "industry": "Uranium",
+      "summary": "enCore Energy Corp., together with its subsidiaries, engages in the acquisition, exploration, development, and extraction of uranium resource properties in the United States. The company is headquartered in Dallas, Texas.",
+      "current_price": 0.354,
+      "previous_close": 0.35,
+      "fifty_two_week_high": 3.68,
+      "fifty_two_week_low": 0.34,
+      "volume": 2063956,
+      "avg_volume": 3364632,
+      "pe_ratio": null,
+      "forward_pe": -2.8987472,
+      "peg_ratio": null,
+      "price_to_sales": 1.0983526,
+      "price_to_book": 0.36913452,
+      "ev_to_ebitda": -1.88,
+      "market_cap": 69266504,
+      "enterprise_value": 165753504,
+      "eps_trailing": -0.47,
+      "eps_forward": -0.12212172,
+      "earnings_growth": null,
+      "revenue_growth": 0.881,
+      "total_revenue": 63064000,
+      "net_income": -91506000,
+      "profit_margins": -1.4510001,
+      "operating_margins": -1.49646,
+      "return_on_equity": -0.41374,
+      "return_on_assets": -0.14403,
+      "total_debt": 113837000,
+      "total_cash": 38632000,
+      "debt_to_equity": 54.815,
+      "current_ratio": 5.538,
+      "quick_ratio": 4.617,
+      "free_cash_flow": -86864376,
+      "dividend_yield_pct": 0.0,
+      "payout_ratio": 0.0,
+      "target_low": 1.4186947,
+      "target_mean": 2.0641594,
+      "target_high": 2.7246957,
+      "target_median": 1.9704093,
+      "recommendation_key": "none",
+      "recommendation_mean": null,
+      "number_of_analysts": 5,
+      "implied_upside_pct": 483.0958757062146,
+      "rec_breakdown": {
+        "strongBuy": 2,
+        "buy": 5,
+        "hold": 0,
+        "sell": 0,
+        "strongSell": 0
+      },
+      "next_earnings_date": "2027-03-08",
+      "earnings_high_est": -0.1,
+      "earnings_low_est": -0.1,
+      "earnings_avg_est": -0.1,
+      "_ticker_obj": "yfinance.Ticker object <EU>"
+    },
+    "tech": {
+      "latest_price": 0.354,
+      "sma_20": 0.4134999990463257,
+      "sma_50": 0.5359999996423721,
+      "sma_200": 1.1916000027954579,
+      "rsi_14": 40.740735835007236,
+      "rsi_status": "BEARISH",
+      "macd_data": {
+        "macd": -0.052942522543835135,
+        "signal": -0.057491570009319176,
+        "histogram": 0.004549047465484041,
+        "crossover": "BULLISH"
+      },
+      "cross_status": "DEATH_CROSS",
+      "fifty_two_week_pos_pct": 0.41916156164344753,
+      "high_52": 3.680000066757202,
+      "low_52": 0.3400000035762787,
+      "returns": {
+        "1m": -39.999997332944595,
+        "3m": -65.29411699807629,
+        "6m": -73.38345950545715,
+        "1y": -86.98529425454181
+      },
+      "technical_score": 25.0,
+      "signals": [
+        "Price is 34.0% below 50-day SMA (Bearish)",
+        "50-day SMA is below 200-day SMA (Death Cross)",
+        "MACD histogram indicates positive bullish momentum"
+      ]
+    },
+    "sent": {
+      "combined_polarity": 0.115,
+      "sentiment_score": 54.6,
+      "label": "BULLISH",
+      "news_stats": {
+        "polarity": 0.16380952380952382,
+        "subjectivity": 0.30476190476190473,
+        "positive_count": 6,
+        "negative_count": 1,
+        "neutral_count": 8,
+        "total": 15
+      },
+      "reddit_stats": {
+        "polarity": 0.0,
+        "subjectivity": 0.0,
+        "positive_count": 0,
+        "negative_count": 0,
+        "neutral_count": 0
+      },
+      "headline_count": 15,
+      "positive_highlights": [
+        "enCore Energy (EU) Stock Sees Fair Value Falls As Analysts Cut Targets On Production Reset - Yahoo Finance",
+        "EnCore Energy (EU) Stock Sees Fair Value Cut As Analysts Weigh Funding And Timing - Yahoo Finance",
+        "enCore Energy\u2019s (EU) Uranium Sales Are Costing More Than They Earn - Yahoo Finance"
+      ],
+      "negative_highlights": [
+        "enCore Energy Completes Distribution of Verdera Common Shares to its Shareholders - Investing News Network"
+      ],
+      "recent_headlines": [
+        "EnCore Energy Corp. (EU) Stock Price and Data - Business Insider",
+        "EnCore Energy (EU) Stock Sees Fair Value Cut As Analysts Weigh Funding And Timing - Yahoo Finance",
+        "enCore Energy (EU) Stock News, Feb-May 2021 - StockTitan",
+        "enCore Energy: Production Needs To Catch Up With Its Contracts (NASDAQ:EU) - Seeking Alpha",
+        "enCore Energy (EU) Stock Sees Fair Value Falls As Analysts Cut Targets On Production Reset - Yahoo Finance"
+      ]
+    },
+    "qual": {
+      "priced_in": {
+        "valuation_tier": "Moderate",
+        "priced_in_points": [
+          "Market pricing reflects baseline sector performance."
+        ]
+      },
+      "macro_policy": {
+        "macro_factors": [
+          "Operating in United States under Federal Reserve (FED) interest rate policy environment.",
+          "Highly commodity price sensitive (oil, copper, iron ore) and global economic expansion cycles."
+        ],
+        "policy_risks": [
+          "Environmental emissions regulations, ESG mandates, and resource taxation policies."
+        ]
+      },
+      "moat": {
+        "moat_tier": "Weak / No Moat",
+        "moat_score": 20.0,
+        "reasons": [
+          "Low Return on Equity (ROE: -41.4%), indicating margin pressure or weak capital efficiency.",
+          "Thin net profit margin (-145.1%), making company vulnerable to cost inflation."
+        ]
+      },
+      "qualitative_score": 32.0
+    },
+    "sig": {
+      "composite_score": 50.6,
+      "signal": "HOLD",
+      "confidence_pct": 68.0,
+      "pillar_scores": {
+        "fundamentals": 35.0,
+        "valuation": 70.0,
+        "technicals": 25.0,
+        "sentiment": 54.6,
+        "analyst": 85.0,
+        "macro_moat": 32.0
+      },
+      "key_positives": [
+        "Strong YoY revenue growth (88.1%)",
+        "Attractive Forward P/E (-2.9x)",
+        "Low P/S ratio (1.10x)",
+        "Significant price target upside (+483.1%)"
+      ],
+      "key_risks": [
+        "Subpar Return on Equity (-41.4%)",
+        "Thin profit margin (-145.1%)",
+        "Negative free cash flow generation",
+        "Price is 34.0% below 50-day SMA (Bearish)"
       ]
     }
   }
